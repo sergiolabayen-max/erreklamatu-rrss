@@ -1,0 +1,73 @@
+[
+ {
+  "id": "PUB-0631v",
+  "kicker": "Vuelos retrasados",
+  "icono": "reloj",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "portada",
+    "titulo": "5 vuelos con más de 3 horas de retraso el lunes",
+    "sub": "Donostia, Bilbo y Biarritz, 30 de noviembre. ¿Ibas en alguno?"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Donostia · 2 retrasados",
+    "titulo": "Retrasados en Donostia",
+    "lista": [
+     "**IB445** de Iberia, Madrid → Donostia: llegada prevista a las 12:55, aterrizó a las 16:16",
+     "**IB446** de Iberia, Donostia → Madrid: salida prevista a las 13:35, despegó a las 16:58"
+    ],
+    "ref": "Fuentes: Infovuelos de Aena; Noticias de Gipuzkoa (1/12/2026)",
+    "texto": [
+     "Es el mismo avión: el retraso de la ida a Donostia arrastró al de la vuelta a Madrid."
+    ]
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Bilbo y Biarritz · 3 retrasados",
+    "titulo": "Retrasados en Bilbo y Biarritz",
+    "lista": [
+     "**DS1082** de easyJet, Bilbo → Basilea, 21:20: Aena preveía la salida a las 7:30 del martes",
+     "**VY8050** de Vueling, Bilbo → París Orly, 14:15: salida prevista a las 17:16",
+     "**TO7001** de Transavia, Biarritz → París Orly, 10:05: despegó a las 14:21"
+    ],
+    "ref": "Fuentes: Infovuelos de Aena y panel del aeropuerto de Biarritz (30/11/2026)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "¿Por qué?",
+    "titulo": "En Donostia, niebla; en el resto, causa sin confirmar",
+    "texto": [
+     "La niebla complicó buena parte del lunes las operaciones en Donostia y retrasó *más de 3 horas* la ida y la vuelta de Iberia con Madrid.",
+     "Los de Vueling y Transavia esperaban a aviones que llegaban tarde de París. Por qué llegaron tarde, y la causa del retraso de easyJet, no se han hecho públicos."
+    ],
+    "ref": "Fuentes: Noticias de Gipuzkoa (1/12/2026); Infovuelos de Aena; panel del aeropuerto de Biarritz"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Tus derechos",
+    "titulo": "Si tu vuelo salió con retraso",
+    "lista": [
+     "Desde 2 horas de espera, comida y bebida.",
+     "Si la salida pasa al día siguiente, hotel y traslado.",
+     "Con 5 horas o más, puedes renunciar al vuelo y pedir el reembolso.",
+     "Si llegaste con 3 horas o más de retraso, según la causa, 250 €. Con niebla, normalmente no hay."
+    ],
+    "ref": "Reglamento (CE) 261/2004, arts. 6, 7 y 9; TJUE, Sturgeon (C-402/07)"
+   },
+   {
+    "tipo": "cierre",
+    "titulo": "¿Ibas en uno de estos vuelos?",
+    "texto": "Miramos tu caso gratis y te decimos qué puedes reclamar.",
+    "lineas": [
+     "Consulta gratuita",
+     "Solo cobramos si ganamos",
+     "944 027 596 · info@erreklamatu.com"
+    ],
+    "ref": "erreklamatu.com"
+   }
+  ],
+  "video": true
+ }
+]
