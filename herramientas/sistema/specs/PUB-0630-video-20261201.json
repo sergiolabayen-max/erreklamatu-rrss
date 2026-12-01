@@ -1,0 +1,74 @@
+[
+ {
+  "id": "PUB-0630v",
+  "kicker": "Vuelos cancelados",
+  "icono": "cancelado",
+  "tema": "claro",
+  "slides": [
+   {
+    "tipo": "portada",
+    "titulo": "9 vuelos cancelados el lunes en los aeropuertos vascos",
+    "sub": "Donostia, Bilbo y Biarritz, 30 de noviembre. ¿Ibas en alguno?"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Donostia · 5 cancelados",
+    "titulo": "Cancelados en Donostia",
+    "lista": [
+     "**IB443** de Iberia, Madrid → Donostia, llegada a las 8:40",
+     "**IB444** de Iberia, Donostia → Madrid, 9:20",
+     "**V7 3358** de Volotea, Donostia → Málaga, 11:35",
+     "**NT5405** de Binter, Donostia → Tenerife, 13:00",
+     "**VY1099** de Vueling, Donostia → Barcelona, 14:10"
+    ],
+    "ref": "Fuente: Infovuelos de Aena (30/11/2026)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Bilbo y Biarritz · 4 cancelados",
+    "titulo": "Cancelados en Bilbo y Biarritz",
+    "lista": [
+     "**IB435** de Iberia, Madrid → Bilbo, llegada a las 16:55",
+     "**IB436** de Iberia, Bilbo → Madrid, llegada a las 18:45",
+     "**IB441** de Iberia, Madrid → Bilbo, 22:10",
+     "**TO7011** de Transavia, Biarritz → París Orly, 6:45"
+    ],
+    "ref": "Fuentes: Infovuelos de Aena y panel del aeropuerto de Biarritz (30/11/2026)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "¿Por qué?",
+    "titulo": "En Donostia, niebla; en el resto, causa sin confirmar",
+    "texto": [
+     "La niebla complicó buena parte del lunes las operaciones en Donostia: se *cancelaron las salidas de las 9:20 a Madrid y de las 14:10 a Barcelona* y al menos tres vuelos se desviaron a Bilbo e Iruñea.",
+     "No hubo temporal: Euskalmet no tenía avisos y el viento era flojo. Del resto de cancelaciones de Donostia, Bilbo y Biarritz no se ha hecho pública la causa."
+    ],
+    "ref": "Fuentes: Noticias de Gipuzkoa (1/12/2026); Euskalmet (30/11/2026)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Tus derechos",
+    "titulo": "Si te cancelaron el vuelo",
+    "lista": [
+     "Eliges entre el reembolso del billete u otro vuelo.",
+     "Mientras esperas, comida, bebida y, si hay que hacer noche, hotel y traslado.",
+     "Si lo pagaste tú, guarda los tiques: se reclaman.",
+     "Según la causa, compensación de 250 a 600 €. Con niebla, normalmente no hay."
+    ],
+    "ref": "Reglamento (CE) 261/2004, arts. 5, 7, 8 y 9"
+   },
+   {
+    "tipo": "cierre",
+    "titulo": "¿Ibas en uno de estos vuelos?",
+    "texto": "Miramos tu caso gratis y te decimos qué puedes reclamar.",
+    "lineas": [
+     "Consulta gratuita",
+     "Solo cobramos si ganamos",
+     "944 027 596 · info@erreklamatu.com"
+    ],
+    "ref": "erreklamatu.com"
+   }
+  ],
+  "video": true
+ }
+]
