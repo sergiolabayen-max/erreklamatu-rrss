@@ -30,3 +30,6 @@
 
 ## Imágenes de archivo recortadas (30/10/2026)
 Un vídeo vertical cuyo motivo está arriba (p. ej. `adolescentes-aeropuerto-cenital_8190935`) se recorta con ffmpeg (`crop=720:430:0:0`) a un archivo `…-arriba_…mp4` en la carpeta STOCK y se usa en modo «marco», para que el titular no tape las caras.
+
+## Icono de la lista (3/12/2026, HI1 / PUB-0635)
+Un tramo `lista` admite `icono` (por defecto «✓»). En listas de riesgo o de avisos se usa «!»: una marca de visto bueno junto a un vuelo en riesgo dice lo contrario de lo que se quiere decir.

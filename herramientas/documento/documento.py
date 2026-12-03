@@ -197,7 +197,7 @@ def capa_lista(spec, t, pre):
     largo = sum(len(it['t']) > 22 for it in t["items"])
     denso = n >= 5 or (n == 4 and largo)
     ft, fd, pad, gap, ico, fc, ftot = (50, 31, 20, 20, 70, 54, 76) if denso else (62, 38, 34, 40, 90, 64, 88)
-    filas = "".join(f"""<div class="an fila" style="animation-delay:{pre + it.get('en', 0):.2f}s"><div class="ico">✓</div>
+    filas = "".join(f"""<div class="an fila" style="animation-delay:{pre + it.get('en', 0):.2f}s"><div class="ico">{html.escape(t.get("icono", "✓"))}</div>
 <div><div class="tit" style="font-size:{ft}px;color:#fff">{html.escape(it['t'])}</div><div style="font:600 {fd}px/1.25 Poppins;color:#dfe8ff;margin-top:4px">{html.escape(it['d'])}</div></div></div>""" for it in t["items"])
     ult = pre + max(it.get("en", 0) for it in t["items"]) + 0.6
     return _doc(f"""<div style="position:absolute;inset:0;background:rgba(11,31,68,.72)"></div><div class="pie"></div>

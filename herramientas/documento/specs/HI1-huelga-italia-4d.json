@@ -1,0 +1,117 @@
+{
+ "id": "HI1-huelga-italia-4d",
+ "categoria": "ACTUALIDAD",
+ "portada_pie": "Vuelos con Italia · ERREKLAMATU",
+ "titulo": [
+  "Huelga general en Italia mañana, viernes 4",
+  "*Comprueba hoy tu vuelo*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "Viernes 4",
+  "huelga en Italia"
+ ],
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "¿Vuelas mañana a Italia o desde Italia?",
+    "El viernes hay huelga general en todo el país,",
+    "y también afecta a los aeropuertos."
+   ],
+   "locucion": "¿Vuelas mañana a Italia o desde Italia? El viernes hay huelga general en todo el país, y también afecta a los aeropuertos.",
+   "voz": "../../../recursos/voces/huelga-italia/HI1-1.mp3",
+   "stock": "roma-noche-coliseo.mp4",
+   "modo": "marco",
+   "marco_y": 820
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "La huelga dura todo el día.",
+    "Solo están garantizados los vuelos que salen de Italia",
+    "entre las 7 y las 10 de la mañana",
+    "y entre las 6 y las 9 de la tarde."
+   ],
+   "locucion": "La huelga dura todo el día. Solo están garantizados los vuelos que salen de Italia entre las siete y las diez de la mañana, y entre las seis y las nueve de la tarde.",
+   "num": "LO QUE SE SABE",
+   "grande": "Garantizadas las salidas *de 7 a 10 h y de 18 a 21 h*",
+   "tam": 76,
+   "voz": "../../../recursos/voces/huelga-italia/HI1-2.mp3",
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "modo": "marco",
+   "planos": [
+    {"stock": "panel-salidas-cancelados-rojo_7578445.mp4", "desde": 0, "dur": 4.5},
+    {"stock": "pasajeros-preocupados-panel_7578374.mp4", "desde": 1}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "cabecera": "Con más riesgo en Euskal Herria",
+   "icono": "!",
+   "items": [
+    {"t": "Turín → Bilbao, 6:00", "d": "Wizz Air W4 6839", "palabra": "Turín"},
+    {"t": "Nápoles → Bilbao, 10:15", "d": "Vueling VY 2735", "palabra": "Nápoles"},
+    {"t": "Roma → Bilbao, 14:30", "d": "Vueling VY 3957", "palabra": "Roma a"},
+    {"t": "Bérgamo → Vitoria-Gasteiz, 15:50", "d": "Ryanair FR 3300", "palabra": "Bérgamo"}
+   ],
+   "total": ["Salen de Italia", "fuera de las horas garantizadas"],
+   "subtitulos": [
+    "En los aeropuertos vascos, los vuelos con más riesgo",
+    "son los que vuelven de Italia fuera de esas horas:",
+    "el de Turín, los de Nápoles y Roma a Bilbao,",
+    "y el de Bérgamo a Vitoria-Gasteiz."
+   ],
+   "locucion": "En los aeropuertos vascos, los vuelos con más riesgo son los que vuelven de Italia fuera de esas horas: el de Turín, los de Nápoles y Roma a Bilbao, y el de Bérgamo a Vitoria-Gasteiz.",
+   "voz": "../../../recursos/voces/huelga-italia/HI1-3.mp3",
+   "stock": "aviones-rodando-pista_831579.mp4",
+   "modo": "lleno",
+   "extra": 0.8
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Las aerolíneas todavía no han anunciado cancelaciones.",
+    "Comprueba hoy el estado de tu vuelo",
+    "en la web o en la aplicación de tu aerolínea."
+   ],
+   "locucion": "Las aerolíneas todavía no han anunciado cancelaciones. Comprueba hoy el estado de tu vuelo en la web o en la aplicación de tu aerolínea.",
+   "num": "QUÉ HACER HOY",
+   "grande": "Comprueba *hoy* el estado de tu vuelo",
+   "voz": "../../../recursos/voces/huelga-italia/HI1-4.mp3",
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+   "modo": "marco"
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Una huelga general no da derecho a indemnización.",
+    "Pero si te cancelan el vuelo, tú eliges:",
+    "el reembolso del billete u otro vuelo.",
+    "Y mientras esperas, comida y, si hace falta, hotel."
+   ],
+   "locucion": "Una huelga general no da derecho a indemnización. Pero si te cancelan el vuelo, tú eliges: el reembolso del billete u otro vuelo. Y mientras esperas, comida y, si hace falta, hotel.",
+   "num": "SI TE CANCELAN",
+   "grande": "Reembolso *u otro vuelo*, y comida o hotel",
+   "voz": "../../../recursos/voces/huelga-italia/HI1-5.mp3",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "modo": "marco",
+   "planos": [
+    {"stock": "mujer-aeropuerto-movil-panel_4390693.mp4", "desde": 0, "dur": 4.5},
+    {"stock": "hotel-recepcion-timbre_2800396.mp4", "desde": 0}
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te han cancelado el vuelo?",
+  "texto": "Te decimos qué puedes reclamar.",
+  "subtitulos": ["Llama al 944 027 596"],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004. Horarios programados a 3/12/2026. Imágenes de archivo."
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "portada_stock": "roma-noche-coliseo.mp4",
+ "portada_desde": 2,
+ "portada_modo": "marco"
+}
