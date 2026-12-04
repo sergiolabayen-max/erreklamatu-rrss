@@ -233,6 +233,104 @@ def cierre_doc(spec):
 <div style="margin-top:50px">{logo_caja(90)}</div></div>
 <div style="position:absolute;left:60px;right:60px;bottom:440px;text-align:center;color:#9fb3dd;font:400 22px Poppins">{html.escape(c.get('legal', ''))}</div>""")
 
+
+# ---------- Diseño «zonas» (4/12/2026, revisión con Sergio en las cinco redes) ----------
+# Medido sobre capturas de TikTok, Instagram, X, YouTube y Facebook: lo que se ve en todas va de y=300 a y=1330 y de
+# x=65 a x=900. Mismas zonas que los clips de TV: antetítulo y titular 290-470 (y siguientes), contenido hasta 1060,
+# subtítulos 1085-1250, nada a la derecha de 885 y sin logo arriba (va en la cortinilla de cierre).
+ZX0, ZX1 = 65, 885           # columna segura
+ZTOP, ZMID, ZSUB0, ZSUB1 = 290, 1060, 1085, 1250
+ENCAJA = """<script>
+// Encoge el texto de los bloques [data-max] hasta que su borde inferior quede por encima de data-max (px).
+window.addEventListener('load',()=>{document.querySelectorAll('[data-max]').forEach(el=>{
+ const lim=+el.dataset.max; let k=0; const fs=[...el.querySelectorAll('*'),el].filter(x=>getComputedStyle(x).fontSize);
+ const base=fs.map(x=>parseFloat(getComputedStyle(x).fontSize));
+ while(el.getBoundingClientRect().bottom>lim && k<40){k++; fs.forEach((x,i)=>x.style.fontSize=(base[i]*(1-0.025*k))+'px');}
+ el.dataset.encogido=k;});});
+</script>"""
+def _zdoc(cuerpo, extra_css=""):
+    return _doc(cuerpo + ENCAJA, extra_css + f"""
+.zpie{{position:absolute;left:0;right:0;top:960px;height:960px;background:linear-gradient(rgba(11,31,68,0),rgba(11,31,68,.9) 22%,rgba(11,31,68,.9) 40%,rgba(11,31,68,.55) 60%,rgba(11,31,68,0))}}
+.zcol{{position:absolute;left:{ZX0}px;width:{ZX1-ZX0}px}}""")
+
+def z_gancho(spec, fondo_img=None):
+    t = spec["titulo"]
+    bg = ""
+    if fondo_img:
+        bg = (f'<img src="{Path(fondo_img).resolve().as_uri()}" style="position:absolute;inset:0;width:{VW}px;height:{VH}px;object-fit:cover;'
+              f'object-position:{spec.get("portada_foto_x", 50)}% {spec.get("portada_foto_y", 50)}%">')
+    dato = spec.get("portada_dato")
+    franja = ""
+    if fondo_img and dato:   # miniatura: el dato clave dentro de la franja segura, sin huecos
+        franja = f"""<div class="zcol" style="top:{ZSUB0-160}px;text-align:center" data-max="{ZSUB1+60}">
+<div style="display:inline-block;background:{VERDE};color:{NAVY};padding:16px 34px 12px;box-shadow:8px 8px 0 rgba(0,0,0,.35)"><div class="tit" style="font-size:96px;text-shadow:none">{html.escape(dato[0])}</div></div>
+<div style="font:700 40px/1.25 Poppins,sans-serif;color:#fff;margin-top:20px;text-shadow:0 3px 10px rgba(0,0,0,.6)">{html.escape(dato[1])}</div></div>"""
+    return _zdoc(f"""{bg}<div class="zpie"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:1000px;background:linear-gradient(rgba(11,31,68,.96) 62%,rgba(11,31,68,0))"></div>
+<div class="zcol" style="top:{ZTOP}px;display:flex;flex-direction:column;gap:26px" data-max="{ZMID - 120}">
+<div><span class="pill">{_cat(spec)}</span></div>
+<div class="tit" style="font-size:{spec.get('titulo_tam', 76)}px;color:#fff">{html.escape(t[0])}</div>
+<div style="font:700 50px/1.22 Poppins,sans-serif;color:{VERDE}">{comic.marcado(t[1]).replace('<b>', '<b style="color:#fff">')}</div></div>{franja}""")
+
+def z_doc(spec, frag_png, marcas, size, t0, cita=None):
+    W = ZX1 - ZX0; k = W / size[0]; h = round(size[1] * k); top = 420
+    barras = "".join(f'<div class="bar" style="left:{(b[0]-6)*k}px;top:{(b[1]-2)*k}px;height:{(b[3]-b[1]+8)*k}px;width:{(b[2]-b[0]+12)*k}px;animation-delay:{t0+0.4+0.25*i:.2f}s"></div>' for i, b in enumerate(marcas))
+    tc = t0 + 0.4 + 0.25 * len(marcas) + 0.2
+    rot = spec.get("rotulo") or f"Sentencia del {spec.get('juzgado','')} · {spec.get('fecha','')}"
+    cita = cita if cita is not None else spec.get("cita", "")
+    return _zdoc(f"""<div class="fi" style="position:absolute;inset:0;background:linear-gradient(rgba(11,31,68,.9) 0,rgba(11,31,68,.88) 56%,rgba(11,31,68,.35) 74%,rgba(11,31,68,0) 88%);animation-delay:{t0-0.15:.2f}s"></div>
+<div class="zpie"></div>
+<div class="zcol an" style="top:{ZTOP}px;animation-delay:{t0:.2f}s"><span class="pill" style="font-size:26px">{_cat(spec)}</span>
+<div style="color:#fff;font:700 30px/1.3 Poppins;margin-top:16px">{html.escape(rot)}</div></div>
+<div class="zcol" style="top:{top + 30}px;display:flex;flex-direction:column;gap:34px" data-max="{ZMID}">
+<div class="an card" style="height:{h}px;animation-delay:{t0:.2f}s"><img src="{Path(frag_png).resolve().as_uri()}">{barras}</div>
+<div class="an" style="background:#fff;border-left:14px solid {VERDE};padding:22px 28px;box-shadow:0 14px 34px rgba(0,0,0,.45);animation-delay:{tc:.2f}s">
+<div style="font:500 40px/1.34 Lora,serif;color:{NAVY}">{comic.marcado(cita).replace('<b>','<b style="background:rgba(0,232,135,.55);color:#003378">')}</div>
+<div class="lbl" style="margin-top:14px;color:#5a6b8c;font-size:20px">{html.escape(spec.get("cita_etiqueta", "Texto literal de la sentencia"))}</div></div></div>""",
+f""".card{{position:relative;width:100%;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.5);flex:none}} .card img{{width:100%;height:100%;display:block}}
+.bar{{position:absolute;background:rgba(0,232,135,.5);transform-origin:left;transform:scaleX(0);animation:s .45s ease-out forwards;mix-blend-mode:multiply}}
+@keyframes s{{to{{transform:scaleX(1)}}}}""")
+
+def z_lista(spec, t, pre):
+    filas = "".join(f"""<div class="an fila" style="animation-delay:{pre + it.get('en', 0):.2f}s"><div class="ico">{html.escape(t.get("icono", "✓"))}</div>
+<div><div class="tit" style="font-size:54px;color:#fff">{html.escape(it['t'])}</div><div style="font:600 32px/1.25 Poppins;color:#dfe8ff;margin-top:4px">{html.escape(it['d'])}</div></div></div>""" for it in t["items"])
+    ult = pre + max(it.get("en", 0) for it in t["items"]) + 0.6
+    return _zdoc(f"""<div style="position:absolute;inset:0;background:linear-gradient(rgba(11,31,68,.84) 0,rgba(11,31,68,.8) 66%,rgba(11,31,68,.3) 80%,rgba(11,31,68,0) 92%)"></div>
+<div class="zcol" style="top:{ZTOP}px;display:flex;flex-direction:column;gap:22px" data-max="{ZSUB1}">
+<div><span class="pill" style="font-size:26px">{_cat(spec)}</span></div>
+<div class="tit" style="font-size:58px;color:#fff;margin:4px 0">{html.escape(t['cabecera'])}</div>
+{filas}
+<div class="an" style="margin-top:6px;background:{VERDE};color:{NAVY};padding:18px 28px;box-shadow:8px 8px 0 rgba(0,0,0,.4);animation-delay:{ult:.2f}s">
+<div style="font:600 32px Poppins">{html.escape(t['total'][0])}</div><div class="tit" style="font-size:84px;text-shadow:none">{html.escape(t['total'][1])}</div></div></div>""",
+f""".fila{{display:flex;gap:24px;align-items:center;background:rgba(255,255,255,.10);border-left:10px solid {VERDE};padding:22px 24px}}
+.ico{{flex:none;width:76px;height:76px;border-radius:50%;background:{VERDE};color:{NAVY};font:700 50px/76px Poppins;text-align:center}}""")
+
+ZMARCO_Y, ZMARCO_H = 300, 470
+def z_consejo(spec, t):
+    y = t.get('marco_y', ZMARCO_Y) + t.get('marco_h', ZMARCO_H) + 40
+    return _zdoc(f"""<div class="zpie"></div>
+<div class="zcol" style="top:{y}px;text-align:left" data-max="{ZMID}">
+{f'<div style="display:inline-block;margin-bottom:20px;background:{VERDE};color:{NAVY};font:800 34px Poppins;letter-spacing:2px;padding:8px 24px 4px">{html.escape(t["num"])}</div>' if t.get('num') else ''}
+<div class="tit" style="font-size:{t.get('tam', 80)}px;color:#fff">{comic.marcado(t['grande']).replace('<b>', f'<b style="color:{VERDE}">')}</div>
+<div style="margin-top:20px;color:#fff;font:700 40px/1.3 Poppins">{html.escape(t.get('pequeno',''))}</div>
+{f'<div style="display:inline-block;margin-top:22px;border:3px solid {VERDE};color:{VERDE};font:600 28px Poppins;padding:8px 20px">{html.escape(t["norma"])}</div>' if t.get('norma') else ''}</div>""")
+
+def z_cierre(spec):
+    c = spec["cierre"]
+    return _zdoc(f"""<div style="position:absolute;inset:0;background:{NAVY}"></div>
+<div class="zcol" style="top:380px;text-align:center;color:#fff" data-max="{ZSUB1}">
+<div class="tit" style="font-size:92px;color:{VERDE}">{html.escape(c.get('titulo', '¿Te ha pasado?'))}</div>
+<div style="font:600 40px/1.3 Poppins;margin-top:22px">{html.escape(c.get('texto', ''))}</div>
+<div style="display:inline-block;margin-top:34px;background:{VERDE};color:{NAVY};font:700 28px Poppins;padding:12px 24px;border-radius:4px">Consulta gratuita · Solo cobramos si ganamos</div>
+<div class="tit" style="font-size:108px;margin-top:44px">944 027 596</div>
+<div style="font:500 32px Poppins;margin-top:12px">info@erreklamatu.com · erreklamatu.com</div>
+<div style="margin-top:40px">{logo_caja(90)}</div></div>
+<div class="zcol" style="top:{ZSUB1+40}px;text-align:center;color:#9fb3dd;font:400 22px Poppins">{html.escape(c.get('legal', ''))}</div>""")
+
+def z_subtitulo(t):
+    return f"""<!doctype html><meta charset="utf-8"><style>body{{width:{VW}px;height:300px;background:transparent;margin:0}}</style><body>
+<div style="position:absolute;left:{ZX0+25}px;width:{ZX1-ZX0-30}px;top:20px;text-align:center;color:#fff;font:700 48px/1.28 Poppins,sans-serif;text-shadow:0 3px 10px rgba(0,0,0,.6)">{html.escape(t)}</div></body>"""
+
 MARCO_Y, MARCO_H = 300, 608
 def fondo(t, D, sal):
     """Fondo de vídeo de archivo de D segundos. modo «lleno»: a pantalla completa; «marco»: el vídeo apaisado en un recuadro
@@ -249,13 +347,13 @@ def fondo(t, D, sal):
         lista = Path(str(sal)).with_suffix(".txt"); lista.write_text("".join(f"file '{Path(x).resolve()}'\n" for x in partes))
         run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", 0, "-i", lista, "-c", "copy", sal); return
     src = t["stock"] if os.path.isabs(t["stock"]) else os.path.join(STOCK, t["stock"])
-    ss = t.get("desde", 0); z = t.get("zoom", 0.06)
+    ss = t.get("desde", 0); z = t.get("zoom", 0.06); MH = t.get("marco_h", MARCO_H)
     cover = f"scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH}"
     if t.get("modo", "lleno") == "lleno":
         fl = f"[0:v]fps=30,{cover},scale=w='{VW}*(1+{z}*t/{D})':h=-1:eval=frame,crop={VW}:{VH},format=yuv420p[v]"
     else:
         fl = (f"[0:v]fps=30,split[a][b];[a]{cover},boxblur=30:2,eq=brightness={t.get('oscurecer', -0.25)}[bg];"
-              f"[b]scale={VW}:{MARCO_H}:force_original_aspect_ratio=increase,crop={VW}:{MARCO_H},scale=w='{VW}*(1+{z}*t/{D})':h=-1:eval=frame,crop={VW}:{MARCO_H}[fg];[bg][fg]overlay=0:{t.get('marco_y', MARCO_Y)},format=yuv420p[v]")
+              f"[b]scale={VW}:{MH}:force_original_aspect_ratio=increase,crop={VW}:{MH},scale=w='{VW}*(1+{z}*t/{D})':h=-1:eval=frame,crop={VW}:{MH}[fg];[bg][fg]overlay=0:{t.get('marco_y', MARCO_Y)},format=yuv420p[v]")
     run("ffmpeg", "-v", "error", "-y", "-stream_loop", -1, "-ss", ss, "-i", src, "-t", D, "-filter_complex", fl, "-map", "[v]", "-an", "-r", 30, "-c:v", "libx264", "-crf", 18, sal)
 
 def fotogramas(nav, doc, D, carpeta):
@@ -284,36 +382,39 @@ def video(spec, out, nav):
         a = f"{out}/voz/{n:02d}.wav"; va = dur(a) if os.path.exists(a) else 0
         D = round(PRE + va + comic.POST + float(t.get("extra", 0)), 3) if va else float(t.get("dur", 2.5))
         sal = tmp / f"f{n:02d}.mp4"
+        Z = spec.get("diseno") == "zonas"
+        if Z and t["tipo"] == "consejo": t.setdefault("marco_h", ZMARCO_H); t.setdefault("marco_y", ZMARCO_Y)
         frases = t.get("subtitulos") or []; tot = sum(len(f) for f in frases) or 1
+        if Z and t["tipo"] == "cierre": frases = []   # en «zonas» el teléfono ya sale en grande en la cortinilla
         subs = []; t0 = PRE
         for j, f in enumerate(frases):
-            dd = (va or D) * len(f) / tot; sp = tmp / f"sub-{n}-{j}.png"; nav.png(subtitulo_html(f), sp, VW, 300, transparente=True)
+            dd = (va or D) * len(f) / tot; sp = tmp / f"sub-{n}-{j}.png"; nav.png(z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
             subs.append((sp, t0, t0 + dd)); t0 += dd
         if t["tipo"] == "cierre":
-            p = tmp / "cierre.png"; nav.png(cierre_doc(spec), p, VW, VH)
+            p = tmp / "cierre.png"; nav.png(z_cierre(spec) if Z else cierre_doc(spec), p, VW, VH)
             ins = ["-loop", 1, "-t", D, "-i", p]; fl = ["[0:v]fps=30,format=rgba[c0]"]; cur = "[c0]"
         else:
             bg = tmp / f"bg{n:02d}.mp4"; fondo(t, D, bg)
-            if t["tipo"] == "gancho": doc = capa_gancho(spec)
+            if t["tipo"] == "gancho": doc = z_gancho(spec) if Z else capa_gancho(spec)
             elif t["tipo"] == "doc":
-                frag, meta = frag_de(n); doc = capa_doc(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
+                frag, meta = frag_de(n); doc = (z_doc if Z else capa_doc)(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
             elif t["tipo"] == "lista":
                 loc = t.get("locucion", "")
                 for it in t["items"]:      # «palabra»: la partida entra cuando la voz la nombra (reparto por caracteres)
                     if it.get("palabra") and va and loc.find(it["palabra"]) >= 0:
                         it["en"] = round(max(0, va * loc.find(it["palabra"]) / len(loc) - 0.2), 2)
-                doc = capa_lista(spec, t, PRE)
-            else: doc = capa_consejo(spec, t)
+                doc = z_lista(spec, t, PRE) if Z else capa_lista(spec, t, PRE)
+            else: doc = z_consejo(spec, t) if Z else capa_consejo(spec, t)
             fr = tmp / f"fr{n:02d}"; fotogramas(nav, doc, D, fr)
             ins = ["-i", bg, "-framerate", 30, "-i", fr / "%04d.png"]; fl = ["[0:v][1:v]overlay=0:0:format=auto[c0]"]; cur = "[c0]"
             if t["tipo"] == "gancho":     # portada del vídeo (miniatura): un fotograma del fondo con el titular
                 fimg = tmp / "fondo-portada.jpg"; pf = spec.get("portada_stock", t["stock"]); pf = pf if os.path.isabs(pf) else os.path.join(STOCK, pf)
                 run("ffmpeg", "-v", "error", "-y", "-ss", spec.get("portada_desde", t.get("desde", 0) + 1), "-i", pf, "-frames:v", 1, "-q:v", 2, fimg)
-                nav.png(capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
+                nav.png(z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
         k0 = 1 if t["tipo"] == "cierre" else 2
         for j, (sp, a0, a1) in enumerate(subs):
             ins += ["-loop", 1, "-t", D, "-i", sp]
-            y = 1590 if t["tipo"] == "cierre" else 1500
+            y = (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
             fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='between(t,{a0:.3f},{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
         fl.append(f"{cur}{'fade=t=in:st=0:d=0.2,' if n == 1 else ''}format=yuv420p[v]")
         run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-t", D, "-r", 30, "-c:v", "libx264", "-crf", 18, sal)

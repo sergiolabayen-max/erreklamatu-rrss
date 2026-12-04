@@ -1,0 +1,163 @@
+{
+ "id": "D30-qatar-doha",
+ "diseno": "zonas",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D30.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 13 de Bilbo · 1 de septiembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Qatar les exigía un papel para probar el overbooking",
+  "La jueza le contestó con *una pregunta*"
+ ],
+ "titulo_tam": 72,
+ "portada_dato": [
+  "1.217,46 €",
+  "para 2 pasajeros: 608,73 € a cada uno"
+ ],
+ "portada_stock": "doha-skyline-atardecer.mp4",
+ "portada_desde": 3,
+ "portada_foto_y": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Qatar Airways les dejó en tierra en Doha por overbooking.",
+    "Para no pagar, les pedía un certificado de denegación de embarque.",
+    "Pero la jueza le hizo una pregunta muy sencilla."
+   ],
+   "locucion": "Qatar Airways les dejó en tierra en Doha por overbooking. Para no pagar, les pedía un certificado de denegación de embarque. Pero la jueza le hizo una pregunta muy sencilla.",
+   "voz": "../../../recursos/voces/qatar-doha/QA-1.mp3",
+   "modo": "lleno",
+   "stock": "doha-skyline-atardecer.mp4",
+   "planos": [
+    {
+     "stock": "doha-skyline-atardecer.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "empleada-mostrador-pasajero_1833528.mp4",
+     "desde": 3
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "puede ser exigido al pasajero que aporte lo que la demadada indica, un",
+    "certificado de denegacion de embarque, que ni siquiera consta que esta",
+    "concreta aerolínea expida"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… no *puede ser exigido al pasajero que aporte lo que la demadada indica, un certificado de denegacion de embarque, que ni siquiera consta que esta concreta aerolínea expida*…»",
+   "subtitulos": [
+    "Pedía un papel que, según la jueza,",
+    "ni siquiera consta que Qatar entregue.",
+    "Y eso no se le puede exigir al pasajero."
+   ],
+   "locucion": "Pedía un papel que, según la jueza, ni siquiera consta que Qatar entregue. Y eso no se le puede exigir al pasajero.",
+   "voz": "../../../recursos/voces/qatar-doha/QA-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "planos": [
+    {
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Lo relevante es que la propia demandada reubicó sin coste a los pasajeros",
+    "en otro vuelo, lo que claramente pone de manifiesto que no es que éstos",
+    "llegaran tarde o no se presentaran"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Lo relevante es que la propia demandada reubicó sin coste a los pasajeros en otro vuelo, lo que claramente pone de manifiesto que no es que éstos llegaran tarde o no se presentaran*…»",
+   "subtitulos": [
+    "Y la pregunta: si no hubo overbooking,",
+    "¿por qué Qatar los recolocó gratis en otro vuelo?",
+    "Si hubieran llegado tarde, no tendría sentido que les diera otro vuelo."
+   ],
+   "locucion": "Y la pregunta: si no hubo overbooking, ¿por qué Qatar los recolocó gratis en otro vuelo? Si hubieran llegado tarde, no tendría sentido que les diera otro vuelo.",
+   "voz": "../../../recursos/voces/qatar-doha/QA-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+   "planos": [
+    {
+     "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Qatar tendrá que pagarles: seiscientos ocho euros a cada uno de los dos pasajeros, más los intereses y las costas.",
+   "voz": "../../../recursos/voces/qatar-doha/QA-4.mp3",
+   "cabecera": "Lo que Qatar tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "1.217,46 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "608,73 € a cada uno",
+     "d": "por quedarse en tierra (Convenio de Montreal)",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "modo": "lleno",
+   "stock": "avion-despegando-atardecer_3036567.mp4",
+   "desde": 0
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te dejan en tierra por overbooking, pide por escrito el motivo,",
+    "y guarda la tarjeta de embarque y el nuevo billete que te den:",
+    "demuestran lo que pasó."
+   ],
+   "locucion": "Si te dejan en tierra por overbooking, pide por escrito el motivo, y guarda la tarjeta de embarque y el nuevo billete que te den: demuestran lo que pasó.",
+   "voz": "../../../recursos/voces/qatar-doha/QA-5.mp3",
+   "grande": "¿Overbooking? *Guarda la tarjeta y el billete nuevo*",
+   "pequeno": "Pide por escrito el motivo: demuestran lo que pasó.",
+   "norma": "Convenio de Montreal de 1999, art. 19",
+   "modo": "marco",
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "desde": 0
+  }
+ ]
+}

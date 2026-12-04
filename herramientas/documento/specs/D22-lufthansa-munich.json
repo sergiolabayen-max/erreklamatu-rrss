@@ -1,0 +1,172 @@
+{
+ "id": "D22-lufthansa-munich",
+ "diseno": "zonas",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D22.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 19 de septiembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Lufthansa les hizo perder la conexión en Múnich y se quedaron allí tres días",
+  "Su prueba de la nieve: *fotos del día siguiente*"
+ ],
+ "titulo_tam": 72,
+ "portada_dato": [
+  "3.980,68 €",
+  "para 2 pasajeros: la nieve no quedó probada"
+ ],
+ "portada_stock": "munich-dron_690454.mp4",
+ "portada_desde": 3,
+ "portada_foto_y": 50,
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Lufthansa les hizo perder la conexión en Múnich,",
+    "y se quedaron allí tres días.",
+    "Su excusa: la nieve.",
+    "Su prueba: fotos de aviones helados… del día siguiente."
+   ],
+   "locucion": "Lufthansa les hizo perder la conexión en Múnich, y se quedaron allí tres días. Su excusa: la nieve. Su prueba: fotos de aviones helados... del día siguiente.",
+   "voz": "../../../recursos/voces/lufthansa-munich/LM-1.mp3",
+   "modo": "lleno",
+   "stock": "munich-dron_690454.mp4",
+   "planos": [
+    {
+     "stock": "munich-dron_690454.mp4",
+     "desde": 1,
+     "dur": 4.5
+    },
+    {
+     "stock": "deshielo-ala-avion_768192.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "únicamente se aportan fotografías en las que aparecen aviones",
+    "cubiertos de hielo en fecha 2 de diciembre (al día siguiente del vuelo de los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«Sin embargo, *únicamente se aportan fotografías en las que aparecen aviones cubiertos de hielo en fecha 2 de diciembre (al día siguiente del vuelo de los actores)*.»",
+   "subtitulos": [
+    "Dos pasajeros iban de Bilbo a Varsovia.",
+    "Su primer vuelo, el LH1825, salió con casi dos horas de retraso.",
+    "Lufthansa alegó frío extremo, pero solo aportó fotos del día después."
+   ],
+   "locucion": "Dos pasajeros iban de Bilbo a Varsovia. Su primer vuelo, el LH1825, salió con casi dos horas de retraso. Lufthansa alegó frío extremo, pero solo aportó fotos del día después.",
+   "voz": "../../../recursos/voces/lufthansa-munich/LM-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+   "planos": [
+    {
+     "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "deshielo-ala-avion_768192.mp4",
+     "desde": 8
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "si el vuelo inicial hubiera salido en tiempo (11.35 horas), los",
+    "demandantes habrían podido tomar la conexión en Múnich y haber llegado a"
+   ],
+   "margen": [
+    40,
+    60
+   ],
+   "cita": "«… *si el vuelo inicial hubiera salido en tiempo (11.35 horas), los demandantes habrían podido tomar la conexión en Múnich y haber llegado a destino*…»",
+   "subtitulos": [
+    "Y la jueza lo tiene claro:",
+    "si el vuelo hubiera salido a su hora, habrían cogido la conexión en Múnich",
+    "y habrían llegado a su destino."
+   ],
+   "locucion": "Y la jueza lo tiene claro: si el vuelo hubiera salido a su hora, habrían cogido la conexión en Múnich y habrían llegado a su destino.",
+   "voz": "../../../recursos/voces/lufthansa-munich/LM-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada uno, mil quinientos noventa euros a cada uno de gastos de esos tres días, y además los intereses y las costas.",
+   "voz": "../../../recursos/voces/lufthansa-munich/LM-4.mp3",
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "3.980,68 €"
+   ],
+   "extra": 1.2,
+   "items": [
+    {
+     "t": "400 € a cada uno",
+     "d": "de compensación por el retraso",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "1.590,34 € a cada uno",
+     "d": "de gastos: hotel, transporte y comidas",
+     "palabra": "mil quinientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "modo": "lleno",
+   "stock": "aviones-aeropuerto-noche_3031375.mp4",
+   "desde": 1
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si pierdes la conexión porque tu primer vuelo sale tarde,",
+    "lo que cuenta es la hora de llegada a tu destino final.",
+    "Si llegas con 3 horas o más de retraso, puedes reclamar. Tienes cinco años."
+   ],
+   "locucion": "Si pierdes la conexión porque tu primer vuelo sale tarde, lo que cuenta es la hora de llegada a tu destino final. Si llegas con tres horas o más de retraso, puedes reclamar. Tienes cinco años.",
+   "voz": "../../../recursos/voces/lufthansa-munich/LM-5.mp3",
+   "grande": "¿Conexión perdida? *Cuenta la llegada al destino final*",
+   "pequeno": "Con 3 horas o más de retraso al llegar, puedes reclamar. Tienes 5 años.",
+   "norma": "Reglamento (CE) 261/2004, art. 7 · TJUE, asunto C-11/11",
+   "modo": "marco",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "desde": 1
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, art. 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3"
+}

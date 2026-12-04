@@ -1,0 +1,166 @@
+{
+ "id": "D26-transavia-paris",
+ "diseno": "zonas",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D26.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 25 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Transavia culpó a la huelga de controladores",
+  "Pero su propio correo decía *«causas operacionales»*"
+ ],
+ "titulo_tam": 72,
+ "portada_dato": [
+  "2.485,44 €",
+  "para 6 pasajeros"
+ ],
+ "portada_stock": "paris-torre-eiffel-aerea.mp4",
+ "portada_desde": 1,
+ "portada_foto_y": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Había huelga de controladores en Francia,",
+    "y Transavia se agarró a ella para no pagar.",
+    "Pero su propio correo decía otra cosa: causas operacionales.",
+    "La jueza le obliga a pagar casi 2.500 € a estos 6 pasajeros."
+   ],
+   "locucion": "Había huelga de controladores en Francia, y Transavia se agarró a ella para no pagar. Pero su propio correo decía otra cosa: causas operacionales. La jueza le obliga a pagar casi dos mil quinientos euros a estos seis pasajeros.",
+   "voz": "../../../recursos/voces/transavia-paris/TV-1.mp3",
+   "modo": "lleno",
+   "stock": "paris-torre-eiffel-aerea.mp4",
+   "planos": [
+    {
+     "stock": "paris-torre-eiffel-aerea.mp4",
+     "desde": 0,
+     "dur": 6
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "estos se hizo constar que la misma se debía a causas operacionales."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… en el correo electrónico remitido a *estos se hizo constar que la misma se debía a causas operacionales.*»",
+   "subtitulos": [
+    "Su vuelo de París a Bilbo, el V4646, se canceló dos días antes.",
+    "Y el correo que recibieron hablaba de causas operacionales,",
+    "no de la huelga."
+   ],
+   "locucion": "Su vuelo de París a Bilbo, el V4646, se canceló dos días antes. Y el correo que recibieron hablaba de causas operacionales, no de la huelga.",
+   "voz": "../../../recursos/voces/transavia-paris/TV-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "pareja-preocupada-movil-papeles_9218505.mp4",
+   "planos": [
+    {
+     "stock": "pareja-preocupada-movil-papeles_9218505.mp4",
+     "desde": 3
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "circunstancia extraordinaria en la fecha del vuelo (huelga de",
+    "controladores aéreos), no se ha probado que esta fuera la causa de la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… aun cuando se acredita la existencia de una *circunstancia extraordinaria en la fecha del vuelo (huelga de controladores aéreos), no se ha probado que esta fuera la causa de la cancelación*…»",
+   "subtitulos": [
+    "Para la jueza, que hubiera huelga ese día no basta:",
+    "Transavia tenía que probar que la huelga",
+    "fue la causa de su cancelación. Y no lo probó."
+   ],
+   "locucion": "Para la jueza, que hubiera huelga ese día no basta: Transavia tenía que probar que la huelga fue la causa de su cancelación. Y no lo probó.",
+   "voz": "../../../recursos/voces/transavia-paris/TV-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "aviones-rodando-pista_831579.mp4",
+   "planos": [
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 4
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Transavia tendrá que pagarles: doscientos cincuenta euros a cada uno, ciento sesenta y cuatro euros a cada uno de hotel y parking, y además los intereses y las costas.",
+   "voz": "../../../recursos/voces/transavia-paris/TV-4.mp3",
+   "cabecera": "Lo que Transavia tendrá que pagarles",
+   "total": [
+    "En total, para los 6:",
+    "2.485,44 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "250 € a cada uno",
+     "d": "de compensación por la cancelación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "164,24 € a cada uno",
+     "d": "de hotel y parking",
+     "palabra": "ciento sesenta"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "modo": "lleno",
+   "stock": "hotel-recepcion-timbre_2800396.mp4",
+   "desde": 1
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo en un día de huelga, guarda el correo de la aerolínea:",
+    "lo que diga sobre la causa importa.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo en un día de huelga, guarda el correo de la aerolínea: lo que diga sobre la causa importa. Tienes cinco años para reclamar.",
+   "voz": "../../../recursos/voces/transavia-paris/TV-5.mp3",
+   "grande": "¿Cancelación en día de huelga? *Guarda el correo de la aerolínea*",
+   "pequeno": "Lo que diga sobre la causa importa. Tienes 5 años para reclamar.",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7",
+   "modo": "marco",
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "desde": 1
+  }
+ ]
+}

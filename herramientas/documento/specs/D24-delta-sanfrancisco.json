@@ -1,0 +1,188 @@
+{
+ "id": "D24-delta-sanfrancisco",
+ "diseno": "zonas",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D24.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 10 de Bilbo · 2 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Volaron de Bilbo a San Francisco con Delta y les pasó de todo",
+  "Conexión perdida, maletas que no llegaron y *un día de retraso* a la vuelta"
+ ],
+ "titulo_tam": 72,
+ "portada_dato": [
+  "5.850 €",
+  "para 3 pasajeros: 1.950 € a cada uno"
+ ],
+ "portada_stock": "golden-gate-aerea.mp4",
+ "portada_desde": 4,
+ "portada_foto_y": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004 y Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "3 pasajeros volaron de Bilbo a San Francisco con Delta,",
+    "y les pasó de todo: conexión perdida, maletas que no llegaron,",
+    "otra conexión perdida a la vuelta y un día entero de retraso.",
+    "La jueza obliga a Delta a pagarles 5.850 €."
+   ],
+   "locucion": "Tres pasajeros volaron de Bilbo a San Francisco con Delta, y les pasó de todo: conexión perdida, maletas que no llegaron, otra conexión perdida a la vuelta y un día entero de retraso. La jueza obliga a Delta a pagarles cinco mil ochocientos cincuenta euros.",
+   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-1.mp3",
+   "modo": "lleno",
+   "stock": "golden-gate-aerea.mp4",
+   "planos": [
+    {
+     "stock": "golden-gate-aerea.mp4",
+     "desde": 2,
+     "dur": 6
+    },
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "El retraso de 7 horas respecto a la hora prevista de llegada queda",
+    "indemnización de 600 euros por pasajero resulta conforme con los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*El retraso de 7 horas respecto a la hora prevista de llegada queda acreditado* […] *la indemnización de 600 euros por pasajero resulta conforme*…»",
+   "subtitulos": [
+    "A la ida, el retraso del vuelo de Bilbo a París",
+    "les hizo perder la conexión, y llegaron a San Francisco 7 horas tarde.",
+    "600 € a cada uno, por el reglamento europeo."
+   ],
+   "locucion": "A la ida, el retraso del vuelo de Bilbo a París les hizo perder la conexión, y llegaron a San Francisco siete horas tarde. Seiscientos euros a cada uno, por el reglamento europeo.",
+   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "avion-despegando-frontal_3007629.mp4",
+   "planos": [
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 8,
+     "dur": 6
+    },
+    {
+     "stock": "golden-gate-aerea.mp4",
+     "desde": 14
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "En el presente caso, la indemnización de 1.200 euros por pasajero,",
+    "que respeta el límite de 4.150 DEG por pasajero, se considera adecuada,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*En el presente caso, la indemnización de 1.200 euros por pasajero, que respeta el límite de 4.150 DEG por pasajero, se considera adecuada*…»",
+   "subtitulos": [
+    "A la vuelta, desde Phoenix, el reglamento europeo no se aplicaba.",
+    "Pero la jueza aplicó el Convenio de Montreal:",
+    "24 horas de retraso y dos conexiones perdidas",
+    "merecen otros 1.200 € por persona."
+   ],
+   "locucion": "A la vuelta, desde Phoenix, el reglamento europeo no se aplicaba. Pero la jueza aplicó el Convenio de Montreal: veinticuatro horas de retraso y dos conexiones perdidas merecen otros mil doscientos euros por persona.",
+   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 8,
+     "dur": 7
+    },
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 6
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Delta tendrá que pagarles: seiscientos euros a cada uno por la ida, mil doscientos por la vuelta y ciento cincuenta por las maletas que llegaron dos días tarde. Además, los intereses y las costas.",
+   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-4.mp3",
+   "cabecera": "Lo que Delta tendrá que pagarles",
+   "total": [
+    "En total, para los 3:",
+    "5.850 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "por la ida (Reglamento europeo)",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "1.200 € a cada uno",
+     "d": "por la vuelta (Convenio de Montreal)",
+     "palabra": "mil doscientos"
+    },
+    {
+     "t": "150 € a cada uno",
+     "d": "por las maletas, que llegaron 2 días tarde",
+     "palabra": "ciento cincuenta"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "modo": "lleno",
+   "stock": "pasajeros-recogiendo-maletas-cinta_5321253.mp4",
+   "desde": 2
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Un detalle: 38 € de compras no se los dieron,",
+    "porque los tiques estaban en inglés, sin traducir, y no se veía qué habían comprado.",
+    "Guarda los tiques y, si están en otro idioma, tradúcelos al reclamar."
+   ],
+   "locucion": "Un detalle: treinta y ocho euros de compras no se los dieron, porque los tiques estaban en inglés, sin traducir, y no se veía qué habían comprado. Guarda los tiques y, si están en otro idioma, tradúcelos al reclamar.",
+   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-5.mp3",
+   "grande": "¿Tiques en otro idioma? *Tradúcelos al reclamar*",
+   "pequeno": "Y que se vea qué compraste: ropa, aseo… lo que te faltó por no tener la maleta.",
+   "norma": "Convenio de Montreal de 1999, arts. 19 y 22",
+   "modo": "marco",
+   "stock": "ticket-impresora_7668855.mp4",
+   "desde": 0
+  }
+ ]
+}

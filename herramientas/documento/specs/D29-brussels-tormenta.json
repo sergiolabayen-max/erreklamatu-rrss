@@ -1,0 +1,173 @@
+{
+ "id": "D29-brussels-tormenta",
+ "diseno": "zonas",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D29.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 9 de Bilbo · 14 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Una tormenta les canceló el vuelo y no hubo compensación",
+  "Aun así, Brussels Airlines *tuvo que pagar*"
+ ],
+ "titulo_tam": 72,
+ "portada_dato": [
+  "2.864,80 €",
+  "de hoteles, cena, parking y billetes sin usar"
+ ],
+ "portada_stock": "pista-noche-rayos.mp4",
+ "portada_desde": 2,
+ "portada_foto_y": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 8, 9 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una tormenta en Bruselas les canceló el vuelo desde Bilbo.",
+    "No hubo compensación, porque fue una causa extraordinaria.",
+    "Pero Brussels Airlines ha tenido que pagarles casi 3.000 € igualmente."
+   ],
+   "locucion": "Una tormenta en Bruselas les canceló el vuelo desde Bilbo. No hubo compensación, porque fue una causa extraordinaria. Pero Brussels Airlines ha tenido que pagarles casi tres mil euros igualmente.",
+   "voz": "../../../recursos/voces/brussels-tormenta/BA-1.mp3",
+   "modo": "lleno",
+   "stock": "pista-noche-rayos.mp4",
+   "planos": [
+    {
+     "stock": "pista-noche-rayos.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "bruselas-grand-place-aerea_9198535.mp4",
+     "desde": 0
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "fuerza mayor de naturaleza metereológica que se ha demostrado"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *fuerza mayor de naturaleza metereológica que se ha demostrado* concurrente en el caso de autos.»",
+   "subtitulos": [
+    "La jueza dio por buena la tormenta:",
+    "fue una circunstancia extraordinaria,",
+    "así que no hay compensación de 400 €."
+   ],
+   "locucion": "La jueza dio por buena la tormenta: fue una circunstancia extraordinaria, así que no hay compensación de cuatrocientos euros.",
+   "voz": "../../../recursos/voces/brussels-tormenta/BA-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "pista-noche-rayos.mp4",
+   "planos": [
+    {
+     "stock": "pista-noche-rayos.mp4",
+     "desde": 7
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "la espera y cena correspondiente siendo perfectamente compatible como",
+    "establece reiterada jurisprudencia la posibilidad de reclamar los mismos al",
+    "margen del meritado derecho o no de compensación"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *siendo perfectamente compatible como establece reiterada jurisprudencia la posibilidad de reclamar los mismos al margen del meritado derecho o no de compensación*…»",
+   "subtitulos": [
+    "Pero eso no libra a la aerolínea de lo demás:",
+    "el hotel y la cena de la noche de espera,",
+    "el hotel y el parking que ya tenían pagados en Alemania,",
+    "y los billetes de vuelta que no pudieron usar."
+   ],
+   "locucion": "Pero eso no libra a la aerolínea de lo demás: el hotel y la cena de la noche de espera, el hotel y el parking que ya tenían pagados en Alemania, y los billetes de vuelta que no pudieron usar.",
+   "voz": "../../../recursos/voces/brussels-tormenta/BA-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "hotel-recepcion-timbre_2800396.mp4",
+   "planos": [
+    {
+     "stock": "hotel-recepcion-timbre_2800396.mp4",
+     "desde": 0,
+     "dur": 7
+    },
+    {
+     "stock": "pareja-recepcion-hotel_2384284.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Brussels Airlines tendrá que pagarles: mil cuatrocientos ochenta y dos euros de hoteles, cena y parking, y mil trescientos ochenta y dos euros de los billetes de vuelta. Más los intereses.",
+   "voz": "../../../recursos/voces/brussels-tormenta/BA-4.mp3",
+   "cabecera": "Lo que Brussels Airlines tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.864,80 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.482,24 €",
+     "d": "de hoteles, cena y parking",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "1.382,56 €",
+     "d": "de los billetes de vuelta que no pudieron usar",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(sin costas: la demanda se estimó en parte)",
+     "palabra": "intereses"
+    }
+   ],
+   "modo": "lleno",
+   "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+   "desde": 4
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Aunque la causa sea extraordinaria, como una tormenta o una huelga,",
+    "la aerolínea te debe la atención durante la espera",
+    "y el reembolso de lo que no uses.",
+    "Guarda todas las facturas. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Aunque la causa sea extraordinaria, como una tormenta o una huelga, la aerolínea te debe la atención durante la espera y el reembolso de lo que no uses. Guarda todas las facturas. Tienes cinco años para reclamar.",
+   "voz": "../../../recursos/voces/brussels-tormenta/BA-5.mp3",
+   "grande": "¿Causa extraordinaria? *Los gastos se reclaman igual*",
+   "pequeno": "Guarda todas las facturas. Tienes 5 años para reclamar.",
+   "norma": "Reglamento (CE) 261/2004, arts. 8, 9 y 12",
+   "modo": "marco",
+   "stock": "pareja-preocupada-movil-papeles_9218505.mp4",
+   "desde": 2
+  }
+ ]
+}

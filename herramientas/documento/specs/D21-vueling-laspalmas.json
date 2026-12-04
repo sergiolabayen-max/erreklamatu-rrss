@@ -1,0 +1,180 @@
+{
+ "id": "D21-vueling-laspalmas",
+ "diseno": "zonas",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D21.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 12 de Bilbo · 20 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Una maleta tardó 25 días en llegar a Las Palmas, y Vueling ni contestó a la demanda",
+  "*El máximo legal* para el que más esperó"
+ ],
+ "titulo_tam": 72,
+ "portada_dato": [
+  "3.099,76 €",
+  "para los 3 pasajeros, con las costas"
+ ],
+ "portada_stock": "mujer-cinta-equipajes_5951.mp4",
+ "portada_desde": 3,
+ "portada_foto_y": 50,
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling perdió sus tres maletas en el vuelo de Bilbo a Las Palmas.",
+    "Una tardó 25 días en aparecer.",
+    "El juez obliga a la aerolínea a pagarles más de 3.000 €."
+   ],
+   "locucion": "Vueling perdió sus tres maletas en el vuelo de Bilbo a Las Palmas. Una tardó veinticinco días en aparecer. El juez obliga a la aerolínea a pagarles más de tres mil euros.",
+   "voz": "../../../recursos/voces/vueling-laspalmas/VL-1.mp3",
+   "modo": "lleno",
+   "stock": "las-canteras-gran-canaria_3449043.mp4",
+   "planos": [
+    {
+     "stock": "las-canteras-gran-canaria_3449043.mp4",
+     "desde": 1,
+     "dur": 4
+    },
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 11,
+   "subrayar": [
+    "a quien le fue entregada la maleta 25 días",
+    "después de la fecha de llegada a destino",
+    "encontrándose en una zona alejada del",
+    "lugar de origen y durante un periodo de tiempo previsiblemente vacacional,",
+    "fácilmente advertible que se generaron molestias"
+   ],
+   "margen": [
+    40,
+    40
+   ],
+   "cita": "«… a quien le fue entregada la maleta *25 días después de la fecha de llegada a destino* (…) *encontrándose en una zona alejada del lugar de origen y durante un periodo de tiempo previsiblemente vacacional*, resulta fácilmente advertible que *se generaron molestias*…»",
+   "subtitulos": [
+    "Para el juez, estar lejos de casa, en plenas vacaciones y sin tu equipaje,",
+    "genera unas molestias que hay que pagar."
+   ],
+   "locucion": "Para el juez, estar lejos de casa, en plenas vacaciones y sin tu equipaje, genera unas molestias que hay que pagar.",
+   "voz": "../../../recursos/voces/vueling-laspalmas/VL-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "las-canteras-gran-canaria_3449043.mp4",
+   "planos": [
+    {
+     "stock": "las-canteras-gran-canaria_3449043.mp4",
+     "desde": 8,
+     "dur": 4
+    },
+    {
+     "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "estimamos que los PIR sirven de",
+    "protesta, a los efectos establecidos en el artículo 31 del Convenio de Montreal",
+    "Precisamente, este es el caso del documento 4,"
+   ],
+   "margen": [
+    40,
+    60
+   ],
+   "cita": "«… *los PIR sirven de protesta, a los efectos establecidos en el artículo 31 del Convenio de Montreal* (…) *Precisamente, este es el caso del documento 4*, donde se deja constancia de un \"parte de irregularidad de equipaje\" expedido por la entidad hoy demandada.»",
+   "subtitulos": [
+    "Y el parte de equipaje que hicieron en el aeropuerto",
+    "ya cuenta como reclamación ante la aerolínea.",
+    "Vueling, por cierto, ni siquiera contestó a la demanda."
+   ],
+   "locucion": "Y el parte de equipaje que hicieron en el aeropuerto ya cuenta como reclamación ante la aerolínea. Vueling, por cierto, ni siquiera contestó a la demanda.",
+   "voz": "../../../recursos/voces/vueling-laspalmas/VL-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "modo": "lleno",
+   "stock": "mostrador-pasajera-documento_2289936.mp4",
+   "planos": [
+    {
+     "stock": "mostrador-pasajera-documento_2289936.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: mil quinientos noventa y tres euros al pasajero que esperó veinticinco días, el máximo que permite el Convenio de Montreal; setecientos veinte y cuatrocientos ochenta euros a los otros dos; la ropa y los productos que tuvieron que comprar; y las costas.",
+   "voz": "../../../recursos/voces/vueling-laspalmas/VL-4.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 3:",
+    "3.099,76 €"
+   ],
+   "extra": 1.2,
+   "items": [
+    {
+     "t": "1.593,45 €",
+     "d": "al que esperó 25 días: el máximo del Convenio de Montreal",
+     "palabra": "mil quinientos"
+    },
+    {
+     "t": "720 € y 480 €",
+     "d": "a los otros dos pasajeros",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "306,31 €",
+     "d": "de ropa y productos de uso diario",
+     "palabra": "ropa"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "modo": "lleno",
+   "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+   "desde": 1
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "¿Llegas y tu maleta no?",
+    "Antes de salir del aeropuerto, haz el parte en el mostrador de la aerolínea.",
+    "Guarda los tiques de lo que compres.",
+    "Y reclama también por escrito en los 21 días siguientes a recibir la maleta."
+   ],
+   "locucion": "¿Llegas y tu maleta no? Antes de salir del aeropuerto, haz el parte en el mostrador de la aerolínea. Guarda los tiques de lo que compres. Y reclama también por escrito dentro de los veintiún días siguientes a recibir la maleta.",
+   "voz": "../../../recursos/voces/vueling-laspalmas/VL-5.mp3",
+   "grande": "¿Tu maleta no llega? *Haz el parte antes de salir*",
+   "pequeno": "Guarda los tiques de lo que compres y reclama por escrito en 21 días desde que te la entreguen.",
+   "norma": "Convenio de Montreal, arts. 22 y 31",
+   "modo": "marco",
+   "stock": "zona-equipajes-mostradores_7387456.mp4",
+   "desde": 1
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal, arts. 19, 22 y 31. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3"
+}
