@@ -183,3 +183,13 @@ Rotación (Sergio, 30/10/2026): no repetir el mismo vídeo de archivo en piezas 
 | `sevilla-plaza-espana-aerea_5944130.mp4` | Magnific, «Famous Plaza de Espana With North Tower in Maria Luisa Park, Seville» (BlackBoxGuild) | 04/12/2026 | Real, 1280 × 720, 22 s | D55 |
 | `mujer-portatil-correo-casa_1468692.mp4` | https://www.magnific.com/premium-video/business-woman-working-laptop-computer-home-remote-work-home_1468692 (Stockbusters) | 04/12/2026 | Real, 1280 × 720, 9 s | D59 |
 | `charleston-aerea_0001.mp4` | Magnific, «Aerial shot of downtown Charleston, SC and Radcliffeborough area, 4K» (BlackBoxGuild) | 04/12/2026 | Real, 1280 × 720 | D64 |
+| `alicante-postiguet-aerea_7629746.mp4` | Magnific, «Drone footage of Alicante's coastline with Playa del Postiguet and Santa Bárbara Castle» (BlackBoxGuild) | 05/12/2026 | Real, 1280 × 720, 16 s | D68 |
+| `pista-niebla-avion_3519707.mp4` | Magnific, «Foggy Airport Runway with Airplane in the Distance» | 05/12/2026 | Real, 1280 × 720, 36 s | D68, D69, D80 |
+| `amsterdam-aeropuerto-niebla_10730168.mp4` | Magnific, «Foggy Amsterdam airport runway with aircraft and control tower» (BlackBoxGuild) | 05/12/2026 | Real, 1280 × 720, 9 s | D71 |
+| `helsinki-aerea_3265586.mp4` | Magnific, «Aerial view of Helsinki city skyline» | 05/12/2026 | Real, 1280 × 720, 11 s | D71 |
+| `oporto-ribeira-aerea_9467868.mp4` | Magnific, «Cityscape of Douro river and Porto Ribeira, aerial view» | 05/12/2026 | Real, 1280 × 720, 8 s | D76 |
+| `santiago-catedral_1784530.mp4` | Magnific, «Santiago de Compostela, Cathedral» (BlackBoxGuild) | 05/12/2026 | Real, 1280 × 720, 40 s | D75 |
+| `lisboa-puente-25-abril_2892815.mp4` | Magnific, «Aerial view of Tagus river and 25 April bridge, Lisbon» | 05/12/2026 | Real, 1280 × 720, 13 s | D79 |
+| `colonia-catedral-aerea_1251660.mp4` | Magnific, «Cologne cathedral, Musical Dome and railway bridge, aerial» | 05/12/2026 | Real, 1280 × 720, 18 s | D81 |
+| `biarritz-playa-aerea_2912890.mp4` | Magnific, «Biarritz large aerial view of the main beach» | 05/12/2026 | Real, 1280 × 720, 19 s | D78 |
+| `tenerife-nubes-puerto-cruz_939505.mp4` | Magnific, «Aerial view of Puerto de la Cruz with clouds approaching, Tenerife» (BlackBoxGuild) | 05/12/2026 | Real, 1280 × 720, 20 s | D80 |
