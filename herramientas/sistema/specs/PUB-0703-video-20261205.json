@@ -1,0 +1,62 @@
+[
+ {
+  "id": "PUB-0702",
+  "kicker": "Phishing · Fraude bancario",
+  "icono": "candado",
+  "slides": [
+   {
+    "tipo": "portada",
+    "titulo": "La Defensora del Pueblo pide al Banco de España que *los bancos devuelvan primero* el dinero del phishing",
+    "sub": "Quiere que se cumpla la sentencia europea de octubre. Te contamos qué dice y qué tribunales ya la aplican."
+   },
+   {
+    "tipo": "cifras",
+    "antetitulo": "El dato",
+    "titulo": "Reclamaciones por fraude que el Banco de España no admitió en 2025",
+    "filas": [
+     [
+      "5.207",
+      "reclamaciones inadmitidas"
+     ]
+    ]
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "La noticia",
+    "titulo": "Qué pide la Defensora del Pueblo al Banco de España",
+    "texto": [
+     "Que explique cómo hará que los bancos devuelvan el dinero robado en estafas digitales."
+    ]
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "La sentencia europea",
+    "titulo": "Qué tiene que hacer tu banco con un cargo que no autorizaste",
+    "texto": [
+     "Devolvértelo *primero*. Si cree que hubo negligencia grave, puede reclamártelo después, y tiene que probarlo él."
+    ],
+    "ref": "TJUE, sentencia de 15 de octubre, asunto C-70/25"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Ya se aplica",
+    "titulo": "Tribunales del Estado que ya aplican la sentencia europea",
+    "lista": [
+     "Abanca: 8.874 €",
+     "Ibercaja: 6.147 €",
+     "Unicaja: 12.000 €"
+    ]
+   },
+   {
+    "tipo": "cierre",
+    "titulo": "¿El banco te dijo que no?",
+    "texto": "Puede valer la pena volver a reclamar.",
+    "lineas": [
+     "Consulta gratuita",
+     "Solo cobramos si recuperamos tu dinero"
+    ]
+   }
+  ],
+  "video": true
+ }
+]

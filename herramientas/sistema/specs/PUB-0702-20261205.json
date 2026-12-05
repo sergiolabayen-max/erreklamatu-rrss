@@ -1,0 +1,70 @@
+[
+ {
+  "id": "PUB-0702",
+  "kicker": "Phishing · Fraude bancario",
+  "icono": "candado",
+  "slides": [
+   {
+    "tipo": "portada",
+    "titulo": "La Defensora del Pueblo pide al Banco de España que *los bancos devuelvan primero* el dinero del phishing",
+    "sub": "Quiere que se cumpla la sentencia europea de octubre. Te contamos qué dice y qué tribunales ya la aplican."
+   },
+   {
+    "tipo": "cifras",
+    "antetitulo": "El dato",
+    "titulo": "Reclamaciones por fraude que el Banco de España no admitió en 2025",
+    "filas": [
+     [
+      "5.207",
+      "reclamaciones sobre operaciones presuntamente fraudulentas"
+     ]
+    ],
+    "texto": "Muchas víctimas acabaron reclamando en los tribunales.",
+    "ref": "Datos citados por la Defensora del Pueblo (Consumidor Global y Europa Press, 2/12)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "La noticia",
+    "titulo": "Qué pide la Defensora del Pueblo al Banco de España",
+    "lista": [
+     "Que explique cómo hará que los bancos devuelvan el dinero robado en estafas digitales.",
+     "Que lo tenga en cuenta al valorar la protección del cliente de cada banco.",
+     "Que los bancos cambien cómo resuelven las reclamaciones por fraude."
+    ],
+    "ref": "Defensora del Pueblo, actuación de oficio (Consumidor Global y Europa Press, 2/12)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "La sentencia europea",
+    "titulo": "Qué tiene que hacer tu banco con un cargo que no autorizaste",
+    "lista": [
+     "Devolvértelo, como tarde, al final del día hábil siguiente a que le avises.",
+     "No puede negarse alegando que fuiste negligente.",
+     "Si cree que hubo negligencia grave, puede reclamártelo *después*. Y tiene que probarlo él."
+    ],
+    "ref": "TJUE, sentencia de 15 de octubre, asunto C-70/25 · Directiva (UE) 2015/2366, art. 73.1"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Ya se aplica",
+    "titulo": "Tribunales del Estado que ya aplican la sentencia europea",
+    "lista": [
+     "Audiencia Provincial de A Coruña: Abanca, a devolver 8.874 € (no firme).",
+     "Audiencia Provincial de Zaragoza: Ibercaja, 6.147 € más intereses.",
+     "Tribunal de Instancia de A Coruña: Unicaja, 12.000 € (no firme)."
+    ],
+    "ref": "Infobae (10/11), Economist & Jurist (13/11) y Europa Press (13/11)"
+   },
+   {
+    "tipo": "cierre",
+    "titulo": "¿El banco te dijo que no? Comenta ESTAFA",
+    "texto": "Puede valer la pena volver a reclamar. Miramos tu caso y te decimos qué opciones tienes.",
+    "lineas": [
+     "Consulta gratuita",
+     "Solo cobramos si recuperamos tu dinero"
+    ],
+    "ref": "Fuentes: Defensora del Pueblo (Consumidor Global, 2/12) · TJUE, asunto C-70/25"
+   }
+  ]
+ }
+]
