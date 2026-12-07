@@ -255,6 +255,18 @@ def _zdoc(cuerpo, extra_css=""):
 
 def z_gancho(spec, fondo_img=None):
     t = spec["titulo"]
+    if spec.get("gancho_marco"):   # 7/12/2026 (NH1): titular arriba, imagen limpia en una banda (y, alto) y subtítulos debajo; nada tapa la imagen
+        gy, gh = spec["gancho_marco"]; bg = ""; dato = spec.get("portada_dato"); franja = ""
+        if fondo_img:
+            u = Path(fondo_img).resolve().as_uri()
+            bg = f'<div style="position:absolute;inset:0;background:{NAVY}"></div><img src="{u}" style="position:absolute;left:0;top:{gy}px;width:{VW}px;height:{gh}px;object-fit:cover">'
+            if dato: franja = f"""<div class="zcol" style="top:{1110 if gh > 600 else gy+gh+40}px;text-align:center"><div style="display:inline-block;background:{VERDE};color:{NAVY};padding:14px 34px 10px"><div class="tit" style="font-size:92px;text-shadow:none">{html.escape(dato[0])}</div></div>
+<div style="font:700 40px/1.25 Poppins,sans-serif;color:#fff;margin-top:16px">{html.escape(dato[1])}</div></div>"""
+        capas = "" if fondo_img else f'<div style="position:absolute;left:0;right:0;top:0;height:{gy}px;background:{NAVY}"></div><div style="position:absolute;left:0;right:0;top:{gy+gh}px;bottom:0;background:{NAVY}"></div>'
+        if gh > 600: capas += f'<div style="position:absolute;left:0;right:0;top:{gy+gh-290}px;height:292px;background:linear-gradient(rgba(0,51,120,0),{NAVY} 85%)"></div>'   # la imagen se funde con el azul donde van los subtítulos
+        return _zdoc(f"""{bg}{capas}<div class="zcol" style="top:{spec.get('gancho_top', 230)}px;display:flex;flex-direction:column;gap:18px" data-max="{gy-24}">
+<div><span class="pill" style="font-size:26px">{_cat(spec)}</span></div>
+<div class="tit" style="font-size:{spec.get('titulo_tam', 70)}px;color:#fff">{html.escape(t[0])}</div></div>{franja}""")
     bg = ""
     if fondo_img:
         bg = (f'<img src="{Path(fondo_img).resolve().as_uri()}" style="position:absolute;inset:0;width:{VW}px;height:{VH}px;object-fit:cover;'
