@@ -1,0 +1,243 @@
+{
+ "id": "E2-cervezas",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "juzgado": "Juzgado de Primera Instancia n.º 12 de Bilbo",
+ "fecha": "2 de mayo de 2025",
+ "pdf": "sentencia-D18.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 12 de Bilbo · 2 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "¿Una cerveza es *un «refresco»?*",
+  "Volotea aceptó pagar el hotel y las comidas a 11 pasajeros, *pero no las cervezas*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "7.168,50 €",
+  "para 11 pasajeros, cervezas incluidas"
+ ],
+ "portada_stock": "pareja-brindis-cerveza-mesa_1838923.mp4",
+ "portada_desde": 4,
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~¿Una cerveza es un refresco?",
+    "Un juez de Bilbo ha tenido que decidirlo.",
+    "Volotea canceló el vuelo de Florencia a Bilbo",
+    "a 11 pasajeros.",
+    "Aceptó pagarles el hotel y las comidas de la espera…",
+    "pero las cervezas, no."
+   ],
+   "locucion": "¿Una cerveza es un refresco? Un juez de Bilbo ha tenido que decidirlo. Volotea canceló el vuelo de Florencia a Bilbo a once pasajeros. Aceptó pagarles el hotel y las comidas de la espera... pero las cervezas, no.",
+   "voz": "../../../recursos/voces/volotea-cervezas/VC-1.mp3",
+   "stock": "florencia-duomo-aerea_860237.mp4",
+   "planos": [
+    {
+     "stock": "pareja-brindis-cerveza-mesa_1838923.mp4",
+     "desde": 2,
+     "dur": 3.9
+    },
+    {
+     "stock": "florencia-duomo-aerea_860237.mp4",
+     "desde": 2,
+     "dur": 3.6
+    },
+    {
+     "stock": "brindis-cervezas-aperitivos_5390397.mp4",
+     "desde": 1.5
+    }
+   ],
+   "dur": 8
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "reconociendo la procedencia de",
+    "la cantidad reclamada en concepto de billetes alternativos, gastos de alojamiento,",
+    "transporte y manutención (menos las bebidas alcohólicas)"
+   ],
+   "margen": [
+    190,
+    170
+   ],
+   "cita": "«… reconociendo la procedencia de la cantidad reclamada en concepto de *billetes alternativos, gastos de alojamiento, transporte y manutención (menos las bebidas alcohólicas)*»",
+   "subtitulos": [
+    "Lo dice la propia sentencia:",
+    "billetes, hotel, transporte y comida…",
+    "menos las bebidas alcohólicas."
+   ],
+   "locucion": "Lo dice la propia sentencia: billetes, hotel, transporte y comida... menos las bebidas alcohólicas.",
+   "voz": "../../../recursos/voces/volotea-cervezas/VC-2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pareja-recepcion-hotel_2384284.mp4",
+   "planos": [
+    {
+     "stock": "pareja-recepcion-hotel_2384284.mp4",
+     "desde": 1,
+     "dur": 3.2
+    },
+    {
+     "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+     "desde": 1
+    }
+   ],
+   "dur": 8
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 11,
+   "subrayar": [
+    "demandada carezca de los SLOTS suficientes o adecuados",
+    "no debe repercutir en la parte \"in bonis\""
+   ],
+   "margen": [
+    190,
+    170
+   ],
+   "cita": "«… que la compañía aérea demandada *carezca de los SLOTS suficientes o adecuados* (…) *no debe repercutir en la parte \"in bonis\"* de la relación contractual.»",
+   "subtitulos": [
+    "Y tampoco quería pagar la compensación:",
+    "culpó al control aéreo.",
+    "El juez no lo aceptó:",
+    "si a la aerolínea le faltan franjas para despegar,",
+    "eso no lo pagan los pasajeros."
+   ],
+   "locucion": "Y tampoco quería pagar la compensación: culpó al control aéreo. El juez no lo aceptó: si a la aerolínea le faltan franjas para despegar, eso no lo pagan los pasajeros.",
+   "voz": "../../../recursos/voces/volotea-cervezas/VC-3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "torre-control-dia_1047153.mp4",
+   "planos": [
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 1,
+     "dur": 4.5
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 2
+    }
+   ],
+   "dur": 10
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 12,
+   "subrayar": [
+    "Debe descartarse en este punto una interpretación",
+    "estricta y restrictiva del vocablo \"refrescos\"",
+    "limitada a las bebidas sin alcohol",
+    "los adultos como acompañamiento de las comidas"
+   ],
+   "margen": [
+    190,
+    30
+   ],
+   "cita": "«*Debe descartarse* en este punto *una interpretación estricta y restrictiva del vocablo \"refrescos\"* (…), *limitada a las bebidas sin alcohol* (…) que comprenda las bebidas que, usualmente y sin entrañar abuso, son consumidas por *los adultos como acompañamiento de las comidas*.»",
+   "subtitulos": [
+    "¿Y las cervezas?",
+    "La ley obliga a dar comida y refrescos",
+    "mientras esperas.",
+    "Y para el juez, una cerveza con la comida,",
+    "sin abusar, también es un refresco."
+   ],
+   "locucion": "¿Y las cervezas? La ley obliga a dar comida y refrescos mientras esperas. Y para el juez, una cerveza con la comida, sin abusar, también es un refresco.",
+   "voz": "../../../recursos/voces/volotea-cervezas/VC-4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.8,
+   "stock": "pareja-brindis-cerveza-mesa_1838923.mp4",
+   "planos": [
+    {
+     "stock": "pareja-brindis-cerveza-mesa_1838923.mp4",
+     "desde": 2,
+     "dur": 5
+    },
+    {
+     "stock": "brindis-cervezas-aperitivos_5390397.mp4",
+     "desde": 9
+    }
+   ],
+   "dur": 11
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Volotea tendrá que pagarles: doscientos cincuenta euros a cada uno, cuatro mil cuatrocientos dieciocho euros de gastos, cervezas incluidas, y los intereses y las costas.",
+   "voz": "../../../recursos/voces/volotea-cervezas/VC-5.mp3",
+   "cabecera": "Volotea tendrá que pagar",
+   "total": [
+    "En total, para los 11:",
+    "7.168,50 €"
+   ],
+   "extra": 1.2,
+   "items": [
+    {
+     "t": "250 € a cada uno",
+     "d": "de compensación por la cancelación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "4.418,50 €",
+     "d": "de billetes, hotel, transporte y comidas, cervezas incluidas",
+     "palabra": "cuatro mil"
+    },
+    {
+     "t": "Intereses y costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "desde": 1,
+   "dur": 12,
+   "x": 62
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo,",
+    "la aerolínea te debe comida y bebida",
+    "mientras esperas.",
+    "Si pagas tú, guarda los tiques.",
+    "Tienes cinco años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo, la aerolínea te debe comida y bebida mientras esperas. Si pagas tú, guarda los tiques. Tienes cinco años para reclamar.",
+   "voz": "../../../recursos/voces/volotea-cervezas/VC-6.mp3",
+   "grande": "Guarda *todos los tiques*",
+   "pequeno": "Comidas, bebidas, hotel y transporte",
+   "norma": "Reglamento (CE) 261/2004, art. 9",
+   "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+   "desde": 1,
+   "dur": 9,
+   "planos": [
+    {
+     "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+     "desde": 1,
+     "dur": 5.2,
+     "x": 72
+    },
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 0,
+     "x": 85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 9. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3"
+}

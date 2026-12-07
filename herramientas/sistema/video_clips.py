@@ -53,6 +53,8 @@ DISENOS = {
     "zonas":   dict(ty=480, kicker_y=280, tit_y=313, tit_paso=73, tit_tam=62, tit_ancho=870, sub_y=1166, sub_x=502, sub_tam=66,
                     sub_car=20, tag_x=70, tag_dy=58, rotulo="cabecera", credito="franja", cred_y=1296, cta_y=1372, cta_x=502,
                     grad_ini=1030, grad_lleno=1200, grad_max=255),
+    # PLANTILLA FIJA desde el 8 de diciembre de 2026: la misma que alertas y sentencias (documento/escena.py). Cara entre 520 y 1100, subtítulos apoyados en 1375.
+    "escena":  dict(ty=520, sub_y=1375, sub_x=540, sub_tam=80, sub_car=21, sub_paso=67, tag_x=70, tag_dy=58, rotulo="cabecera", credito=""),
 }
 CTA = "Consulta gratuita  ·  944 027 596"
 CTAS = {"es": CTA, "eu": "Kontsulta doan  ·  944 027 596"}
@@ -282,42 +284,66 @@ def cabecera(spec, clip):
     prefijo = clip.get("prefijo", spec.get("prefijo", RESPONDE[spec.get("idioma", "es")] if any(t["quien"] in preguntan for t in clip["tramos"]) else ""))
     return rot, preguntan, principal, prefijo
 
+def escena_capas(tmp, clip, credito, nombre, prefijo, cierre_lineas):
+    """Diseño «escena» (plantilla fija, 8/12/2026; medidas y motivos en documento/escena.py): cabecera y cortinilla, iguales que en los demás vídeos."""
+    for d in ("documento", "comics"): sys.path.insert(0, os.path.join(AQUI, "..", d))
+    import html, documento as D, escena as E
+    m = re.match(r"\{\\b1\}(.*?)\{\\b0\}(.*)", nombre); quien = m.group(1) if m else nombre; rol = re.sub(r"\s+", " ", m.group(2)).strip(" ·") if m else ""
+    pill = html.escape(clip.get("pill") or (prefijo + quien + (" · " + rol if rol else ""))); tit = D.comic.marcado(" ".join(clip["titular"]))
+    pie = f'<div class="e" style="left:220px;width:640px;top:1400px;font:500 24px/1.3 Poppins;text-shadow:0 1px 6px rgba(0,24,60,.9)">{html.escape(credito)}</div>'
+    def capa(ruta, img=None):
+        nav.png(D._zdoc(('' if not img else f'<img src="file://{img}" style="position:absolute;inset:0">') + '<div class="velo"></div>' + E.cab(pill, tit, clip.get("tit_tam", 72), lim=545).replace('class="ep"', 'class="ep" style="letter-spacing:.02em;text-transform:none;font-size:31px"') + pie, E.CSS), ruta, W, H, transparente=True)
+    with D.Navegador() as nav:
+        capa(os.path.join(tmp, "mascara.png"))
+        if os.path.exists(os.path.join(tmp, "ultimo.png")): nav.png(E.cierre(D._zdoc, {"titulo": clip.get("cierre_titulo", "¿Te ha pasado?"), "texto": clip.get("cierre_texto", "Miramos tu caso gratis."), "lineas": cierre_lineas}, D.logo_caja(84), os.path.join(tmp, "ultimo.png")), os.path.join(tmp, "cierre.png"), W, H)
+    return E
+
 def montar(spec, ruta_spec, carpeta, solo=()):
     tiem = json.load(open(ruta_spec.replace(".json", ".tiempos.json"), encoding="utf8"))
     os.makedirs(carpeta, exist_ok=True)
     for clip in spec["clips"]:
         if solo and clip["id"] not in solo: continue
-        L = DISENOS[clip.get("diseno", spec.get("diseno", "zonas"))]; TY, SUB_Y, TAG_Y = L["ty"], L["sub_y"], L["ty"] + L["tag_dy"]
+        L = DISENOS[clip.get("diseno", spec.get("diseno", "escena"))]; ESC = clip.get("diseno", spec.get("diseno", "escena")) == "escena"; TY, SUB_Y, TAG_Y = L["ty"], L["sub_y"], L["ty"] + L["tag_dy"]
         rot, preguntan, principal, prefijo = cabecera(spec, clip); crop0, cy0 = spec.get("crop", CROP), spec.get("cy", CY)
         tmp = tempfile.mkdtemp(); fnd = os.path.join(tmp, "fondo.png")
-        fondo(clip, clip.get("credito", spec.get("credito", "")), fnd, L, clip.get("cta", spec.get("cta", CTAS[spec.get("idioma", "es")])), rot.get(principal, ""), prefijo)
+        if not ESC: fondo(clip, clip.get("credito", spec.get("credito", "")), fnd, L, clip.get("cta", spec.get("cta", CTAS[spec.get("idioma", "es")])), rot.get(principal, ""), prefijo)
+        else:
+            from PIL import Image; Image.new("RGB", (W, H)).save(fnd)
         # tiempo del original -> tiempo del clip
         base, ac = [], 0.0
         for tr in clip["tramos"]: base.append(ac); ac += tr["fin"] - tr["inicio"]
         dur = ac
         def sal(t, n): return base[n] + min(max(t, clip["tramos"][n]["inicio"]), clip["tramos"][n]["fin"]) - clip["tramos"][n]["inicio"]
         # piezas de vídeo: cada tramo, partido donde cambia el recorte
-        orden = lambda lista: sorted([r[0], r[1], r[2] if len(r) > 2 else cy0, r[3] if len(r) > 3 else crop0] for r in lista)
+        orden = lambda lista: sorted([r[0], r[1], r[2] if len(r) > 2 else cy0, r[3] if len(r) > 3 else crop0, r[4] if len(r) > 4 else clip.get("util", spec.get("util", 760)), r[5] if len(r) > 5 else 1] for r in lista)
         rec0 = orden(clip.get("recortes", [])); piezas = []
         for tr in clip["tramos"]:
             rec = orden(tr["recortes"]) if "recortes" in tr else rec0                              # un tramo de otro archivo trae sus propios recortes
             cortes = [tr["inicio"]] + [r[0] for r in rec if tr["inicio"] < r[0] < tr["fin"]] + [tr["fin"]]
             for a, b in zip(cortes, cortes[1:]):
                 r = [r for r in rec if r[0] <= a + 1e-6][-1] if any(r[0] <= a + 1e-6 for r in rec) else rec[0]
-                piezas.append((a, b, r[1], r[2], r[3], tr.get("video", spec["video"])))
+                piezas.append((a, b, r[1], r[2], r[3], tr.get("video", spec["video"]), r[4], r[5]))
         # Cada trozo de vídeo y cada tramo de audio entra como una entrada propia, ya situada en su segundo (-ss antes de -i).
         # Así no se descodifica el original desde el principio ni se guardan en memoria los planos que esperan turno
         # (con un original de 1920 x 1080 y nueve planos, el montaje anterior agotaba la memoria).
         fc = []; ent = []; NP, NT = len(piezas), len(clip["tramos"])
-        for i, (a, b, x, y, lado, vid) in enumerate(piezas):
+        for i, (a, b, x, y, lado, vid, util, esc_) in enumerate(piezas):
             ent += ["-ss", f"{a:.3f}", "-t", f"{b - a + 0.2:.3f}", "-i", vid]
             fc.append(f"[{1 + i}:v]fps=25,setpts=PTS-STARTPTS,trim=duration={b - a:.3f},setpts=PTS-STARTPTS,crop={lado}:{lado}:{x}:{y},scale={TILE}:{TILE}:flags=lanczos,unsharp=5:5:0.6:5:5:0.0,setsar=1[v{i}]")
+            if ESC and esc_ < 1:                                                                 # plano muy cerrado (ventana pequeña de la emisión): se enseña más pequeño, centrado, sobre su propia imagen desenfocada; así los subtítulos no tapan la boca
+                m = 2 * round(TILE * esc_ / 2); u = 2 * round(min(m, util * esc_) / 2); brd = os.path.join(tmp, f"esc{m}.png"); import numpy as np; from PIL import Image
+                fx = np.minimum(np.arange(m), np.arange(m)[::-1])[None] / 80; fy = np.minimum(np.arange(u) + 30, np.arange(u)[::-1])[:, None] / 80; Image.fromarray((np.clip(fx, 0, 1) * np.clip(fy, 0, 1) * 255).astype("uint8")).save(brd)
+                fc[-1] = fc[-1][:-len(f"[v{i}]")] + f"[w{i}];[w{i}]split[wa{i}][wb{i}];[wa{i}]gblur=sigma=60,eq=brightness=-0.08[wg{i}];[wb{i}]scale={m}:{m}:flags=lanczos,crop={m}:{u}:0:0,format=yuva420p[wf{i}];movie={brd}:loop=0,setpts=N/25/TB,format=gray[wm{i}];[wf{i}][wm{i}]alphamerge=shortest=1[wx{i}];[wg{i}][wx{i}]overlay={(TILE - m) // 2}:24:shortest=1,format=yuv420p,setsar=1[v{i}]"
+            elif ESC and util < TILE:                                                              # «util»: píxeles limpios del recuadro antes de los rótulos de la emisión; por debajo, reflejo desenfocado
+                brd = os.path.join(tmp, f"util{util}.png"); import numpy as np; from PIL import Image
+                al = np.zeros((TILE, TILE), "uint8"); yy = np.arange(TILE)[:, None]; al[:] = np.clip((yy - (util - 120)) / 118 * 255, 0, 255); Image.fromarray(al).save(brd)
+                fc[-1] = fc[-1][:-len(f"[v{i}]")] + f"[w{i}];[w{i}]split=3[wa{i}][wb{i}][wc{i}];[wb{i}]crop={TILE}:{util}:0:0[wt{i}];[wc{i}]crop={TILE}:{TILE - util}:0:{2 * util - TILE},vflip[wr{i}];[wt{i}][wr{i}]vstack,gblur=sigma=34,format=yuva420p[wl{i}];movie={brd}:loop=0,setpts=N/25/TB,format=gray[wm{i}];[wl{i}][wm{i}]alphamerge=shortest=1[wx{i}];[wa{i}][wx{i}]overlay=0:0:shortest=1,format=yuv420p,setsar=1[v{i}]"
         fc.append("".join(f"[v{i}]" for i in range(len(piezas))) + f"concat=n={len(piezas)}:v=1:a=0[vc]")
         for i, tr in enumerate(clip["tramos"]):
             ent += ["-ss", f"{tr['inicio']:.3f}", "-t", f"{tr['fin'] - tr['inicio'] + 0.2:.3f}", "-i", tr.get("video", spec["video"])]
             fc.append(f"[{1 + NP + i}:a]asetpts=PTS-STARTPTS,atrim=duration={tr['fin'] - tr['inicio']:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={tr['fin'] - tr['inicio'] - 0.05:.3f}:d=0.05[a{i}]")
         IM, IC = 1 + NP + NT, 2 + NP + NT                                                         # entradas de la máscara y de la cortinilla
-        fc.append("".join(f"[a{i}]" for i in range(len(clip["tramos"]))) + f"concat=n={len(clip['tramos'])}:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[a]")
+        fc.append("".join(f"[a{i}]" for i in range(len(clip["tramos"]))) + f"concat=n={len(clip['tramos'])}:v=0:a=1,loudnorm=I={-14 if ESC else -16}:TP=-1.5:LRA=11,aresample=44100[a]")
         # subtítulos y rótulo de quién habla
         ev = []
         cues = rotulos(tiem[clip["id"]], L["sub_car"])
@@ -332,6 +358,13 @@ def montar(spec, ruta_spec, carpeta, solo=()):
             n = c[0]["tramo"]; a = entra[k]; b = max(sal(c[-1]["fin"], n) + 0.25, a + 0.6)
             b = min(b, entra[k + 1]) if k + 1 < len(cues) and entra[k + 1] > a + 0.2 else min(b, dur)   # un rótulo nunca pisa al siguiente
             est = "Q" if clip["tramos"][n]["quien"] in preguntan else "S"
+            if ESC:                                                                              # renglón a renglón, para controlar el interlineado; debajo, una sombra suave
+                ren = textwrap.wrap(" ".join(w["p"] for w in c), L["sub_car"])
+                for j, l in enumerate(ren):
+                    pos = f"\\an2\\pos({L['sub_x']},{SUB_Y + 16 - L['sub_paso'] * (len(ren) - 1 - j)})"
+                    ev.append(f"Dialogue: 0,{ts(a)},{ts(b)},{est},,0,0,0,,{{{pos}\\1a&HFF&\\3a&H70&\\bord16\\blur18}}{l}")
+                    ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},{est},,0,0,0,,{{{pos}\\bord4.5}}{l}")
+                continue
             ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},{est},,0,0,0,,{{\\pos({L['sub_x']},{SUB_Y})}}" + "\\N".join(textwrap.wrap(" ".join(w['p'] for w in c), L["sub_car"])))
         for n, tr in enumerate(clip["tramos"]):
             if L.get("rotulo") == "cabecera": break                                               # el nombre ya está en la cabecera
@@ -354,16 +387,25 @@ Style: T,Poppins,34,&H00FFFFFF,&H00FFFFFF,&H00783300,&H00783300,0,0,0,0,100,100,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """ + "\n".join(ev) + "\n")
-        fc.append(f"[0:v][vc]overlay={TX}:{TY}:shortest=1[c0];[c0][{IM}:v]overlay=0:0[c];[c]ass={ass}:fontsdir={FDIR}[o0]")
-        con_cierre = clip.get("cierre", spec.get("cierre", True)); extra = []; total = dur
+        con_cierre = clip.get("cierre", spec.get("cierre", True)); lineas = clip.get("cierre_lineas", spec.get("cierre_lineas", CIERRE_LINEAS[spec.get("idioma", "es")]))
+        if ESC:
+            U = TILE; a, b, x, y, lado, vid, *_ = piezas[-1]; ult = os.path.join(tmp, "ultimo.png")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(a, b - 0.3):.2f}", "-i", vid, "-frames:v", "1", "-vf", f"crop={lado}:{lado}:{x}:{y},scale=1920:1920,crop=1080:1920,gblur=sigma=45", ult], check=True)
+            E = escena_capas(tmp, clip, clip.get("credito", spec.get("credito", "")), rot.get(principal, ""), prefijo, lineas)
+            E.mascara(os.path.join(tmp, "borde.png"), TY, TY + U, 110); IB = IC + (1 if con_cierre else 0)
+            fc.append(f"[vc]crop={TILE}:{U}:0:0,setsar=1[vu];" + E.filtro("[vu]", f"[{IB}:v]", TY, TY + U, "[c0]") + f";[c0][{IM}:v]overlay=0:0:shortest=1[c];[c]ass={ass}:fontsdir={FDIR}[o0]")
+        else: fc.append(f"[0:v][vc]overlay={TX}:{TY}:shortest=1[c0];[c0][{IM}:v]overlay=0:0[c];[c]ass={ass}:fontsdir={FDIR}[o0]")
+        extra = []; total = dur
         if con_cierre:                                                                            # cortinilla de cierre, con fundido desde el azul
-            cie = os.path.join(tmp, "cierre.png"); cierre(cie, clip.get("cierre_lineas", spec.get("cierre_lineas", CIERRE_LINEAS[spec.get("idioma", "es")])))
+            cie = os.path.join(tmp, "cierre.png")
+            if not ESC: cierre(cie, lineas)
             extra = ["-loop", "1", "-framerate", "25", "-t", f"{CIERRE_S + 1:.1f}", "-i", cie]; total = dur + CIERRE_S
             fc.append(f"[o0]trim=duration={dur:.3f},setpts=PTS-STARTPTS,format=yuv420p,setsar=1[m]")
             fc.append(f"[{IC}:v]fps=25,trim=duration={CIERRE_S},setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.3:color=0x003378,format=yuv420p,setsar=1[e]")
             fc.append("[m][e]concat=n=2:v=1:a=0[o]"); fc.append(f"[a]apad=pad_dur={CIERRE_S}[af]")
         else:
             fc.append("[o0]null[o]"); fc.append("[a]anull[af]")
+        if ESC: extra += ["-loop", "1", "-framerate", "25", "-i", os.path.join(tmp, "borde.png")]
         salida = os.path.join(carpeta, clip["id"] + ".mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "25", "-i", fnd] + ent + [
                         "-loop", "1", "-framerate", "25", "-i", fnd.replace("fondo", "mascara")] + extra + [

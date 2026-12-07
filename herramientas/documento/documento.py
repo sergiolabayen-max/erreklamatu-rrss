@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "comics"))
 import comic
 from comic import run, dur, css, logo_caja, cierre_html, subtitulo_html, Navegador, NAVY, VERDE, VW, VH
 
-TESS = os.environ.get("TESSDATA", "/tmp/tess")
+TESS = os.environ.get("TESSDATA", "/tmp/tess" if os.path.isdir("/tmp/tess") else "/usr/share/tesseract-ocr/5/tessdata")
 SENSIBLE = [r"^\d{1,2}/\d{1,2}/\d{2,4}$", r"\d{6,}", r"^[XYZ]?-?\d{7,8}-?[A-Z]$", r"CSV", r"NIG", r"^(1\.9|2\.0)\d{2}[,.]?$"]  # fechas, números largos, DNI/NIE, años (también «2.021»)
 
 def norm(w): return re.sub(r"[^a-z0-9€]", "", unicodedata.normalize("NFKD", w.lower()).encode("ascii", "ignore").decode())
@@ -383,6 +383,8 @@ def z_subtitulo(t):
     return f"""<!doctype html><meta charset="utf-8"><style>body{{width:{VW}px;height:300px;background:transparent;margin:0}}</style><body>
 <div style="position:absolute;left:{ZX0 if CENTRADO else ZX0+25}px;width:{ZX1-ZX0 if CENTRADO else ZX1-ZX0-30}px;top:20px;text-align:center;color:#fff;font:700 {44 if CENTRADO else 48}px/1.28 Poppins,sans-serif;text-wrap:balance;text-shadow:0 3px 10px rgba(0,0,0,.6)">{html.escape(t)}</div></body>"""
 
+import escena as esc   # diseño «escena»: la plantilla fija desde el 8/12/2026
+def e_tit(x): return comic.marcado(x)
 MARCO_Y, MARCO_H = 300, 608
 def fondo(t, D, sal):
     """Fondo de vídeo de archivo de D segundos. modo «lleno»: a pantalla completa; «marco»: el vídeo apaisado en un recuadro
@@ -401,6 +403,13 @@ def fondo(t, D, sal):
     src = t["stock"] if os.path.isabs(t["stock"]) else os.path.join(STOCK, t["stock"])
     ss = t.get("desde", 0); z = t.get("zoom", 0.06); MH = t.get("marco_h", MARCO_H)
     cover = f"scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH}"
+    if t.get("modo") in ("escena", "velado"):
+        # la toma se encaja a 1080 x 1490 (x, y en % y «escala» opcional para acercar) y se prolonga por arriba con su reflejo
+        h = VH - esc.IY; e = t.get("escala", 1); m = Path(str(sal)).with_suffix(".mask.png"); esc.mascara(m); zz = t.get("zoom", 0.05)
+        pre = (f"[0:v]fps=30,scale={round(VW*e/2)*2}:{round(h*e/2)*2}:force_original_aspect_ratio=increase:flags=lanczos,crop={VW}:{h}:(iw-ow)*{t.get('x',50)/100}:(ih-oh)*{t.get('y',40)/100},"
+               f"scale=w='trunc({VW}*(1+{zz}*t/{D})/2)*2':h=-2:eval=frame,crop={VW}:{h},setsar=1" + (f",eq={t['eq']}" if t.get("eq") else ""))
+        pre += ",gblur=sigma=22[p];" if t["modo"] == "velado" else "[p];"
+        run("ffmpeg", "-v", "error", "-y", "-stream_loop", -1, "-ss", ss, "-i", src, "-loop", 1, "-i", m, "-t", D, "-filter_complex", pre + esc.filtro("[p]", "[1:v]"), "-map", "[v]", "-an", "-r", 30, "-c:v", "libx264", "-crf", 15, sal); return
     if t.get("modo", "lleno") == "lleno":
         fl = f"[0:v]fps=30,{cover},scale=w='{VW}*(1+{z}*t/{D})':h=-1:eval=frame,crop={VW}:{VH},format=yuv420p[v]"
     else:
@@ -434,48 +443,67 @@ def video(spec, out, nav):
         a = f"{out}/voz/{n:02d}.wav"; va = dur(a) if os.path.exists(a) else 0
         D = round(PRE + va + comic.POST + float(t.get("extra", 0)), 3) if va else float(t.get("dur", 2.5))
         sal = tmp / f"f{n:02d}.mp4"
-        A = spec.get("diseno") == "amplio"; Z = A or spec.get("diseno") == "zonas"
+        A = spec.get("diseno") == "amplio"; Z = A or spec.get("diseno") == "zonas"; E = spec.get("diseno", "escena") == "escena"
+        if E: t["modo"] = "escena"
         if A and t["tipo"] in ("gancho", "consejo"): t.update(modo="marco", marco_y=AY, marco_h=AH)
         if Z and t["tipo"] == "consejo": t.setdefault("marco_h", ZMARCO_H); t.setdefault("marco_y", ZMARCO_Y)
-        frases = t.get("subtitulos") or []; tot = sum(len(f) for f in frases) or 1
-        if Z and t["tipo"] == "cierre": frases = []   # en «zonas» el teléfono ya sale en grande en la cortinilla
+        frases = t.get("subtitulos") or []; frases = [x for f in frases for x in esc.partir(f)] if E else frases; tot = sum(len(f) for f in frases) or 1
+        if (Z or E) and t["tipo"] == "cierre": frases = []   # en «zonas» el teléfono ya sale en grande en la cortinilla
         subs = []; t0 = PRE
         for j, f in enumerate(frases):
             dd = (va or D) * len(f) / tot; sp = tmp / f"sub-{n}-{j}.png"
             if f.startswith("~"): t0 += dd; continue   # «~frase»: cuenta el tiempo pero no se pinta (ya la dice el titular)
-            nav.png(a_subtitulo(f) if A else z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
+            nav.png(esc.subtitulo(f) if E else a_subtitulo(f) if A else z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
             subs.append((sp, t0, t0 + dd)); t0 += dd
-        if t["tipo"] == "cierre":
+        if t["tipo"] == "cierre" and E:
+            ult = [x for x in spec["tramos"] if x.get("stock")][-1]; ult = {**ult, **(ult["planos"][-1] if ult.get("planos") else {}), "planos": None, "modo": "velado"}
+            bg = tmp / "bgc.mp4"; fondo(ult, D, bg); p = tmp / "cierre.png"; nav.png(esc.cierre(_zdoc, spec["cierre"], logo_caja(84)), p, VW, VH, transparente=True)
+            ins = ["-i", bg, "-loop", 1, "-t", D, "-i", p]; fl = ["[0:v][1:v]overlay=0:0[c0]"]; cur = "[c0]"
+        elif t["tipo"] == "cierre":
             p = tmp / "cierre.png"; nav.png(z_cierre(spec) if Z else cierre_doc(spec), p, VW, VH)
             ins = ["-loop", 1, "-t", D, "-i", p]; fl = ["[0:v]fps=30,format=rgba[c0]"]; cur = "[c0]"
         else:
             bg = tmp / f"bg{n:02d}.mp4"; fondo(t, D, bg)
-            if t["tipo"] == "gancho": doc = a_gancho(spec) if A else z_gancho(spec) if Z else capa_gancho(spec)
+            if t["tipo"] == "gancho": doc = esc.titular(_zdoc, _cat(spec), e_tit(spec["titulo"][0]), spec.get("titulo_tam", 88)) if E else a_gancho(spec) if A else z_gancho(spec) if Z else capa_gancho(spec)
             elif t["tipo"] == "doc":
-                frag, meta = frag_de(n); doc = (z_doc if Z else capa_doc)(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
+                frag, meta = frag_de(n); t0d = PRE + float(t.get("doc_entra", 0)); t1d = t0d + float(t.get("papel", max(2.4, min(3.4, D * .34))))
+                cita = comic.marcado(t.get("cita") or spec.get("cita", "")).replace("<b>", '<b style="background:rgba(0,232,135,.5);font-weight:600">')
+                doc = esc.documento(_zdoc, _cat(spec), spec.get("rotulo") or f"Sentencia del {spec.get('juzgado','')} · {spec.get('fecha','')}", frag, meta["marcas"], meta["size"], t0d, t1d, cita, spec.get("cita_etiqueta", "Texto literal de la sentencia")) if E else (z_doc if Z else capa_doc)(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
             elif t["tipo"] == "lista":
                 loc = t.get("locucion", "")
                 for it in t["items"]:      # «palabra»: la partida entra cuando la voz la nombra (reparto por caracteres)
                     if it.get("palabra") and va and loc.find(it["palabra"]) >= 0:
                         it["en"] = round(max(0, va * loc.find(it["palabra"]) / len(loc) - 0.2), 2)
-                doc = a_lista(spec, t, PRE) if A else z_lista(spec, t, PRE) if Z else capa_lista(spec, t, PRE)
-            else: doc = a_consejo(spec, t) if A else z_consejo(spec, t) if Z else capa_consejo(spec, t)
+                doc = esc.lista(_zdoc, _cat(spec), t, PRE) if E else a_lista(spec, t, PRE) if A else z_lista(spec, t, PRE) if Z else capa_lista(spec, t, PRE)
+            else: doc = esc.titular(_zdoc, html.escape(t.get("num") or spec.get("categoria", "")), e_tit(t["grande"]), t.get("tam", 88), t.get("pequeno", "")) if E else a_consejo(spec, t) if A else z_consejo(spec, t) if Z else capa_consejo(spec, t)
             fr = tmp / f"fr{n:02d}"; fotogramas(nav, doc, D, fr)
             ins = ["-i", bg, "-framerate", 30, "-i", fr / "%04d.png"]; fl = ["[0:v][1:v]overlay=0:0:format=auto[c0]"]; cur = "[c0]"
             if t["tipo"] == "gancho":     # portada del vídeo (miniatura): un fotograma del fondo con el titular
                 fimg = tmp / "fondo-portada.jpg"; pf = spec.get("portada_stock", t["stock"]); pf = pf if os.path.isabs(pf) else os.path.join(STOCK, pf)
                 run("ffmpeg", "-v", "error", "-y", "-ss", spec.get("portada_desde", t.get("desde", 0) + 1), "-i", pf, "-frames:v", 1, "-q:v", 2, fimg)
-                nav.png(a_gancho(spec, fimg) if A else z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
+                if E:   # la portada usa el mismo encuadre «escena» que el vídeo
+                    pt = {**t, **(t["planos"][0] if t.get("planos") else {}), "planos": None, "zoom": 0, "modo": "escena"}
+                    if spec.get("portada_stock"): pt.update(stock=spec["portada_stock"], x=50, y=40, escala=1)
+                    pt.update({k[8:]: spec[k] for k in ("portada_x", "portada_y", "portada_escala", "portada_desde", "portada_eq") if k in spec}); fondo(pt, 0.2, tmp / "portada.mp4"); run("ffmpeg", "-v", "error", "-y", "-i", tmp / "portada.mp4", "-frames:v", 1, "-q:v", 2, fimg)
+                nav.png(esc.portada(_zdoc, _cat(spec), e_tit(spec["titulo"][0]), spec.get("titulo_tam", 88), fimg, spec.get("portada_dato")) if E else a_gancho(spec, fimg) if A else z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
         k0 = 1 if t["tipo"] == "cierre" else 2
         for j, (sp, a0, a1) in enumerate(subs):
             ins += ["-loop", 1, "-t", D, "-i", sp]
-            y = (ASUB - 20) if A else (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
+            y = esc.BASE - 240 if E else (ASUB - 20) if A else (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
             fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
         fl.append(f"{cur}format=yuv420p[v]")
         run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-t", D, "-r", 30, "-c:v", "libx264", "-crf", 18, sal)
         segs.append((sal, a if va else None, D))
         print("tramo", n, t["tipo"], f"{D:.2f}s")
     comic.mezclar_y_cerrar(spec, out, tmp, segs)
+    if spec.get("diseno", "escena") == "escena":      # mismo volumen en todos los vídeos (-14 LUFS, el de las redes), medido en dos pasadas; 8/12/2026: salían entre -20 y -14
+        for f in Path(out).glob(f"{spec['id']}-video*.mp4"): volumen(f)
+
+def volumen(f, lufs=-14):
+    r = subprocess.run(["ffmpeg", "-i", str(f), "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11:print_format=json", "-vn", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = json.loads(r[r.rindex("{"):r.rindex("}") + 1]); t = Path(str(f) + ".tmp.mp4")
+    run("ffmpeg", "-v", "error", "-y", "-i", f, "-c:v", "copy", "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}",
+        "-ar", 48000, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", t); os.replace(t, f)
 
 def sin_ruiditos(src, dst, umbral=-40, max_blip=0.14, hueco=0.15):
     """Quita ruidos sueltos (respiraciones, chasquidos) de una locución: tramos con sonido de menos de max_blip s rodeados

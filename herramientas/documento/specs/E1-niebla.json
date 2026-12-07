@@ -1,0 +1,176 @@
+{
+ "id": "E1-niebla",
+ "diseno": "escena",
+ "categoria": "ACTUALIDAD",
+ "portada_pie": "ERREKLAMATU",
+ "titulo": [
+  "¿Ibas hoy a Donostia|o a Iruñea y aterrizaste|*en Bilbo*?",
+  "La niebla ha afectado a *ocho vuelos* en pleno puente"
+ ],
+ "titulo_tam": 76,
+ "portada_dato": [
+  "8 vuelos",
+  "afectados por la niebla"
+ ],
+ "portada_stock": "avion-luces-niebla_6135103.mp4",
+ "portada_desde": 10,
+ "portada_foto_x": 58,
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-1-v2.mp3",
+   "locucion": "",
+   "subtitulos": [
+    "~¿Ibas hoy a Donostia o a Iruñea, y aterrizaste en Bilbo?",
+    "La niebla ha afectado a ocho vuelos,",
+    "en pleno puente."
+   ],
+   "stock": "avion-luces-niebla_6135103.mp4",
+   "desde": 8,
+   "x": 57,
+   "y": 100,
+   "escala": 1.5,
+   "eq": "contrast=1.3:brightness=0.02:saturation=1.35"
+  },
+  {
+   "tipo": "lista",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-2-v2.mp3",
+   "cabecera": "Desviados hoy a Bilbo",
+   "icono": "!",
+   "items": [
+    {
+     "t": "Madrid → Donostia",
+     "d": "Iberia IB443, de las 8:40",
+     "en": 0.2
+    },
+    {
+     "t": "Madrid → Donostia",
+     "d": "Iberia IB445, de las 13:00",
+     "en": 0.8
+    },
+    {
+     "t": "Málaga → Donostia",
+     "d": "Volotea V73359, de las 10:55",
+     "en": 1.4
+    },
+    {
+     "t": "Madrid → Iruñea",
+     "d": "Iberia IB1049, de las 8:00",
+     "en": 6.3
+    }
+   ],
+   "total": [
+    "Los cuatro han aterrizado",
+    "en Loiu"
+   ],
+   "subtitulos": [],
+   "stock": "aterrizaje-niebla-gris_3519666.mp4",
+   "desde": 11,
+   "extra": 0.5,
+   "x": 60,
+   "eq": "contrast=1.2:saturation=1.3"
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-3-v2.mp3",
+   "num": "LAS SALIDAS",
+   "grande": "Más de *3 horas* de retraso",
+   "pequeno": "IB444, V73358 e IB446, desde Bilbo",
+   "subtitulos": [
+    "Quienes esperaban en Hondarribia",
+    "para salir en esos aviones",
+    "han tenido que volar desde Bilbo,",
+    "con más de tres horas de retraso."
+   ],
+   "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+   "planos": [
+    {
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 1,
+     "dur": 3.4,
+     "x": 70
+    },
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 8,
+     "x": 57
+    }
+   ]
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-4-v2.mp3",
+   "num": "TUS DERECHOS",
+   "grande": "La aerolínea debe llevarte *hasta tu destino*",
+   "pequeno": "",
+   "subtitulos": [
+    "¿Hay compensación? Con niebla, no.",
+    "Pero la aerolínea tiene que llevarte hasta tu destino,",
+    "y darte comida y bebida mientras esperas."
+   ],
+   "stock": "pasajeros-preocupados-panel_7578374.mp4",
+   "planos": [
+    {
+     "stock": "aterrizaje-niebla-gris_3519666.mp4",
+     "desde": 21,
+     "dur": 2.5,
+     "x": 62,
+     "eq": "contrast=1.2:saturation=1.3"
+    },
+    {
+     "stock": "carretera-niebla-coches_5826417.mp4",
+     "desde": 0,
+     "dur": 2.6
+    },
+    {
+     "stock": "cafe-bolleria-mesa_5993996.mp4",
+     "desde": 0
+    }
+   ],
+   "tam": 80
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-5-v2.mp3",
+   "num": "SI HAS PAGADO TÚ",
+   "grande": "Guarda *los tiques*",
+   "pequeno": "",
+   "subtitulos": [
+    "¿Has pagado tú el taxi, el autobús o la comida?",
+    "Guarda los tiques.",
+    "Ese dinero se puede reclamar."
+   ],
+   "stock": "taxi-blanco-ciudad_10834020.mp4",
+   "planos": [
+    {
+     "stock": "taxi-blanco-ciudad_10834020.mp4",
+     "desde": 0,
+     "dur": 3.0,
+     "x": 64,
+     "y": 85,
+     "escala": 1.3
+    },
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 0,
+     "x": 85
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Miramos tu caso gratis.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "dur": 2.6,
+  "legal": "Reglamento (CE) 261/2004 y TJUE C-826/19. Datos: Aena y Flightradar24. Imágenes de archivo."
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "portada_x": 57,
+ "portada_y": 100,
+ "portada_escala": 1.5,
+ "portada_eq": "contrast=1.3:brightness=0.02:saturation=1.35"
+}

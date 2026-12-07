@@ -1058,3 +1058,21 @@ Pedido de Sergio: seguir a perfiles a los que les pueda interesar el servicio (p
 - **Comprobación.** Entidades: solo con el enlace que pone su propia web oficial. Personas y blogs: con su web, la de la asociación a la que pertenecen o el artículo que las presenta, que diga de dónde son. Lo que no se ha podido leer va como «Por comprobar», sin URL, y no se propone.
 - **Flujo.** Sergio marca casillas en la pestaña «A quién seguir» (estado «Marcada»). Claude las sigue desde el Chrome de Sergio (perfil «Erreklamatu») en tandas pequeñas: como mucho 10 cuentas al día por red, con pausas entre una y otra; antes de seguir abre el perfil y comprueba que es la cuenta de la ficha; después pone «Seguida» y `seguido_el`. Seguir a muchas de golpe es lo que X e Instagram tratan como spam.
 - **12/10/2026:** 70 cuentas comprobadas y 22 entidades o grupos por comprobar (El Correo, Deia, Diario Vasco, Berria, EITB, FACUA, ASUFIN, ADICAE, periodistas de consumo y economía, divulgadores de banca…). WebFetch solo lee páginas que aparecen en resultados de búsqueda (las demás piden un permiso que caduca) y varias webs de prensa no se dejan leer; el resto se comprueba con el navegador cuando el ordenador de Sergio esté conectado.
+
+## Plantilla fija de vídeos verticales: diseño «escena» (8 de diciembre de 2026)
+
+Sustituye a «zonas» y «amplio» en TODO vídeo nuevo (alertas, sentencias, consejos y clips de televisión). Es la de por defecto en `documento.py` y `video_clips.py`: no poner `"diseno": "zonas"` en especificaciones nuevas. Lo publicado o programado no se toca.
+
+Lo que pidió Sergio (7/12/2026): el máximo de imagen y el máximo de texto legible, sin mancha azul, sin subtítulos en el centro ni todo apretado, y que no haya que cambiarla. X no condiciona el diseño (al tocar el vídeo sale limpio).
+
+- **Imagen:** nítida desde detrás del titular (y = 430) hasta abajo, prolongada hacia arriba con su reflejo desenfocado. Se ve más escena que a pantalla completa y las caras quedan entre el titular y los subtítulos.
+- **Tomas de Magnific siempre en 4K** (botón de flecha junto a «Download», primera opción), en `Magnific/stock/4k`. Hasta el 7/12 se bajaban en 720p y salían blandas. Las antiguas se vuelven a bajar por su número: `https://www.magnific.com/premium-video/video_NÚMERO`. Al montar: `STOCK=…/stock/4k`.
+- **Encuadre por plano:** `x`, `y` (en %), `escala` (acercar) y `eq` (contraste). La cara o el objeto, entre 620 y 1200.
+- **Alturas:** nada por encima de 300. Titular 300-620. Subtítulos apoyados en 1375 (TikTok pone los suyos en 1382-1540), 56 px, dos renglones, 640 px de ancho; las frases largas se parten solas. Listas y tarjetas, hasta 1375.
+- **Botones de TikTok (x desde 913, y desde 504):** el titular se encoge solo si un renglón los toca. `|` en el titular fuerza el salto de renglón.
+- **Sentencias:** una sola tarjeta a la vez: primero el papel subrayado y después la cita en grande.
+- **Televisión:** recorte `[segundo, x, y, lado, util, escala]`. `util`: píxeles limpios (de 1080) antes de los rótulos de la emisión. `escala` (p. ej. 0.7): planos muy cerrados, para que el subtítulo no tape la boca.
+- **Volumen:** todos a -14 LUFS.
+- **Comprobar siempre antes de enseñar:** `sistema/redes.py salida.png f1.png,f2.png corto|alto|lleno` pone la interfaz de cada red (capturas de Sergio) en iPhone corto y, por simulación, en móvil alargado.
+
+Ejemplos: `documento/specs/E1-niebla.json`, `E2-cervezas.json` y `sistema/specs-clip-escena.json`.
