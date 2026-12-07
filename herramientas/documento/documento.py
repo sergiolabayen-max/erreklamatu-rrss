@@ -347,6 +347,38 @@ def z_cierre(spec):
 <div style="margin-top:40px">{logo_caja(90)}</div></div>
 <div class="zcol" style="top:{ZSUB1+40}px;text-align:center;color:#9fb3dd;font:400 22px Poppins">{html.escape(c.get('legal', ''))}</div>""")
 
+# ---------- Diseño «amplio» (7/12/2026, PUB-0708: «mucha mancha azul y los subtítulos en el centro») ----------
+# Publicación normal (no anuncio), medido en capturas de Sergio: TikTok tapa desde 1550, Instagram y Facebook desde 1650, YouTube desde
+# 1690 y los botones desde x=914. X NO cuenta: su texto se quita solo o con un toque. El 35 % inferior de Meta es para anuncios.
+# Móviles alargados: recortan unos 108 px por lado. Feed de Instagram 4:5 = 285-1635; cuadrícula 3:4 = 240-1680.
+# TikTok puede poner además sus subtítulos automáticos (1382-1540, captura IMG_7589): los nuestros acaban en 1375.
+AY, AH, ASUB = 500, 1140, 1250     # imagen 500-1640 fundida por arriba y por abajo; subtítulos 1250-1375
+def a_base(pill, tit, tam, peq="", img="", extra=""):
+    foto = f'<div style="position:absolute;inset:0;background:{NAVY}"></div><img src="{img}" style="position:absolute;left:0;top:{AY}px;width:{VW}px;height:{AH}px;object-fit:cover">' if img else ""
+    return _zdoc(f"""{foto}<div style="position:absolute;left:0;right:0;top:0;height:{AY}px;background:{NAVY}"></div><div style="position:absolute;left:0;right:0;top:{AY+AH-1}px;bottom:0;background:{NAVY}"></div>
+<div style="position:absolute;left:0;right:0;top:{AY-1}px;height:110px;background:linear-gradient({NAVY},rgba(0,51,120,0))"></div>
+<div style="position:absolute;left:0;right:0;top:1080px;height:{AY+AH-1080}px;background:linear-gradient(rgba(0,25,62,0),rgba(0,25,62,.5) 32%,rgba(0,25,62,.5) 55%,rgba(0,51,120,.8) 85%,{NAVY})"></div>
+<div style="position:absolute;left:110px;width:860px;top:236px;text-align:center" data-max="{AY+14}"><span class="pill" style="font-size:26px">{pill}</span>
+<div class="tit" style="font-size:{tam}px;color:#fff;margin-top:22px;text-wrap:balance">{tit}</div>
+{f'<div style="margin-top:14px;color:#fff;font:700 38px/1.25 Poppins">{html.escape(peq)}</div>' if peq else ''}</div>{extra}""")
+def a_gancho(spec, fondo_img=None):
+    d = spec.get("portada_dato"); ex = ""
+    if fondo_img and d: ex = f"""<div style="position:absolute;left:110px;width:860px;top:1290px;text-align:center"><div style="display:inline-block;background:{VERDE};color:{NAVY};padding:14px 34px 10px"><div class="tit" style="font-size:96px;text-shadow:none">{html.escape(d[0])}</div></div>
+<div style="font:700 42px/1.25 Poppins,sans-serif;color:#fff;margin-top:16px">{html.escape(d[1])}</div></div>"""
+    return a_base(_cat(spec), html.escape(spec["titulo"][0]), spec.get("titulo_tam", 72), img=Path(fondo_img).resolve().as_uri() if fondo_img else "", extra=ex)
+def a_consejo(spec, t):
+    return a_base(html.escape(t.get("num") or spec.get("categoria", "")), comic.marcado(t["grande"]).replace("<b>", f'<b style="color:{VERDE}">'), t.get("tam", 76), t.get("pequeno", ""))
+def a_lista(spec, t, pre):
+    d = z_lista(spec, t, pre)
+    for x, y in ((f'top:{ZTOP}px;display:flex;flex-direction:column;gap:22px" data-max="{ZSUB1}"', 'left:130px;width:820px;top:236px;display:flex;flex-direction:column;gap:30px" data-max="1510"'),
+                 ("rgba(11,31,68,.84) 0,rgba(11,31,68,.8) 66%,rgba(11,31,68,.3) 80%,rgba(11,31,68,0) 92%", "rgba(0,51,120,.92) 0,rgba(0,51,120,.62) 30%,rgba(0,51,120,.5) 80%,rgba(0,51,120,.9)"),
+                 ("padding:22px 24px}", "padding:30px 28px}"), ("rgba(255,255,255,.10)", "rgba(0,40,96,.72)"), ("font-size:58px;color:#fff;margin:4px 0", "font-size:72px;color:#fff;margin:0")):
+        assert x in d, x; d = d.replace(x, y)
+    return d
+def a_subtitulo(t):
+    return f"""<!doctype html><meta charset="utf-8"><style>body{{width:{VW}px;height:300px;background:transparent;margin:0}}</style><body>
+<div style="position:absolute;left:170px;width:740px;top:20px;text-align:center;color:#fff;font:700 48px/1.25 Poppins,sans-serif;text-wrap:balance;text-shadow:0 3px 12px rgba(0,0,0,.75)">{html.escape(t)}</div></body>"""
+
 def z_subtitulo(t):
     return f"""<!doctype html><meta charset="utf-8"><style>body{{width:{VW}px;height:300px;background:transparent;margin:0}}</style><body>
 <div style="position:absolute;left:{ZX0 if CENTRADO else ZX0+25}px;width:{ZX1-ZX0 if CENTRADO else ZX1-ZX0-30}px;top:20px;text-align:center;color:#fff;font:700 {44 if CENTRADO else 48}px/1.28 Poppins,sans-serif;text-wrap:balance;text-shadow:0 3px 10px rgba(0,0,0,.6)">{html.escape(t)}</div></body>"""
@@ -396,26 +428,29 @@ def video(spec, out, nav):
         f = f"{out}/fragmento-{n:02d}"
         if not os.path.exists(f + ".json"): f = f"{out}/fragmento"
         return f + ".png", json.load(open(f + ".json"))
-    segs = []; PRE = comic.PRE; centrar(spec.get("centrado"))
+    segs = []; PRE = comic.PRE; centrar(spec.get("centrado") or spec.get("diseno") == "amplio")
     tramos = spec["tramos"] + [dict(tipo="cierre", **spec["cierre"])]
     for n, t in enumerate(tramos, 1):
         a = f"{out}/voz/{n:02d}.wav"; va = dur(a) if os.path.exists(a) else 0
         D = round(PRE + va + comic.POST + float(t.get("extra", 0)), 3) if va else float(t.get("dur", 2.5))
         sal = tmp / f"f{n:02d}.mp4"
-        Z = spec.get("diseno") == "zonas"
+        A = spec.get("diseno") == "amplio"; Z = A or spec.get("diseno") == "zonas"
+        if A and t["tipo"] in ("gancho", "consejo"): t.update(modo="marco", marco_y=AY, marco_h=AH)
         if Z and t["tipo"] == "consejo": t.setdefault("marco_h", ZMARCO_H); t.setdefault("marco_y", ZMARCO_Y)
         frases = t.get("subtitulos") or []; tot = sum(len(f) for f in frases) or 1
         if Z and t["tipo"] == "cierre": frases = []   # en «zonas» el teléfono ya sale en grande en la cortinilla
         subs = []; t0 = PRE
         for j, f in enumerate(frases):
-            dd = (va or D) * len(f) / tot; sp = tmp / f"sub-{n}-{j}.png"; nav.png(z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
+            dd = (va or D) * len(f) / tot; sp = tmp / f"sub-{n}-{j}.png"
+            if f.startswith("~"): t0 += dd; continue   # «~frase»: cuenta el tiempo pero no se pinta (ya la dice el titular)
+            nav.png(a_subtitulo(f) if A else z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
             subs.append((sp, t0, t0 + dd)); t0 += dd
         if t["tipo"] == "cierre":
             p = tmp / "cierre.png"; nav.png(z_cierre(spec) if Z else cierre_doc(spec), p, VW, VH)
             ins = ["-loop", 1, "-t", D, "-i", p]; fl = ["[0:v]fps=30,format=rgba[c0]"]; cur = "[c0]"
         else:
             bg = tmp / f"bg{n:02d}.mp4"; fondo(t, D, bg)
-            if t["tipo"] == "gancho": doc = z_gancho(spec) if Z else capa_gancho(spec)
+            if t["tipo"] == "gancho": doc = a_gancho(spec) if A else z_gancho(spec) if Z else capa_gancho(spec)
             elif t["tipo"] == "doc":
                 frag, meta = frag_de(n); doc = (z_doc if Z else capa_doc)(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
             elif t["tipo"] == "lista":
@@ -423,18 +458,18 @@ def video(spec, out, nav):
                 for it in t["items"]:      # «palabra»: la partida entra cuando la voz la nombra (reparto por caracteres)
                     if it.get("palabra") and va and loc.find(it["palabra"]) >= 0:
                         it["en"] = round(max(0, va * loc.find(it["palabra"]) / len(loc) - 0.2), 2)
-                doc = z_lista(spec, t, PRE) if Z else capa_lista(spec, t, PRE)
-            else: doc = z_consejo(spec, t) if Z else capa_consejo(spec, t)
+                doc = a_lista(spec, t, PRE) if A else z_lista(spec, t, PRE) if Z else capa_lista(spec, t, PRE)
+            else: doc = a_consejo(spec, t) if A else z_consejo(spec, t) if Z else capa_consejo(spec, t)
             fr = tmp / f"fr{n:02d}"; fotogramas(nav, doc, D, fr)
             ins = ["-i", bg, "-framerate", 30, "-i", fr / "%04d.png"]; fl = ["[0:v][1:v]overlay=0:0:format=auto[c0]"]; cur = "[c0]"
             if t["tipo"] == "gancho":     # portada del vídeo (miniatura): un fotograma del fondo con el titular
                 fimg = tmp / "fondo-portada.jpg"; pf = spec.get("portada_stock", t["stock"]); pf = pf if os.path.isabs(pf) else os.path.join(STOCK, pf)
                 run("ffmpeg", "-v", "error", "-y", "-ss", spec.get("portada_desde", t.get("desde", 0) + 1), "-i", pf, "-frames:v", 1, "-q:v", 2, fimg)
-                nav.png(z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
+                nav.png(a_gancho(spec, fimg) if A else z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
         k0 = 1 if t["tipo"] == "cierre" else 2
         for j, (sp, a0, a1) in enumerate(subs):
             ins += ["-loop", 1, "-t", D, "-i", sp]
-            y = (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
+            y = (ASUB - 20) if A else (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
             fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
         fl.append(f"{cur}format=yuv420p[v]")
         run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-t", D, "-r", 30, "-c:v", "libx264", "-crf", 18, sal)
