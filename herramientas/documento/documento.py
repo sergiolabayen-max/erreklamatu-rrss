@@ -435,8 +435,8 @@ def video(spec, out, nav):
         for j, (sp, a0, a1) in enumerate(subs):
             ins += ["-loop", 1, "-t", D, "-i", sp]
             y = (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
-            fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='between(t,{a0:.3f},{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
-        fl.append(f"{cur}{'fade=t=in:st=0:d=0.2,' if n == 1 else ''}format=yuv420p[v]")
+            fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
+        fl.append(f"{cur}format=yuv420p[v]")
         run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-t", D, "-r", 30, "-c:v", "libx264", "-crf", 18, sal)
         segs.append((sal, a if va else None, D))
         print("tramo", n, t["tipo"], f"{D:.2f}s")
@@ -478,6 +478,6 @@ if __name__ == "__main__":
     if cmd == "ocr": print(len(ocr(sys.argv[2])), "palabras"); sys.exit()
     spec = comic.cargar(sys.argv[2]); out = sys.argv[3]; os.makedirs(out, exist_ok=True)
     if cmd in ("recorte", "todo"): recortes(spec, out)
-    if cmd == "todo": voz(spec, out)
-    if cmd in ("todo", "video"):          # «video»: solo vuelve a montar (usa el recorte y las voces ya preparados)
+    if cmd in ("todo", "video"): voz(spec, out)   # siempre: el 7/12/2026 (PUB-0708) «video» reutilizó la locución antigua tras cambiarla
+    if cmd in ("todo", "video"):          # «video»: solo vuelve a montar (usa el recorte ya preparado)
         with Navegador() as nav: video(spec, out, nav)
