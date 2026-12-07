@@ -240,6 +240,10 @@ def cierre_doc(spec):
 # subtítulos 1085-1250, nada a la derecha de 885 y sin logo arriba (va en la cortinilla de cierre).
 ZX0, ZX1 = 65, 885           # columna segura
 ZTOP, ZMID, ZSUB0, ZSUB1 = 290, 1060, 1085, 1250
+CENTRADO = False   # spec "centrado": true (Sergio, 7/12/2026, PUB-0708): columna simétrica 180-900 y textos centrados en el eje del vídeo
+def centrar(si):
+    global CENTRADO, ZX0, ZX1
+    CENTRADO = bool(si); ZX0, ZX1 = (180, 900) if si else (65, 885)
 ENCAJA = """<script>
 // Encoge el texto de los bloques [data-max] hasta que su borde inferior quede por encima de data-max (px).
 window.addEventListener('load',()=>{document.querySelectorAll('[data-max]').forEach(el=>{
@@ -251,7 +255,8 @@ window.addEventListener('load',()=>{document.querySelectorAll('[data-max]').forE
 def _zdoc(cuerpo, extra_css=""):
     return _doc(cuerpo + ENCAJA, extra_css + f"""
 .zpie{{position:absolute;left:0;right:0;top:960px;height:960px;background:linear-gradient(rgba(11,31,68,0),rgba(11,31,68,.9) 22%,rgba(11,31,68,.9) 40%,rgba(11,31,68,.55) 60%,rgba(11,31,68,0))}}
-.zcol{{position:absolute;left:{ZX0}px;width:{ZX1-ZX0}px}}""")
+.zcol{{position:absolute;left:{ZX0}px;width:{ZX1-ZX0}px{";text-align:center" if CENTRADO else ""}}}
+.fila{{text-align:left}}""")
 
 def z_gancho(spec, fondo_img=None):
     t = spec["titulo"]
@@ -320,8 +325,11 @@ f""".fila{{display:flex;gap:24px;align-items:center;background:rgba(255,255,255,
 ZMARCO_Y, ZMARCO_H = 300, 470
 def z_consejo(spec, t):
     y = t.get('marco_y', ZMARCO_Y) + t.get('marco_h', ZMARCO_H) + 40
-    return _zdoc(f"""<div class="zpie"></div>
-<div class="zcol" style="top:{y}px;text-align:left" data-max="{ZMID}">
+    my = t.get('marco_y', ZMARCO_Y); mh = t.get('marco_h', ZMARCO_H)
+    pie = (f'<div style="position:absolute;left:0;right:0;top:0;height:{my}px;background:{NAVY}"></div><div style="position:absolute;left:0;right:0;top:{my+mh}px;bottom:0;background:{NAVY}"></div>'
+           if CENTRADO else '<div class="zpie"></div>')   # fondo azul de marca liso, como el arranque y el cierre
+    return _zdoc(f"""{pie}
+<div class="zcol" style="top:{y}px;text-align:{'center' if CENTRADO else 'left'}" data-max="{ZMID}">
 {f'<div style="display:inline-block;margin-bottom:20px;background:{VERDE};color:{NAVY};font:800 34px Poppins;letter-spacing:2px;padding:8px 24px 4px">{html.escape(t["num"])}</div>' if t.get('num') else ''}
 <div class="tit" style="font-size:{t.get('tam', 80)}px;color:#fff">{comic.marcado(t['grande']).replace('<b>', f'<b style="color:{VERDE}">')}</div>
 <div style="margin-top:20px;color:#fff;font:700 40px/1.3 Poppins">{html.escape(t.get('pequeno',''))}</div>
@@ -331,7 +339,7 @@ def z_cierre(spec):
     c = spec["cierre"]
     return _zdoc(f"""<div style="position:absolute;inset:0;background:{NAVY}"></div>
 <div class="zcol" style="top:380px;text-align:center;color:#fff" data-max="{ZSUB1}">
-<div class="tit" style="font-size:92px;color:{VERDE}">{html.escape(c.get('titulo', '¿Te ha pasado?'))}</div>
+<div class="tit" style="font-size:{84 if CENTRADO else 92}px;color:{VERDE}">{html.escape(c.get('titulo', '¿Te ha pasado?'))}</div>
 <div style="font:600 40px/1.3 Poppins;margin-top:22px">{html.escape(c.get('texto', ''))}</div>
 <div style="display:inline-block;margin-top:34px;background:{VERDE};color:{NAVY};font:700 28px Poppins;padding:12px 24px;border-radius:4px">Consulta gratuita · Solo cobramos si ganamos</div>
 <div class="tit" style="font-size:108px;margin-top:44px">944 027 596</div>
@@ -341,7 +349,7 @@ def z_cierre(spec):
 
 def z_subtitulo(t):
     return f"""<!doctype html><meta charset="utf-8"><style>body{{width:{VW}px;height:300px;background:transparent;margin:0}}</style><body>
-<div style="position:absolute;left:{ZX0+25}px;width:{ZX1-ZX0-30}px;top:20px;text-align:center;color:#fff;font:700 48px/1.28 Poppins,sans-serif;text-shadow:0 3px 10px rgba(0,0,0,.6)">{html.escape(t)}</div></body>"""
+<div style="position:absolute;left:{ZX0 if CENTRADO else ZX0+25}px;width:{ZX1-ZX0 if CENTRADO else ZX1-ZX0-30}px;top:20px;text-align:center;color:#fff;font:700 {44 if CENTRADO else 48}px/1.28 Poppins,sans-serif;text-wrap:balance;text-shadow:0 3px 10px rgba(0,0,0,.6)">{html.escape(t)}</div></body>"""
 
 MARCO_Y, MARCO_H = 300, 608
 def fondo(t, D, sal):
@@ -388,7 +396,7 @@ def video(spec, out, nav):
         f = f"{out}/fragmento-{n:02d}"
         if not os.path.exists(f + ".json"): f = f"{out}/fragmento"
         return f + ".png", json.load(open(f + ".json"))
-    segs = []; PRE = comic.PRE
+    segs = []; PRE = comic.PRE; centrar(spec.get("centrado"))
     tramos = spec["tramos"] + [dict(tipo="cierre", **spec["cierre"])]
     for n, t in enumerate(tramos, 1):
         a = f"{out}/voz/{n:02d}.wav"; va = dur(a) if os.path.exists(a) else 0

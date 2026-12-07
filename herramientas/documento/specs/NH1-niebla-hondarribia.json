@@ -4,10 +4,10 @@
  "categoria": "ACTUALIDAD",
  "portada_pie": "ERREKLAMATU",
  "titulo": [
-  "¿Ibas a Donostia o a Iruñea y aterrizaste en Bilbo?",
+  "¿Ibas hoy a Donostia o a Iruñea y aterrizaste en Bilbo?",
   "La niebla ha afectado a *ocho vuelos* en pleno puente"
  ],
- "titulo_tam": 76,
+ "titulo_tam": 72,
  "portada_dato": [
   "8 vuelos",
   "afectados por la niebla"
@@ -18,11 +18,11 @@
  "tramos": [
   {
    "tipo": "gancho",
-   "voz": "../../../recursos/voces/niebla-hondarribia/NH-1.mp3",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-1-v2.mp3",
    "locucion": "",
    "subtitulos": [
-    "¿Ibas a Donostia o a Iruñea, y aterrizaste en Bilbo?",
-    "La niebla ha afectado este lunes a ocho vuelos,",
+    "¿Ibas hoy a Donostia o a Iruñea, y aterrizaste en Bilbo?",
+    "La niebla ha afectado a ocho vuelos,",
     "en pleno puente."
    ],
    "stock": "avion-luces-niebla-vertical_6135103.mp4",
@@ -34,8 +34,8 @@
   },
   {
    "tipo": "lista",
-   "voz": "../../../recursos/voces/niebla-hondarribia/NH-2.mp3",
-   "cabecera": "Desviados a Bilbo este lunes",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-2-v2.mp3",
+   "cabecera": "Desviados hoy a Bilbo",
    "icono": "!",
    "items": [
     {
@@ -60,7 +60,7 @@
     }
    ],
    "total": [
-    "Los cuatro aterrizaron",
+    "Los cuatro han aterrizado",
     "en Loiu"
    ],
    "subtitulos": [],
@@ -71,13 +71,13 @@
   },
   {
    "tipo": "consejo",
-   "voz": "../../../recursos/voces/niebla-hondarribia/NH-3.mp3",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-3-v2.mp3",
    "num": "LAS SALIDAS",
    "grande": "Más de *3 horas* de retraso",
-   "pequeno": "IB444, V73358 e IB446 salieron desde Bilbo",
+   "pequeno": "IB444, V73358 e IB446, desde Bilbo",
    "subtitulos": [
     "Quienes esperaban en Hondarribia para salir en esos aviones",
-    "tuvieron que volar desde Bilbo,",
+    "han tenido que volar desde Bilbo,",
     "con más de tres horas de retraso."
    ],
    "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
@@ -93,11 +93,12 @@
      "desde": 6
     }
    ],
-   "oscurecer": -0.5
+   "oscurecer": -0.5,
+   "tam": 60
   },
   {
    "tipo": "consejo",
-   "voz": "../../../recursos/voces/niebla-hondarribia/NH-4.mp3",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-4-v2.mp3",
    "num": "TUS DERECHOS",
    "grande": "La aerolínea debe llevarte *hasta tu destino*",
    "pequeno": "Y darte comida y bebida mientras esperas",
@@ -129,12 +130,12 @@
   },
   {
    "tipo": "consejo",
-   "voz": "../../../recursos/voces/niebla-hondarribia/NH-5.mp3",
-   "num": "SI PAGASTE TÚ",
+   "voz": "../../../recursos/voces/niebla-hondarribia/NH-5-v2.mp3",
+   "num": "SI HAS PAGADO TÚ",
    "grande": "Guarda *los tiques*",
-   "pequeno": "Taxi, autobús, comida: se puede reclamar",
+   "pequeno": "Del taxi, del autobús y de la comida",
    "subtitulos": [
-    "¿Pagaste tú el taxi, el autobús o la comida?",
+    "¿Has pagado tú el taxi, el autobús o la comida?",
     "Guarda los tiques.",
     "Ese dinero se puede reclamar."
    ],
@@ -168,5 +169,6 @@
  "gancho_marco": [
   590,
   702
- ]
+ ],
+ "centrado": true
 }

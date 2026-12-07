@@ -1,0 +1,63 @@
+[
+ {
+  "id": "PUB-0709",
+  "kicker": "Niebla · 7 de diciembre",
+  "icono": "avion",
+  "slides": [
+   {
+    "tipo": "foto",
+    "foto": "/tmp/claude-0/s/679419902430/scratchpad/rrss/avion-luces.jpg",
+    "pos": "57% 70%",
+    "antetitulo": "Niebla en Hondarribia y Noáin",
+    "titulo": "¿Ibas hoy a Donostia o a Iruñea y *aterrizaste en Bilbo*?",
+    "sub": "La niebla ha afectado a ocho vuelos. Te contamos cuáles y qué te debe la aerolínea."
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Las llegadas",
+    "titulo": "Cuatro vuelos desviados a Bilbo",
+    "lista": [
+     "**IB1049** Madrid–Iruñea, 8:00 h",
+     "**IB443** Madrid–Donostia, 8:40 h",
+     "**V73359** Málaga–Donostia, 10:55 h",
+     "**IB445** Madrid–Donostia, 13:00 h"
+    ],
+    "ref": "Hora prevista de llegada. Aena y Flightradar24, lunes 7 de diciembre"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Las salidas",
+    "titulo": "Cuatro salidas afectadas, tres con *más de tres horas* de retraso",
+    "lista": [
+     "**IB444** Donostia–Madrid: de las 9:20 a las **12:50**, y desde Bilbo.",
+     "**V73358** Donostia–Málaga: de las 11:35 a cerca de las **14:45**, y desde Bilbo.",
+     "**IB446** Donostia–Madrid: de las 13:35 a las **16:49**, y desde Bilbo.",
+     "**IB1050** Iruñea–Madrid, de las 8:30: no ha podido despegar de Noáin."
+    ],
+    "ref": "Aena, Flightradar24 y prensa local, lunes 7 de diciembre",
+    "denso": true
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Tus derechos",
+    "titulo": "Con niebla no hay compensación, pero la aerolínea te debe esto",
+    "lista": [
+     "El traslado hasta el aeropuerto de tu billete.",
+     "Comida y bebida mientras esperas, y hotel si hay que pasar la noche.",
+     "Si te cancelan el vuelo, otro transporte o el dinero del billete. Eliges tú."
+    ],
+    "ref": "Reglamento (CE) 261/2004, arts. 5, 8 y 9 · TJUE, asunto C-826/19"
+   },
+   {
+    "tipo": "cierre",
+    "titulo": "¿Has pagado tú el taxi? Comenta VUELO",
+    "texto": "Guarda los tiques: ese dinero se puede reclamar. Te decimos cómo.",
+    "lineas": [
+     "Consulta gratuita",
+     "Solo cobramos si ganamos"
+    ],
+    "ref": "Más información, en las noticias de erreklamatu.com"
+   }
+  ]
+ }
+]
