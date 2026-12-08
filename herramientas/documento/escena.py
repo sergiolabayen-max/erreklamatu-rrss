@@ -34,9 +34,14 @@ BOTONES = """<script>window.addEventListener('load',()=>{document.querySelectorA
  setTimeout(()=>{const b=Math.max(0,...[...document.querySelectorAll('.cab')].map(e=>e.getBoundingClientRect().bottom));if(b>505){const v=document.createElement('div');
  v.style.cssText=`position:absolute;left:0;right:0;top:${b-330}px;height:530px;background:linear-gradient(rgba(0,24,60,0),rgba(0,24,60,.50) 38%,rgba(0,24,60,.50) 60%,rgba(0,24,60,.22) 80%,rgba(0,24,60,0))`;const h=document.querySelector('.cab');h.parentNode.insertBefore(v,h)}},60)})</script>"""
 
+def juntos(t):
+    """La cifra y su unidad («4.443 €», «15 horas») no se separan nunca al final de un renglón."""
+    import re
+    return re.sub(r"(\d) (?=(€|h\b|horas?\b|días?\b|años?\b|minutos?\b|semanas?\b|noches?\b|pasajer))", "\\1\u00a0", t)
+
 def cab(pill, tit, tam=88, peq="", lim=660):
     return f"""<div class="e cab" style="top:{TOP}px" data-max="{lim}"><span class="ep">{pill}</span>
-<div class="et" style="font-size:{tam}px;margin-top:9px" data-bot>{tit.replace("|", "<br>")}</div>{f'<div data-bot style="margin-top:12px;font:600 40px/1.25 Poppins;text-shadow:0 2px 10px rgba({OSC},.8);text-wrap:balance">{html.escape(peq)}</div>' if peq else ''}</div>{BOTONES}"""
+<div class="et" style="font-size:{tam}px;margin-top:9px" data-bot>{juntos(tit).replace("|", "<br>")}</div>{f'<div data-bot style="margin-top:12px;font:600 40px/1.25 Poppins;text-shadow:0 2px 10px rgba({OSC},.8);text-wrap:balance">{html.escape(peq)}</div>' if peq else ''}</div>{BOTONES}"""
 
 def titular(doc, pill, tit, tam, peq="", extra=""): return doc(f'<div class="velo"></div>{cab(pill, tit, tam, peq)}{extra}', CSS)
 
@@ -82,6 +87,7 @@ def subtitulo(t, color="#fff"):
 def partir(f, tope=38):
     """Parte una frase larga en subtítulos de dos líneas a cuerpo completo (unos 38 caracteres), mejor tras una coma o antes de una conjunción."""
     if f.startswith("~"): return [f]
+    f = juntos(f)
     import re
     fr = re.split(r"(?<=[.?!…:])\s+(?=[¿¡A-ZÁÉÍÓÚÑ«])", f)                # una frase nueva empieza siempre en un subtítulo nuevo, salvo que quepan juntas
     if len(fr) > 1 and len(f) > tope: return [x for q in fr for x in partir(q, tope)]
