@@ -62,8 +62,8 @@ def documento(doc, pill, rot, frag, marcas, size, t0, t1, cita, etiqueta):
 <div style="font:500 54px/1.27 Lora,serif;color:{NAVY}">{cita}</div><div style="font:700 22px Poppins;letter-spacing:.14em;text-transform:uppercase;margin-top:16px;color:#5a6b8c">{html.escape(etiqueta)}</div></div>""", CSS)
 
 def lista(doc, pill, t, pre):
-    fl = "".join(f"""<div class="an fila" style="animation-delay:{pre+it.get('en',0):.2f}s"><div class="ico">{html.escape(t.get('icono','✓'))}</div><div><div style="font:700 50px/1.1 Poppins;letter-spacing:-.01em">{html.escape(it['t'])}</div>
-<div style="font:500 35px/1.25 Poppins;color:#e4ecff;margin-top:6px">{html.escape(it['d'])}</div></div></div>""" for it in t["items"])
+    fl = "".join(f"""<div class="an fila" style="animation-delay:{pre+it.get('en',0):.2f}s"><div class="ico">{html.escape(t.get('icono','✓'))}</div><div><div style="font:700 50px/1.1 Poppins;letter-spacing:-.01em">{html.escape(juntos(it['t']))}</div>
+<div style="font:500 35px/1.25 Poppins;color:#e4ecff;margin-top:6px">{html.escape(juntos(it['d']))}</div></div></div>""" for it in t["items"])
     ult = pre + max(it.get("en", 0) for it in t["items"]) + .6
     tot = f"""<div class="an" style="background:{VERDE};color:{NAVY};border-radius:6px;padding:15px 28px 9px;animation-delay:{ult:.2f}s"><div style="font:600 34px/1.2 Poppins">{html.escape(t['total'][0])}</div><div style="font:700 88px/1.08 Poppins;letter-spacing:-.015em">{html.escape(t['total'][1])}</div></div>""" if t.get("total") else ""
     return doc(f"""<div class="velo"></div><div style="position:absolute;inset:0;background:linear-gradient(rgba({OSC},.1),rgba({OSC},.35) 560px,rgba({OSC},.35) 1350px,rgba({OSC},0) 1650px)"></div>

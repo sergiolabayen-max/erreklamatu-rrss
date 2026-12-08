@@ -189,12 +189,11 @@
      "palabra": "intereses"
     }
    ],
-   "stock": "madrid-barajas-noche_8292056.mp4",
-   "desde": 2,
-   "x": 16,
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "desde": 0,
+   "x": 77,
    "y": 100,
-   "escala": 1.5,
-   "eq": "brightness=0.06:contrast=1.2"
+   "escala": 1.5
   },
   {
    "tipo": "consejo",
