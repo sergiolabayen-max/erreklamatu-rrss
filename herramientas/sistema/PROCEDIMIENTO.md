@@ -1076,3 +1076,13 @@ Lo que pidió Sergio (7/12/2026): el máximo de imagen y el máximo de texto leg
 - **Comprobar siempre antes de enseñar:** `sistema/redes.py salida.png f1.png,f2.png corto|alto|lleno` pone la interfaz de cada red (capturas de Sergio) en iPhone corto y, por simulación, en móvil alargado.
 
 Ejemplos: `documento/specs/E1-niebla.json`, `E2-cervezas.json` y `sistema/specs-clip-escena.json`.
+
+**Las 64 sentencias (D18 a D81, PUB-0638 a PUB-0701) se rehicieron con esta plantilla el 8/12/2026.** Guiones: `documento/specs/D18-…` a `D81-…`. Montaje: `STOCK=<tomas> SENTENCIAS=<PDF y .ocultar.txt, solo en el Mac> python3 documento.py todo specs/Dxx-….json salida` (unos 5 minutos por vídeo). Reglas que salieron de la revisión:
+- El fragmento de la sentencia va sin márgenes blancos a los lados, para que la letra se vea más grande.
+- La cifra y su unidad no se separan al partir renglones («4.443 €», «15 horas», «check-in»).
+- El juzgado cabe siempre en dos renglones. El total de la lista se ve al menos 2 segundos.
+- No usar `panel-llegadas_3055336` (panel con letras chinas).
+- En los guiones no se escribe ningún nombre de cliente, tampoco en `subrayar`: el repositorio es público.
+- `publica_meta` siempre por debajo de 10 MiB (dos pasadas, SSIM comprobado).
+- Magnific pausa las descargas 24 horas después de unas 100.
+
