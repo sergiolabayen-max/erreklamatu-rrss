@@ -49,9 +49,9 @@
      "x": 47
     },
     {
-     "stock": "panel-llegadas_3055336.mp4",
-     "desde": 2,
-     "x": 58
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+     "desde": 1,
+     "x": 67
     }
    ]
   },
@@ -112,12 +112,12 @@
    "voz": "../../../../voz-sentencias/D23/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "stock": "panel-llegadas_3055336.mp4",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
    "planos": [
     {
-     "stock": "panel-llegadas_3055336.mp4",
-     "desde": 10,
-     "x": 58
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 2,
+     "x": 55
     }
    ]
   },

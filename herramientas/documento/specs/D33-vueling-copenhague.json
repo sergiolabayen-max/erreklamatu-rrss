@@ -106,12 +106,17 @@
    "voz": "../../../../voz-sentencias/D33/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "stock": "panel-llegadas_3055336.mp4",
+   "stock": "torre-control-dia_1047153.mp4",
    "planos": [
     {
-     "stock": "panel-llegadas_3055336.mp4",
-     "desde": 4,
-     "x": 58
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 0,
+     "dur": 6
+    },
+    {
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+     "desde": 8,
+     "x": 67
     }
    ]
   },

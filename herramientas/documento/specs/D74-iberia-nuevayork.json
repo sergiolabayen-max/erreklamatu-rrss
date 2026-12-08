@@ -39,13 +39,13 @@
    ],
    "locucion": "Iberia les cambió el horario el mismo día del vuelo, y dijo que así el retraso era menor. El juez no le da la razón.",
    "voz": "../../../../voz-sentencias/D74/1.mp3",
-   "stock": "panel-llegadas_3055336.mp4",
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
    "planos": [
     {
-     "stock": "panel-llegadas_3055336.mp4",
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
      "desde": 1,
      "dur": 5,
-     "x": 58
+     "x": 67
     },
     {
      "stock": "mazo-juez-libros_3091123.mp4",
@@ -125,9 +125,9 @@
      "x": 42
     },
     {
-     "stock": "panel-llegadas_3055336.mp4",
-     "desde": 3,
-     "x": 58
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 0,
+     "x": 70
     }
    ]
   },

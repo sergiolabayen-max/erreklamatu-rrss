@@ -98,6 +98,9 @@ def recorte(spec, out, suf=""):
         arriba = [l[1] for l in lineas.values() if l[1] < t0]; abajo = [l[0] for l in lineas.values() if l[0] > b0]
         top = max(0, t0 - 14, (max(arriba) + 3) if arriba else 0)
         bot = min(im.height, b0 + 16, (min(abajo) - 3) if abajo else im.height)
+    ws = [w for w in words if re.search(r"\w{2}", w["t"]) and X0_ <= w["x"] and w["x"] + w["w"] <= X1_ and top <= w["y"] and w["y"] + w["h"] <= bot]
+    if ws:             # sin márgenes en blanco a los lados: la letra se ve más grande
+        X0 = max(X0, min(w["x"] for w in ws) - 26); X1 = min(X1, max(w["x"] + w["w"] for w in ws) + 26)
     d = ImageDraw.Draw(im); tapadas = []
     ocultar = [norm(x) for x in spec.get("ocultar", [])]
     loc = os.path.join(os.environ.get("SENTENCIAS", "/mnt/user-data/uploads/Magnific/sentencias"), spec.get("pdf", "x").replace(".pdf", ".ocultar.txt"))
