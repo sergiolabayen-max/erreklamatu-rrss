@@ -1,0 +1,183 @@
+{
+ "id": "D43-turkish-kualalumpur",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D43.pdf",
+ "rotulo": "Sentencia de la Sección de lo Mercantil del Tribunal de Instancia de Donostia · 24 de noviembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Turkish pidió dar el caso|*por caducado*",
+  "El juez: habían reclamado *a tiempo*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "1.248 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "kuala-lumpur-aerea.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19 y 35. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Turkish Airlines pidió que el caso se diera por caducado:",
+    "habían pasado más de 2 años.",
+    "El juez dijo que no. Los pasajeros habían reclamado a tiempo."
+   ],
+   "locucion": "Turkish Airlines pidió que el caso se diera por caducado: habían pasado más de dos años. El juez dijo que no. Los pasajeros habían reclamado a tiempo.",
+   "voz": "../../../../voz-sentencias/D43/1.mp3",
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "kuala-lumpur-aerea.mp4",
+     "desde": 0,
+     "x": 53
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "concreta en cuanto a las razones por las que el vuelo procedente de Kuala",
+    "Lumpur sufrió un retraso de más de cuatro horas que determinó la pérdida"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… pero nada *concreta en cuanto a las razones por las que el vuelo procedente de Kuala Lumpur sufrió un retraso de más de cuatro horas que determinó la pérdida* del vuelo en conexión.»",
+   "subtitulos": [
+    "Volvían de Kuala Lumpur a Madrid, con escala en Estambul.",
+    "El primer vuelo salió con más de 4 horas de retraso,",
+    "perdieron la conexión y llegaron 12 horas y media tarde."
+   ],
+   "locucion": "Volvían de Kuala Lumpur a Madrid, con escala en Estambul. El primer vuelo salió con más de cuatro horas de retraso, perdieron la conexión y llegaron doce horas y media tarde.",
+   "voz": "../../../../voz-sentencias/D43/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "kuala-lumpur-aerea.mp4",
+   "planos": [
+    {
+     "stock": "kuala-lumpur-aerea.mp4",
+     "desde": 5,
+     "dur": 6,
+     "x": 53
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 6,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "No parece razonable hacer recaer sobre los titulares del derecho las",
+    "consecuencias extintivas del transcurso de un plazo durante el cual su"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*No parece razonable hacer recaer sobre los titulares del derecho las consecuencias extintivas del transcurso de un plazo durante el cual su pretensión indemnizatoria había sido ya sometida al conocimiento de los tribunales*…»",
+   "subtitulos": [
+    "La demanda se presentó dentro del plazo en otro juzgado,",
+    "y después el caso pasó a este. Para el juez, no se puede castigar",
+    "a quien ya había llevado su reclamación a los tribunales a tiempo."
+   ],
+   "locucion": "La demanda se presentó dentro del plazo en otro juzgado, y después el caso pasó a este. Para el juez, no se puede castigar a quien ya había llevado su reclamación a los tribunales a tiempo.",
+   "voz": "../../../../voz-sentencias/D43/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 0,
+     "dur": 6,
+     "x": 70
+    },
+    {
+     "stock": "ejecutivo-entregando-documentos_2552355.mp4",
+     "desde": 2
+    }
+   ],
+   "ocultar": [
+    "diciembre",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Turkish tendrá que pagarles: seiscientos euros a cada uno de daño moral, cuarenta y ocho euros del alojamiento que perdieron en Madrid, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D43/4.mp3",
+   "cabecera": "Lo que Turkish tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "1.248 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "de daño moral",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "48 €",
+     "d": "del alojamiento que perdieron en Madrid",
+     "palabra": "cuarenta"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "kuala-lumpur-aerea.mp4",
+   "desde": 1,
+   "x": 53
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Con el Convenio de Montreal tienes 2 años,",
+    "y ese plazo no se para con reclamaciones por carta.",
+    "Si se acerca la fecha, no esperes: consúltanos."
+   ],
+   "locucion": "Con el Convenio de Montreal tienes dos años, y ese plazo no se para con reclamaciones por carta. Si se acerca la fecha, no esperes: consúltanos.",
+   "voz": "../../../../voz-sentencias/D43/5.mp3",
+   "grande": "¿Se acercan los 2 años?|*No esperes*",
+   "pequeno": "Con el Convenio de Montreal, el plazo no se para con reclamaciones por carta.",
+   "norma": "Convenio de Montreal de 1999, arts. 19 y 35",
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+   "desde": 2,
+   "tam": 84,
+   "x": 67
+  }
+ ],
+ "portada_x": 53
+}

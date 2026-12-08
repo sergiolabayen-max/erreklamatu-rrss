@@ -1,0 +1,214 @@
+{
+ "id": "D71-klm-pantallazo",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D71.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia e Instrucción n.º 2 de Eibar · 19 de septiembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "KLM dijo que ofreció otro vuelo: su prueba, *un pantallazo*",
+  "Tendrá que pagar *2.690,95 €* de gastos"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.690,95 €",
+  "de gastos"
+ ],
+ "portada_stock": "helsinki-aerea_3265586.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 8 y 9. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "KLM dijo que les había ofrecido otro vuelo.",
+    "~Su prueba: un pantallazo.",
+    "La jueza no lo acepta."
+   ],
+   "locucion": "KLM dijo que les había ofrecido otro vuelo. Su prueba: un pantallazo. La jueza no lo acepta.",
+   "voz": "../../../../voz-sentencias/D71/1.mp3",
+   "stock": "mujer-portatil-correo-casa_1468692.mp4",
+   "planos": [
+    {
+     "stock": "mujer-portatil-correo-casa_1468692.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "El día anterior a la fecha prevista del vuelo, en concreto el 2 de",
+    "diciembre de 2023, los pasajeros recibieron comunicación de la",
+    "compañía informando de la cancelación de la reserva completa,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*El día anterior a la fecha prevista del vuelo* […] *los pasajeros recibieron comunicación de la compañía informando de la cancelación de la reserva completa*…»",
+   "subtitulos": [
+    "Una familia volaba de Valencia a Helsinki, con escala en Ámsterdam.",
+    "El día antes,",
+    "KLM les canceló toda la reserva."
+   ],
+   "locucion": "Una familia volaba de Valencia a Helsinki, con escala en Ámsterdam. El día antes, KLM les canceló toda la reserva.",
+   "voz": "../../../../voz-sentencias/D71/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "helsinki-aerea_3265586.mp4",
+   "planos": [
+    {
+     "stock": "helsinki-aerea_3265586.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "La compañía no proporcionó transporte alternativo efectivo a los",
+    "pasajeros, quienes tuvieron que buscar soluciones por sus propios",
+    "medios, sufragando gastos que ascienden a 2.690,95 euros,",
+    "consistentes en vuelos alternativos, dos noches de hotel (una en",
+    "Helsinki y otra en Alicante), alquiler de coche con sobrecoste por",
+    "devolución en lugar distinto y un billete de tren, extremos"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La compañía no proporcionó transporte alternativo efectivo a los pasajeros, quienes tuvieron que buscar soluciones por sus propios medios*…»",
+   "subtitulos": [
+    "Tuvieron que buscarse la vida:",
+    "otros vuelos, dos noches de hotel,",
+    "un coche de alquiler y un tren."
+   ],
+   "locucion": "Tuvieron que buscarse la vida: otros vuelos, dos noches de hotel, un coche de alquiler y un tren.",
+   "voz": "../../../../voz-sentencias/D71/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+   "planos": [
+    {
+     "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+     "desde": 0,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "exonera a la compañía del pago de la compensación economica reclamada",
+    "compañía sostiene que ofreció una alternativa y que la misma fue",
+    "rechazada, pero la única prueba aportada es un pantallazo reproducido",
+    "en su contestación a la demanda, sin respaldo documental auténtico ni"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la compañía sostiene que ofreció una alternativa y que la misma fue rechazada, pero la única prueba aportada es un pantallazo reproducido en su contestación a la demanda, sin respaldo documental auténtico*…»",
+   "subtitulos": [
+    "Por el mal tiempo en Ámsterdam, no hay compensación. Pero el vuelo alternativo",
+    "que KLM dice que ofreció, solo lo prueba con un pantallazo.",
+    "Y eso no basta."
+   ],
+   "locucion": "Por el mal tiempo en Ámsterdam, no hay compensación. Pero el vuelo alternativo que KLM dice que ofreció, solo lo prueba con un pantallazo. Y eso no basta.",
+   "voz": "../../../../voz-sentencias/D71/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+   "planos": [
+    {
+     "stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que KLM tendrá que pagarles: dos mil seiscientos noventa euros con noventa y cinco de gastos, más los intereses. La compensación, no. Y cada parte paga sus costas.",
+   "voz": "../../../../voz-sentencias/D71/5.mp3",
+   "cabecera": "Lo que KLM tendrá que pagarles",
+   "total": [
+    "En total:",
+    "2.690,95 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.690,95 €",
+     "d": "de gastos: vuelos, hotel, coche y tren",
+     "palabra": "dos mil"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(la compensación, no; cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "helsinki-aerea_3265586.mp4",
+   "desde": 4
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo, la aerolínea tiene que ofrecerte una alternativa, y probarlo.",
+    "Si no, puedes recuperar lo que pagues. Guarda todas las facturas.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo, la aerolínea tiene que ofrecerte una alternativa, y probarlo. Si no, puedes recuperar lo que pagues. Guarda todas las facturas. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D71/6.mp3",
+   "grande": "¿No te ofrecen alternativa? *Puedes recuperar lo que pagues*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 8 y 9",
+   "stock": "manos-tarjeta-portatil_7457768.mp4",
+   "desde": 0,
+   "tam": 74,
+   "x": 77
+  }
+ ]
+}

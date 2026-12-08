@@ -1,0 +1,208 @@
+{
+ "id": "D65-vueling-copenhague",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D65.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 13 de Bilbo · 17 de julio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling culpó a la huelga|*de Iberia Handling*",
+  "El juez: *es una empresa de su mismo grupo*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.800 €",
+  "para 7 pasajeros"
+ ],
+ "portada_stock": "copenhague-aerea.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling dijo que la huelga de Iberia Handling era ajena a ella.",
+    "El juez responde que es una empresa de su mismo grupo,",
+    "y que no la libra de pagar."
+   ],
+   "locucion": "Vueling dijo que la huelga de Iberia Handling era ajena a ella. El juez responde que es una empresa de su mismo grupo, y que no la libra de pagar.",
+   "voz": "../../../../voz-sentencias/D65/1.mp3",
+   "stock": "equipaje-cargando-bodega_3547467.mp4",
+   "planos": [
+    {
+     "stock": "equipaje-cargando-bodega_3547467.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "vuelo fue desviado a Barcelona por la compañía, sin previo aviso y sin ofrecer",
+    "la explicación, más allá de que se debía a una huelga, siendo recolocados en",
+    "autobús y llegando al destino final con más de 2 horas de retraso respecto de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el vuelo fue desviado a Barcelona por la compañía, sin previo aviso y sin ofrecer la explicación, más allá de que se debía a una huelga, siendo recolocados en autobús*…»",
+   "subtitulos": [
+    "7 pasajeros volaban de Copenhague a Bilbo.",
+    "Su vuelo se desvió a Barcelona sin previo aviso,",
+    "y llegaron a Bilbo en autobús, con retraso."
+   ],
+   "locucion": "Siete pasajeros volaban de Copenhague a Bilbo. Su vuelo se desvió a Barcelona sin previo aviso, y llegaron a Bilbo en autobús, con retraso.",
+   "voz": "../../../../voz-sentencias/D65/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "copenhague-aerea.mp4",
+   "planos": [
+    {
+     "stock": "copenhague-aerea.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 14,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "Por lo tanto, aunque la huelga no fuese de personal de VUELING, se trató de",
+    "una huelga de los trabajadores de otra empresa del mismo grupo, con la que la",
+    "demandada tiene además acuerdos especiales y entre ellos los referidos a la",
+    "asistencia en tierra a los vuelos que opera, en el aeropuerto de Bilbao, donde"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Por lo tanto, aunque la huelga no fuese de personal de VUELING, se trató de una huelga de los trabajadores de otra empresa del mismo grupo, con la que la demandada tiene además acuerdos especiales*…»",
+   "subtitulos": [
+    "Para el juez, la huelga fue de otra empresa del mismo grupo,",
+    "con la que Vueling tiene acuerdos,",
+    "y que le presta la asistencia en tierra en Bilbo."
+   ],
+   "locucion": "Para el juez, la huelga fue de otra empresa del mismo grupo, con la que Vueling tiene acuerdos, y que le presta la asistencia en tierra en Bilbo.",
+   "voz": "../../../../voz-sentencias/D65/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "equipaje-cargando-bodega_3547467.mp4",
+   "planos": [
+    {
+     "stock": "equipaje-cargando-bodega_3547467.mp4",
+     "desde": 6,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "empresa, en tanto que se relacionan con la negociación colectiva y con",
+    "conflictos laborales, salariales o de otro tipo, no son imprevisibles ni ajenas al",
+    "ejercicio normal de la actividad del transportista aéreo, incluso cuando se trate"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *las huelgas internas de una empresa, en tanto que se relacionan con la negociación colectiva y con conflictos laborales, salariales o de otro tipo, no son imprevisibles ni ajenas al ejercicio normal de la actividad del transportista aéreo*…»",
+   "subtitulos": [
+    "Y recuerda que, según el Tribunal de Justicia europeo,",
+    "las huelgas internas no son imprevisibles",
+    "ni ajenas a la actividad de la aerolínea."
+   ],
+   "locucion": "Y recuerda que, según el Tribunal de Justicia europeo, las huelgas internas no son imprevisibles ni ajenas a la actividad de la aerolínea.",
+   "voz": "../../../../voz-sentencias/D65/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: cuatrocientos euros a cada uno de los siete, más las costas. El parking, en cambio, no: es un gasto ordinario.",
+   "voz": "../../../../voz-sentencias/D65/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 7:",
+    "2.800 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.800 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "Las costas",
+     "d": "(el parking, no: es un gasto ordinario)",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "copenhague-aerea.mp4",
+   "desde": 8,
+   "x": 42
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Que la aerolínea alegue una huelga no significa que lo tengas perdido.",
+    "Depende de quién hace la huelga, y de cada caso. Consúltanos.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Que la aerolínea alegue una huelga no significa que lo tengas perdido. Depende de quién hace la huelga, y de cada caso. Consúltanos. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D65/6.mp3",
+   "grande": "¿Te dicen que fue una huelga?|*No lo des por perdido*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 67
+  }
+ ],
+ "portada_x": 42
+}

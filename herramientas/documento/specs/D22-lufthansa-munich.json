@@ -1,23 +1,22 @@
 {
  "id": "D22-lufthansa-munich",
- "diseno": "zonas",
+ "diseno": "escena",
  "categoria": "UN CASO REAL",
  "pdf": "sentencia-D22.pdf",
  "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 19 de septiembre de 2025",
  "cita_etiqueta": "Texto literal de la sentencia",
  "portada_pie": "Caso real de ERREKLAMATU",
  "titulo": [
-  "Lufthansa les hizo perder la conexión en Múnich y se quedaron allí tres días",
+  "Lufthansa les dejó *tres días* tirados en Múnich",
   "Su prueba de la nieve: *fotos del día siguiente*"
  ],
- "titulo_tam": 72,
+ "titulo_tam": 88,
  "portada_dato": [
   "3.980,68 €",
   "para 2 pasajeros: la nieve no quedó probada"
  ],
  "portada_stock": "munich-dron_690454.mp4",
  "portada_desde": 3,
- "portada_foto_y": 50,
  "tramos": [
   {
    "tipo": "gancho",
@@ -28,18 +27,19 @@
     "Su prueba: fotos de aviones helados… del día siguiente."
    ],
    "locucion": "Lufthansa les hizo perder la conexión en Múnich, y se quedaron allí tres días. Su excusa: la nieve. Su prueba: fotos de aviones helados... del día siguiente.",
-   "voz": "../../../recursos/voces/lufthansa-munich/LM-1.mp3",
-   "modo": "lleno",
+   "voz": "../../../../voz-sentencias/D22/1.mp3",
    "stock": "munich-dron_690454.mp4",
    "planos": [
     {
      "stock": "munich-dron_690454.mp4",
      "desde": 1,
-     "dur": 4.5
+     "dur": 4.5,
+     "x": 80
     },
     {
      "stock": "deshielo-ala-avion_768192.mp4",
-     "desde": 2
+     "desde": 2,
+     "x": 36
     }
    ]
   },
@@ -61,20 +61,21 @@
     "Lufthansa alegó frío extremo, pero solo aportó fotos del día después."
    ],
    "locucion": "Dos pasajeros iban de Bilbo a Varsovia. Su primer vuelo, el LH1825, salió con casi dos horas de retraso. Lufthansa alegó frío extremo, pero solo aportó fotos del día después.",
-   "voz": "../../../recursos/voces/lufthansa-munich/LM-2.mp3",
+   "voz": "../../../../voz-sentencias/D22/2.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
    "planos": [
     {
      "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
      "desde": 1,
-     "dur": 5
+     "dur": 5,
+     "x": 45
     },
     {
      "stock": "deshielo-ala-avion_768192.mp4",
-     "desde": 8
+     "desde": 8,
+     "x": 36
     }
    ]
   },
@@ -96,15 +97,15 @@
     "y habrían llegado a su destino."
    ],
    "locucion": "Y la jueza lo tiene claro: si el vuelo hubiera salido a su hora, habrían cogido la conexión en Múnich y habrían llegado a su destino.",
-   "voz": "../../../recursos/voces/lufthansa-munich/LM-3.mp3",
+   "voz": "../../../../voz-sentencias/D22/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "mano-reloj-macro_2362760.mp4",
    "planos": [
     {
      "stock": "mano-reloj-macro_2362760.mp4",
-     "desde": 1
+     "desde": 1,
+     "x": 42
     }
    ]
   },
@@ -112,7 +113,7 @@
    "tipo": "lista",
    "subtitulos": [],
    "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada uno, mil quinientos noventa euros a cada uno de gastos de esos tres días, y además los intereses y las costas.",
-   "voz": "../../../recursos/voces/lufthansa-munich/LM-4.mp3",
+   "voz": "../../../../voz-sentencias/D22/4.mp3",
    "cabecera": "Lo que Lufthansa tendrá que pagarles",
    "total": [
     "En total, para los 2:",
@@ -136,9 +137,8 @@
      "palabra": "intereses"
     }
    ],
-   "modo": "lleno",
-   "stock": "aviones-aeropuerto-noche_3031375.mp4",
-   "desde": 1
+   "stock": "avion-despegando-frontal_3007629.mp4",
+   "desde": 9
   },
   {
    "tipo": "consejo",
@@ -148,13 +148,14 @@
     "Si llegas con 3 horas o más de retraso, puedes reclamar. Tienes cinco años."
    ],
    "locucion": "Si pierdes la conexión porque tu primer vuelo sale tarde, lo que cuenta es la hora de llegada a tu destino final. Si llegas con tres horas o más de retraso, puedes reclamar. Tienes cinco años.",
-   "voz": "../../../recursos/voces/lufthansa-munich/LM-5.mp3",
-   "grande": "¿Conexión perdida? *Cuenta la llegada al destino final*",
-   "pequeno": "Con 3 horas o más de retraso al llegar, puedes reclamar. Tienes 5 años.",
+   "voz": "../../../../voz-sentencias/D22/5.mp3",
+   "grande": "¿Conexión perdida?|*Cuenta la llegada al destino final*",
+   "pequeno": "",
    "norma": "Reglamento (CE) 261/2004, art. 7 · TJUE, asunto C-11/11",
-   "modo": "marco",
    "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
-   "desde": 1
+   "desde": 1,
+   "tam": 74,
+   "x": 55
   }
  ],
  "cierre": {
@@ -168,5 +169,6 @@
   "legal": "Reglamento (CE) 261/2004, art. 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
   "dur": 2.6
  },
- "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3"
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "portada_x": 80
 }

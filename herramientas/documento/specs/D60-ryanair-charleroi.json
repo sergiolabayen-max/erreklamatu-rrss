@@ -1,0 +1,217 @@
+{
+ "id": "D60-ryanair-charleroi",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D60.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Vitoria-Gasteiz, plaza n.º 1 · 1 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Ryanair probó las restricciones del tráfico aéreo… *y pagará igual*",
+  "No acreditó *qué hizo para evitar la cancelación*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.522,92 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "torre-control-noche_3426414.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Ryanair demostró que hubo restricciones en el tráfico aéreo.",
+    "Aun así, tendrá que pagar:",
+    "no probó qué hizo para evitar la cancelación."
+   ],
+   "locucion": "Ryanair demostró que hubo restricciones en el tráfico aéreo. Aun así, tendrá que pagar: no probó qué hizo para evitar la cancelación.",
+   "voz": "../../../../voz-sentencias/D60/1.mp3",
+   "stock": "torre-control-noche_3426414.mp4",
+   "planos": [
+    {
+     "stock": "torre-control-noche_3426414.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 3,
+     "y": 100,
+     "escala": 1.4,
+     "eq": "brightness=0.05"
+    },
+    {
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 0,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "EUROCONTROL. De dicha certificación resulta acreditado que el vuelo se vio",
+    "afectado por diversas regulaciones ATFM vinculadas a fenómenos meteorológicos",
+    "adversos, restricciones de capacidad de control del tráfico aéreo y limitaciones de",
+    "personal ATC en distintos sectores del espacio aéreo europeo."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el vuelo se vio afectado por diversas regulaciones ATFM vinculadas a fenómenos meteorológicos adversos, restricciones de capacidad de control del tráfico aéreo y limitaciones de personal ATC*…»",
+   "subtitulos": [
+    "Una familia de 4 iba a volar de Bruselas-Charleroi a Gasteiz. Ryanair canceló el vuelo,",
+    "y alegó las restricciones de Eurocontrol",
+    "por el mal tiempo y la falta de controladores."
+   ],
+   "locucion": "Una familia de cuatro iba a volar de Bruselas-Charleroi a Gasteiz. Ryanair canceló el vuelo, y alegó las restricciones de Eurocontrol por el mal tiempo y la falta de controladores.",
+   "voz": "../../../../voz-sentencias/D60/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "bruselas-grand-place-aerea_9198535.mp4",
+   "planos": [
+    {
+     "stock": "bruselas-grand-place-aerea_9198535.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "Sin embargo, la acreditación de circunstancias extraordinarias no determina por sí",
+    "sola la exoneración de responsabilidad.",
+    "La jurisprudencia del Tribunal de Justicia exige además que el transportista pruebe",
+    "que la cancelación concreta del vuelo no podía evitarse incluso mediante la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Sin embargo, la acreditación de circunstancias extraordinarias no determina por sí sola la exoneración de responsabilidad.*»",
+   "subtitulos": [
+    "La jueza lo da por probado. Pero recuerda que eso, por sí solo, no libra a la aerolínea:",
+    "tiene que probar que la cancelación",
+    "no se podía evitar."
+   ],
+   "locucion": "La jueza lo da por probado. Pero recuerda que eso, por sí solo, no libra a la aerolínea: tiene que probar que la cancelación no se podía evitar.",
+   "voz": "../../../../voz-sentencias/D60/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "Por otro lado, la demandada no ha acreditado qué medidas concretas fueron",
+    "efectivamente adoptadas para evitar la cancelación del vuelo ni ha justificado",
+    "suficientemente la inexistencia de alternativas operativas razonablemente exigibles."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la demandada no ha acreditado qué medidas concretas fueron efectivamente adoptadas para evitar la cancelación del vuelo ni ha justificado suficientemente la inexistencia de alternativas operativas razonablemente exigibles.*»",
+   "subtitulos": [
+    "Y Ryanair no acreditó qué medidas concretas tomó",
+    "para evitar la cancelación,",
+    "ni que no hubiera alternativas razonables."
+   ],
+   "locucion": "Y Ryanair no acreditó qué medidas concretas tomó para evitar la cancelación, ni que no hubiera alternativas razonables.",
+   "voz": "../../../../voz-sentencias/D60/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Ryanair tendrá que pagarles: doscientos cincuenta euros a cada uno de los cuatro, y quinientos veintidós euros de gastos. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D60/5.mp3",
+   "cabecera": "Lo que Ryanair tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "1.522,92 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.000 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "522,92 €",
+     "d": "de gastos por la cancelación",
+     "palabra": "quinientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "bruselas-grand-place-aerea_9198535.mp4",
+   "desde": 6
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Una circunstancia extraordinaria no basta: la aerolínea tiene que probar",
+    "que hizo todo lo posible por evitar la cancelación. Si no lo prueba, paga.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Una circunstancia extraordinaria no basta: la aerolínea tiene que probar que hizo todo lo posible por evitar la cancelación. Si no lo prueba, paga. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D60/6.mp3",
+   "grande": "¿Circunstancia extraordinaria? *No basta: tienen que probar que no se podía evitar*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+   "desde": 1,
+   "tam": 66,
+   "x": 87
+  }
+ ],
+ "portada_x": 3,
+ "portada_y": 100,
+ "portada_escala": 1.4,
+ "portada_eq": "brightness=0.05"
+}

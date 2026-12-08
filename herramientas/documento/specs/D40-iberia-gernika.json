@@ -1,0 +1,175 @@
+{
+ "id": "D40-iberia-gernika",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D40.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Gernika-Lumo · 31 de octubre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "A la madre no la dejaron embarcar|*por overbooking*",
+  "Su hijo menor se quedó con ella: *también cobra*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "700 €",
+  "para madre e hijo"
+ ],
+ "portada_stock": "tirana-aerea_7455307.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 4 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "A una madre no la dejaron subir al avión por overbooking.",
+    "Su hijo, menor, no voló sin ella.",
+    "Iberia decía que al hijo no le debía nada. El juez dijo que sí."
+   ],
+   "locucion": "A una madre no la dejaron subir al avión por overbooking. Su hijo, menor, no voló sin ella. Iberia decía que al hijo no le debía nada. El juez dijo que sí.",
+   "voz": "../../../../voz-sentencias/D40/1.mp3",
+   "stock": "empleada-mostrador-pasajero_1833528.mp4",
+   "planos": [
+    {
+     "stock": "empleada-mostrador-pasajero_1833528.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "siluetas-terminal-espera_10349502.mp4",
+     "desde": 2,
+     "x": 47
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "asientos suficientes. Ante esta situación el otro demandante e hijo de la",
+    "mismo día pero a las 10:40 horas y llegaron 6 horas después de lo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… no podía viajar porque no había *asientos suficientes. Ante esta situación el otro demandante e hijo de la* Sra […] *decidio no viajar tampoco.*»",
+   "subtitulos": [
+    "Iban de Madrid a Tirana con Iberia.",
+    "A la madre le denegaron el embarque por falta de asientos,",
+    "y su hijo se quedó con ella. Llegaron 6 horas después."
+   ],
+   "locucion": "Iban de Madrid a Tirana con Iberia. A la madre le denegaron el embarque por falta de asientos, y su hijo se quedó con ella. Llegaron seis horas después.",
+   "voz": "../../../../voz-sentencias/D40/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "tirana-aerea_7455307.mp4",
+   "planos": [
+    {
+     "stock": "tirana-aerea_7455307.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "mostrador-pasajera-documento_2289936.mp4",
+     "desde": 2,
+     "x": 77
+    }
+   ],
+   "ocultar": [
+    "1",
+    "agosto",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "que era menor de edad y que el billete lo había reservado de forma",
+    "conjunta con su madre por lo que tenía que viajar junto a ella."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… si hay que tener en cuenta *que era menor de edad y que el billete lo había reservado de forma conjunta con su madre por lo que tenía que viajar junto a ella.*»",
+   "subtitulos": [
+    "Para el juez, aunque el hijo no sufrió el overbooking,",
+    "era menor y había reservado junto a su madre: tenía que viajar con ella.",
+    "Así que también tiene derecho a la compensación."
+   ],
+   "locucion": "Para el juez, aunque el hijo no sufrió el overbooking, era menor y había reservado junto a su madre: tenía que viajar con ella. Así que también tiene derecho a la compensación.",
+   "voz": "../../../../voz-sentencias/D40/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "grupo-esperando-cenital_8190669.mp4",
+   "planos": [
+    {
+     "stock": "grupo-esperando-cenital_8190669.mp4",
+     "desde": 4
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: cuatrocientos euros al hijo, y trescientos euros a la madre de daño moral, porque su maleta tardó una semana en llegar. Por el overbooking, a ella ya le habían pagado cuatrocientos.",
+   "voz": "../../../../voz-sentencias/D40/4.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total:",
+    "700 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "400 € al hijo",
+     "d": "de compensación por el embarque denegado",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "300 € a la madre",
+     "d": "de daño moral: su maleta tardó una semana",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(a ella ya le habían pagado 400 € por el overbooking)",
+     "palabra": "overbooking"
+    }
+   ],
+   "stock": "tirana-aerea_7455307.mp4",
+   "desde": 0
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si viajas con un menor y a uno de los dos no le dejan embarcar,",
+    "el otro también puede tener derecho a compensación.",
+    "Guarda la reserva conjunta. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si viajas con un menor y a uno de los dos no le dejan embarcar, el otro también puede tener derecho a compensación. Guarda la reserva conjunta. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D40/5.mp3",
+   "grande": "¿Viajas con un menor?|*El otro también puede tener derecho*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 4 y 7",
+   "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+   "desde": 2,
+   "tam": 74,
+   "x": 42
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "D47-iberia-coche",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D47.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 9 de Bilbo · 12 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iberia les canceló el Madrid–Bilbo|*y alquilaron un coche*",
+  "*2.400 € de compensación*, pero el coche no"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.400 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "nueva-york-manhattan-aerea.mp4",
+ "portada_desde": 8,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Iberia les canceló el vuelo de Madrid a Bilbo,",
+    "y alquilaron un coche para llegar a casa.",
+    "La jueza les da 2.400 €. El coche, no."
+   ],
+   "locucion": "Iberia les canceló el vuelo de Madrid a Bilbo, y alquilaron un coche para llegar a casa. La jueza les da dos mil cuatrocientos euros. El coche, no.",
+   "voz": "../../../../voz-sentencias/D47/1.mp3",
+   "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+   "planos": [
+    {
+     "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "ningún tipo de asistencia por lo cual optaron por el alquiler de un coche",
+    "para su destino final reclamando en esta litis además de las 4"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *por lo cual optaron por el alquiler de un coche para su destino final*…»",
+   "subtitulos": [
+    "Una familia de 4 volvía de Nueva York a Bilbo, con escala en Madrid.",
+    "Su vuelo de Madrid a Bilbo se canceló,",
+    "y alquilaron un coche."
+   ],
+   "locucion": "Una familia de cuatro volvía de Nueva York a Bilbo, con escala en Madrid. Su vuelo de Madrid a Bilbo se canceló, y alquilaron un coche.",
+   "voz": "../../../../voz-sentencias/D47/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "planos": [
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 2,
+     "dur": 4
+    },
+    {
+     "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+     "desde": 0,
+     "x": 36
+    }
+   ],
+   "ocultar": [
+    "23",
+    "agosto",
+    "agoisto",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "haberse evitado simplemente acogiendo la opción proporcionada y",
+    "razonable ofrecida por la compañía del transporte por autobús."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… gastos extraordinarios que podrían *haberse evitado simplemente acogiendo la opción proporcionada y razonable ofrecida por la compañía del transporte por autobús.*»",
+   "subtitulos": [
+    "Iberia demostró que les había ofrecido un autobús y vales de comida.",
+    "Para la jueza, los gastos del coche se podían haber evitado",
+    "aceptando el autobús."
+   ],
+   "locucion": "Iberia demostró que les había ofrecido un autobús y vales de comida. Para la jueza, los gastos del coche se podían haber evitado aceptando el autobús.",
+   "voz": "../../../../voz-sentencias/D47/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "estacion-autobuses-autocar_7978146.mp4",
+   "planos": [
+    {
+     "stock": "estacion-autobuses-autocar_7978146.mp4",
+     "desde": 1,
+     "x": 47
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: seiscientos euros a cada uno de los cuatro, porque el viaje empezaba en Nueva York, más los intereses. El coche, la gasolina y la comida, no.",
+   "voz": "../../../../voz-sentencias/D47/4.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.400 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "el viaje empezaba en Nueva York",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "desde": 0,
+   "x": 77
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si la aerolínea te ofrece una alternativa razonable, como un autobús,",
+    "piénsatelo antes de rechazarla: puedes perder los gastos.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea te ofrece una alternativa razonable, como un autobús, piénsatelo antes de rechazarla: puedes perder los gastos. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D47/5.mp3",
+   "grande": "¿Te ofrecen un autobús? *Piénsatelo antes de rechazarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 7 y 8",
+   "stock": "empleada-mostrador-pasajero_1833528.mp4",
+   "desde": 8,
+   "tam": 74,
+   "x": 36
+  }
+ ]
+}

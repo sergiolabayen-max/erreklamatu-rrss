@@ -1,0 +1,209 @@
+{
+ "id": "D66-vueling-temeridad",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D66.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 5 de Donostia · 19 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling alegó la huelga de Iberia Handling *y la declaran temeraria*",
+  "El juez la condena y la declara *temeraria*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.315,88 €",
+  "para 9 pasajeros"
+ ],
+ "portada_stock": "panel-todo-cancelado-torre_7578452.mp4",
+ "portada_desde": 0,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 7 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Vueling alegó la huelga de Iberia Handling.",
+    "El juez no solo la condena: además la declara temeraria,",
+    "por lo endeble de su defensa."
+   ],
+   "locucion": "Vueling alegó la huelga de Iberia Handling. El juez no solo la condena: además la declara temeraria, por lo endeble de su defensa.",
+   "voz": "../../../../voz-sentencias/D66/1.mp3",
+   "stock": "panel-todo-cancelado-torre_7578452.mp4",
+   "planos": [
+    {
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 87
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "de una huelga “convocada para los días 5, 6, 7 y 8 de enero de 2024 por el personal de la",
+    "empresa IBERIA HANDLING que presta sus servicios de asistencia en tierra en los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *una huelga “convocada para los días 5, 6, 7 y 8 de enero de 2024 por el personal de la empresa IBERIA HANDLING que presta sus servicios de asistencia en tierra*…»",
+   "subtitulos": [
+    "9 pasajeros, 2 de ellas menores, tenían un vuelo con Vueling que se canceló.",
+    "Vueling dijo que fue por la huelga",
+    "del personal de tierra de Iberia Handling."
+   ],
+   "locucion": "Nueve pasajeros, dos de ellas menores, tenían un vuelo con Vueling que se canceló. Vueling dijo que fue por la huelga del personal de tierra de Iberia Handling.",
+   "voz": "../../../../voz-sentencias/D66/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pasajeros-preocupados-panel_7578374.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 64
+    },
+    {
+     "stock": "equipaje-cargando-bodega_3547467.mp4",
+     "desde": 1,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "transportista aéreo encargado de efectuar un vuelo que debe hacer frente a una huelga de",
+    "su personal, motivada por reivindicaciones relacionadas con las condiciones de trabajo y",
+    "retributivas, no puede alegar que no tiene control alguno sobre ese movimiento.” No cabe,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *un transportista aéreo encargado de efectuar un vuelo que debe hacer frente a una huelga de su personal* […] *no puede alegar que no tiene control alguno sobre ese movimiento.*»",
+   "subtitulos": [
+    "El juez cita al Tribunal de Justicia europeo: una aerolínea que hace frente",
+    "a una huelga de su personal",
+    "no puede alegar que no tiene control sobre ella."
+   ],
+   "locucion": "El juez cita al Tribunal de Justicia europeo: una aerolínea que hace frente a una huelga de su personal no puede alegar que no tiene control sobre ella.",
+   "voz": "../../../../voz-sentencias/D66/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 4
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "conforme al art. 394.1 LEC y, por ende, mediando declaración de su temeridad, a la vista",
+    "de lo endeble de la posición procesal asumida en el seno del presente procedimiento."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *mediando declaración de su temeridad, a la vista de lo endeble de la posición procesal asumida en el seno del presente procedimiento.*»",
+   "subtitulos": [
+    "Y como la posición de Vueling era tan endeble,",
+    "la condena en costas,",
+    "con declaración de temeridad."
+   ],
+   "locucion": "Y como la posición de Vueling era tan endeble, la condena en costas, con declaración de temeridad.",
+   "voz": "../../../../voz-sentencias/D66/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: doscientos cincuenta euros a cada uno de los nueve, y sesenta y cinco euros más a dos de ellos. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D66/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 9:",
+    "2.315,88 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.250 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "65,88 €",
+     "d": "más, a 2 de ellos",
+     "palabra": "sesenta"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas, con declaración de temeridad",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "torre-control-dia_1047153.mp4",
+   "desde": 1
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Que la aerolínea alegue una huelga",
+    "no significa que no tengas derecho. Cada caso se estudia.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Que la aerolínea alegue una huelga no significa que no tengas derecho. Cada caso se estudia. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D66/6.mp3",
+   "grande": "¿Huelga?|*Puede que sí tengas derecho*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3, 7 y 12",
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+   "desde": 1,
+   "tam": 84,
+   "x": 67
+  }
+ ],
+ "portada_x": 87
+}

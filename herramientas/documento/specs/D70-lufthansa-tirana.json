@@ -1,0 +1,217 @@
+{
+ "id": "D70-lufthansa-tirana",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D70.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia e Instrucción n.º 2 de Durango · 7 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Lufthansa alegó el mal tiempo…|*de otro día*",
+  "*400 € por pasajero*, y los gastos"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.081,30 €",
+  "para 5 pasajeros"
+ ],
+ "portada_stock": "tirana-aerea_7455307.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 6 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Lufthansa justificó el retraso",
+    "con el mal tiempo en Múnich.",
+    "Pero de otro día."
+   ],
+   "locucion": "Lufthansa justificó el retraso con el mal tiempo en Múnich. Pero de otro día.",
+   "voz": "../../../../voz-sentencias/D70/1.mp3",
+   "stock": "pista-noche-rayos.mp4",
+   "planos": [
+    {
+     "stock": "pista-noche-rayos.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 50,
+     "y": 100,
+     "escala": 1.6,
+     "eq": "brightness=0.05:contrast=1.15"
+    },
+    {
+     "stock": "munich-dron_690454.mp4",
+     "desde": 2,
+     "x": 80
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "Tirana. El vuelo con salida Bilbao y llegada Munich sufrió un retraso de una",
+    "hora y 13 minutos, motivo por el que los actores perdieron el vuelo a",
+    "Tirana. Como consecuencia de lo anterior tuvieron que ser reubicados y",
+    "aterrizaron en Tirana a las 11:20 horas del día 19 de junio de 2024, es",
+    "decir, con 11 horas de retraso respecto de la hora de llegada inicialmente"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*El vuelo con salida Bilbao y llegada Munich sufrió un retraso de una hora y 13 minutos, motivo por el que los actores perdieron el vuelo a Tirana* […] *con 11 horas de retraso*…»",
+   "subtitulos": [
+    "5 pasajeros volaban de Bilbo a Tirana, con escala en Múnich.",
+    "Por un retraso, perdieron la conexión,",
+    "y llegaron con 11 horas de retraso."
+   ],
+   "locucion": "Cinco pasajeros volaban de Bilbo a Tirana, con escala en Múnich. Por un retraso, perdieron la conexión, y llegaron con once horas de retraso.",
+   "voz": "../../../../voz-sentencias/D70/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "munich-dron_690454.mp4",
+   "planos": [
+    {
+     "stock": "munich-dron_690454.mp4",
+     "desde": 6,
+     "dur": 5,
+     "x": 80
+    },
+    {
+     "stock": "tirana-aerea_7455307.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "exoneración serían circunstancias climatológicas ocurridas el 29 de junio",
+    "de 2024 y la parte actora reclama un retraso ocurrido el 18 de junio."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la causa alegada como causa de exoneración serían circunstancias climatológicas ocurridas el 29 de junio de 2024 y la parte actora reclama un retraso ocurrido el 18 de junio.*»",
+   "subtitulos": [
+    "Lufthansa alegó tormentas en Múnich",
+    "el 29 de junio.",
+    "El vuelo era del 18."
+   ],
+   "locucion": "Lufthansa alegó tormentas en Múnich el veintinueve de junio. El vuelo era del dieciocho.",
+   "voz": "../../../../voz-sentencias/D70/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pista-noche-rayos.mp4",
+   "planos": [
+    {
+     "stock": "pista-noche-rayos.mp4",
+     "desde": 2,
+     "dur": 4,
+     "x": 50,
+     "y": 100,
+     "escala": 1.6,
+     "eq": "brightness=0.05:contrast=1.15"
+    },
+    {
+     "stock": "mano-papel-mesa-madera_5761375.mp4",
+     "desde": 2,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "conforme a lo ya referido, al no haberse justificado causa de retraso",
+    "oportunamente, procede aceptar la indemnización compensatoria de",
+    "400,00 euros por pasajero."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *se intuye un error de la demandada* […] *al no haberse justificado causa de retraso oportunamente, procede aceptar la indemnización compensatoria de 400,00 euros por pasajero.*»",
+   "subtitulos": [
+    "La jueza intuye un error en su defensa.",
+    "Y como no justificó la causa del retraso,",
+    "400 € por pasajero."
+   ],
+   "locucion": "La jueza intuye un error en su defensa. Y como no justificó la causa del retraso, cuatrocientos euros por pasajero.",
+   "voz": "../../../../voz-sentencias/D70/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada uno de los cinco, y dieciséis euros con veintiséis de gastos. Además, los intereses. Los cien euros de daño moral, no.",
+   "voz": "../../../../voz-sentencias/D70/5.mp3",
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 5:",
+    "2.081,30 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.000 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "81,30 €",
+     "d": "16,26 € a cada uno de gastos",
+     "palabra": "dieciséis"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(el daño moral, no)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "tirana-aerea_7455307.mp4",
+   "desde": 8
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si pierdes una conexión por un retraso y llegas con más de 3 horas de retraso,",
+    "también tienes derecho a compensación.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si pierdes una conexión por un retraso y llegas con más de tres horas de retraso, también tienes derecho a compensación. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D70/6.mp3",
+   "grande": "¿Perdiste la conexión?|*También tienes derecho*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 6 y 7",
+   "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 45
+  }
+ ]
+}

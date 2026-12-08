@@ -1,23 +1,22 @@
 {
  "id": "D24-delta-sanfrancisco",
- "diseno": "zonas",
+ "diseno": "escena",
  "categoria": "UN CASO REAL",
  "pdf": "sentencia-D24.pdf",
  "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 10 de Bilbo · 2 de mayo de 2025",
  "cita_etiqueta": "Texto literal de la sentencia",
  "portada_pie": "Caso real de ERREKLAMATU",
  "titulo": [
-  "Volaron de Bilbo a San Francisco con Delta y les pasó de todo",
+  "Volaron de Bilbo a San Francisco con Delta y *les pasó de todo*",
   "Conexión perdida, maletas que no llegaron y *un día de retraso* a la vuelta"
  ],
- "titulo_tam": 72,
+ "titulo_tam": 80,
  "portada_dato": [
   "5.850 €",
   "para 3 pasajeros: 1.950 € a cada uno"
  ],
  "portada_stock": "golden-gate-aerea.mp4",
- "portada_desde": 4,
- "portada_foto_y": 50,
+ "portada_desde": 18,
  "cierre": {
   "titulo": "¿Te ha pasado?",
   "texto": "Te ayudamos a reclamar a la aerolínea.",
@@ -40,23 +39,25 @@
     "La jueza obliga a Delta a pagarles 5.850 €."
    ],
    "locucion": "Tres pasajeros volaron de Bilbo a San Francisco con Delta, y les pasó de todo: conexión perdida, maletas que no llegaron, otra conexión perdida a la vuelta y un día entero de retraso. La jueza obliga a Delta a pagarles cinco mil ochocientos cincuenta euros.",
-   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-1.mp3",
-   "modo": "lleno",
+   "voz": "../../../../voz-sentencias/D24/1.mp3",
    "stock": "golden-gate-aerea.mp4",
    "planos": [
     {
      "stock": "golden-gate-aerea.mp4",
-     "desde": 2,
-     "dur": 6
+     "desde": 12,
+     "dur": 6,
+     "x": 66
     },
     {
      "stock": "cinta-equipajes-vacia_7283089.mp4",
      "desde": 0,
-     "dur": 5
+     "dur": 5,
+     "x": 36
     },
     {
      "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
-     "desde": 2
+     "desde": 2,
+     "x": 87
     }
    ]
   },
@@ -78,10 +79,9 @@
     "600 € a cada uno, por el reglamento europeo."
    ],
    "locucion": "A la ida, el retraso del vuelo de Bilbo a París les hizo perder la conexión, y llegaron a San Francisco siete horas tarde. Seiscientos euros a cada uno, por el reglamento europeo.",
-   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-2.mp3",
+   "voz": "../../../../voz-sentencias/D24/2.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "avion-despegando-frontal_3007629.mp4",
    "planos": [
     {
@@ -91,7 +91,8 @@
     },
     {
      "stock": "golden-gate-aerea.mp4",
-     "desde": 14
+     "desde": 14,
+     "x": 66
     }
    ]
   },
@@ -114,20 +115,21 @@
     "merecen otros 1.200 € por persona."
    ],
    "locucion": "A la vuelta, desde Phoenix, el reglamento europeo no se aplicaba. Pero la jueza aplicó el Convenio de Montreal: veinticuatro horas de retraso y dos conexiones perdidas merecen otros mil doscientos euros por persona.",
-   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-3.mp3",
+   "voz": "../../../../voz-sentencias/D24/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
    "planos": [
     {
      "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
      "desde": 8,
-     "dur": 7
+     "dur": 7,
+     "x": 87
     },
     {
      "stock": "mano-reloj-macro_2362760.mp4",
-     "desde": 6
+     "desde": 6,
+     "x": 42
     }
    ]
   },
@@ -135,7 +137,7 @@
    "tipo": "lista",
    "subtitulos": [],
    "locucion": "Esto es lo que Delta tendrá que pagarles: seiscientos euros a cada uno por la ida, mil doscientos por la vuelta y ciento cincuenta por las maletas que llegaron dos días tarde. Además, los intereses y las costas.",
-   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-4.mp3",
+   "voz": "../../../../voz-sentencias/D24/4.mp3",
    "cabecera": "Lo que Delta tendrá que pagarles",
    "total": [
     "En total, para los 3:",
@@ -164,9 +166,9 @@
      "palabra": "intereses"
     }
    ],
-   "modo": "lleno",
    "stock": "pasajeros-recogiendo-maletas-cinta_5321253.mp4",
-   "desde": 2
+   "desde": 2,
+   "x": 25
   },
   {
    "tipo": "consejo",
@@ -176,13 +178,15 @@
     "Guarda los tiques y, si están en otro idioma, tradúcelos al reclamar."
    ],
    "locucion": "Un detalle: treinta y ocho euros de compras no se los dieron, porque los tiques estaban en inglés, sin traducir, y no se veía qué habían comprado. Guarda los tiques y, si están en otro idioma, tradúcelos al reclamar.",
-   "voz": "../../../recursos/voces/delta-sanfrancisco/DE-5.mp3",
-   "grande": "¿Tiques en otro idioma? *Tradúcelos al reclamar*",
-   "pequeno": "Y que se vea qué compraste: ropa, aseo… lo que te faltó por no tener la maleta.",
+   "voz": "../../../../voz-sentencias/D24/5.mp3",
+   "grande": "¿Tiques en otro idioma?|*Tradúcelos al reclamar*",
+   "pequeno": "",
    "norma": "Convenio de Montreal de 1999, arts. 19 y 22",
-   "modo": "marco",
    "stock": "ticket-impresora_7668855.mp4",
-   "desde": 0
+   "desde": 0,
+   "tam": 74,
+   "x": 87
   }
- ]
+ ],
+ "portada_x": 66
 }

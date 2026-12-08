@@ -1,0 +1,206 @@
+{
+ "id": "D75-iberia-airnostrum",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D75.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 2 · 4 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iberia dijo que el vuelo|*era de Air Nostrum*",
+  "Tendrá que pagar *2.000 €* a ocho pasajeras"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.000 €",
+  "para 8 pasajeras"
+ ],
+ "portada_stock": "santiago-catedral_1784530.mp4",
+ "portada_desde": 4,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Iberia dijo que no operaba el vuelo,",
+    "y que no sabía por qué se canceló.",
+    "Aun así, tendrá que pagar."
+   ],
+   "locucion": "Iberia dijo que no operaba el vuelo, y que no sabía por qué se canceló. Aun así, tendrá que pagar.",
+   "voz": "../../../../voz-sentencias/D75/1.mp3",
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 6,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "empleada-mostrador-pasajero_1833528.mp4",
+     "desde": 1,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "contestación en la que se oponía a la reclamación aludiendo al hecho de que no era",
+    "la transportista que operó el vuelo y que desconocía los motivos de la cancelación."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *aludiendo al hecho de que no era la transportista que operó el vuelo y que desconocía los motivos de la cancelación.*»",
+   "subtitulos": [
+    "8 pasajeras tenían un vuelo de Santiago de Compostela a Bilbo, y se canceló.",
+    "Iberia dijo que lo operaba Air Nostrum,",
+    "y que desconocía los motivos."
+   ],
+   "locucion": "Ocho pasajeras tenían un vuelo de Santiago de Compostela a Bilbo, y se canceló. Iberia dijo que lo operaba Air Nostrum, y que desconocía los motivos.",
+   "voz": "../../../../voz-sentencias/D75/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "santiago-catedral_1784530.mp4",
+   "planos": [
+    {
+     "stock": "santiago-catedral_1784530.mp4",
+     "desde": 4,
+     "dur": 5,
+     "x": 58
+    },
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 3,
+     "x": 64
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "Por tanto, en el caso de autos en que la compañía IBERIA generó una oferta",
+    "(documento 5 ÍE) y vendió los vuelos que dan lugar a la reclamación por",
+    "cancelación, esta debe responder al haber comercializado el referido vuelo."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la compañía IBERIA generó una oferta* […] *y vendió los vuelos que dan lugar a la reclamación por cancelación, esta debe responder al haber comercializado el referido vuelo.*»",
+   "subtitulos": [
+    "Para la jueza, Iberia creó la oferta",
+    "y vendió los vuelos.",
+    "Así que responde."
+   ],
+   "locucion": "Para la jueza, Iberia creó la oferta y vendió los vuelos. Así que responde.",
+   "voz": "../../../../voz-sentencias/D75/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "AIR NOSTRUM en la que no se alude a ninguna circunstancia de tal índole y se",
+    "mencionan “motivos técnicos” sin especificar. Por dicho motivo, y partiendo de lo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *AIR NOSTRUM en la que no se alude a ninguna circunstancia de tal índole y se mencionan “motivos técnicos” sin especificar.*»",
+   "subtitulos": [
+    "Y Air Nostrum solo habló de motivos técnicos,",
+    "sin especificar. Eso no es",
+    "una circunstancia extraordinaria."
+   ],
+   "locucion": "Y Air Nostrum solo habló de motivos técnicos, sin especificar. Eso no es una circunstancia extraordinaria.",
+   "voz": "../../../../voz-sentencias/D75/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "aviones-rodando-pista_831579.mp4",
+   "planos": [
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 2,
+     "dur": 4,
+     "x": 67
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: doscientos cincuenta euros a cada una de las ocho, más los intereses y las costas. Los taxis al aeropuerto, no.",
+   "voz": "../../../../voz-sentencias/D75/5.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total, para las 8:",
+    "2.000 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.000 €",
+     "d": "250 € a cada una de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas (los taxis al aeropuerto, no)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "santiago-catedral_1784530.mp4",
+   "desde": 14,
+   "x": 58
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo por motivos técnicos,",
+    "la aerolínea tiene que probar que fueron extraordinarios.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo por motivos técnicos, la aerolínea tiene que probar que fueron extraordinarios. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D75/6.mp3",
+   "grande": "¿«Motivos técnicos»?|*Tienen que probarlos*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "stock": "azafata-tierra-mostrador-pasaporte_2744579.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 64
+  }
+ ],
+ "portada_x": 58
+}

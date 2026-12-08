@@ -1,0 +1,217 @@
+{
+ "id": "D73-iberia-gastos",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D73.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 20 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iberia les canceló el vuelo|*el mismo día*",
+  "Compensación *y además* los gastos"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "250 €",
+  "por pasajero, más gastos"
+ ],
+ "portada_stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Iberia les canceló el vuelo el mismo día.",
+    "Tendrá que pagarles la compensación,",
+    "y además, los gastos."
+   ],
+   "locucion": "Iberia les canceló el vuelo el mismo día. Tendrá que pagarles la compensación, y además, los gastos.",
+   "voz": "../../../../voz-sentencias/D73/1.mp3",
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 2,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+     "desde": 1,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "por los actores- documento núm.3 del escrito de demanda- sin el preaviso",
+    "legalmente establecido por cuanto la cancelación fue comunicada a los",
+    "pasajeros el mismo día del vuelo. Igualmente se acredita que entre el"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *sin el preaviso legalmente establecido por cuanto la cancelación fue comunicada a los pasajeros el mismo día del vuelo.*»",
+   "subtitulos": [
+    "5 pasajeros tenían un vuelo con Iberia, y se lo cancelaron",
+    "el mismo día de salida,",
+    "sin el preaviso que exige la ley."
+   ],
+   "locucion": "Cinco pasajeros tenían un vuelo con Iberia, y se lo cancelaron el mismo día de salida, sin el preaviso que exige la ley.",
+   "voz": "../../../../voz-sentencias/D73/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "planos": [
+    {
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 55
+    },
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 1,
+     "x": 64
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "pasajeros el mismo día del vuelo. Igualmente se acredita que entre el",
+    "aeropuerto de salida y el de llegada media una distancia menor de 1.500",
+    "Kms. Por tanto, procede la cuantía de 250,00 euros por pasajero prevista"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *entre el aeropuerto de salida y el de llegada media una distancia menor de 1.500 Kms. Por tanto, procede la cuantía de 250,00 euros por pasajero*…»",
+   "subtitulos": [
+    "Iberia ni se presentó al juicio. Y como era un vuelo",
+    "de menos de 1.500 kilómetros,",
+    "250 € por pasajero."
+   ],
+   "locucion": "Iberia ni se presentó al juicio. Y como era un vuelo de menos de mil quinientos kilómetros, doscientos cincuenta euros por pasajero.",
+   "voz": "../../../../voz-sentencias/D73/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "Sin embargo, el pago de esa compensación económica no exime a",
+    "la compañía aérea demandada de la obligación de indemnizar al pasajero",
+    "de los gastos adicionales en los que hubiera incurrido con motivo de esa",
+    "cancelación, denegación de embarque o gran retraso siempre que resulten",
+    "plenamente acreditados. Y ello es así porque la normativa comunitaria no"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Sin embargo, el pago de esa compensación económica no exime a la compañía aérea demandada de la obligación de indemnizar al pasajero de los gastos adicionales*…»",
+   "subtitulos": [
+    "Pero la jueza recuerda que pagar la compensación no libra a la aerolínea",
+    "de pagar también los gastos,",
+    "si se acreditan."
+   ],
+   "locucion": "Pero la jueza recuerda que pagar la compensación no libra a la aerolínea de pagar también los gastos, si se acreditan.",
+   "voz": "../../../../voz-sentencias/D73/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+   "planos": [
+    {
+     "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+     "desde": 3,
+     "dur": 5,
+     "x": 58
+    },
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: doscientos cincuenta euros a cada uno de los cinco, y los gastos de transporte y comida que justificaron. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D73/5.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "Por pasajero:",
+    "250 € + gastos"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.250 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los gastos",
+     "d": "de transporte y comida que justificaron",
+     "palabra": "los gastos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "madrid-barajas-noche_8292056.mp4",
+   "desde": 2,
+   "x": 16,
+   "y": 100,
+   "escala": 1.5,
+   "eq": "brightness=0.06:contrast=1.2"
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "La compensación y los gastos no son incompatibles.",
+    "Guarda los tickets de transporte y comida.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "La compensación y los gastos no son incompatibles. Guarda los tickets de transporte y comida. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D73/6.mp3",
+   "grande": "¿Compensación o gastos?|*Las dos cosas*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7 · Código Civil, art. 1124",
+   "stock": "manos-contando-billetes-euro_7244231.mp4",
+   "desde": 1,
+   "tam": 84
+  }
+ ],
+ "portada_x": 55
+}

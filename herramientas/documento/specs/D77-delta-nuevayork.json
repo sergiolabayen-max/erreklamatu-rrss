@@ -1,0 +1,206 @@
+{
+ "id": "D77-delta-nuevayork",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D77.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 20 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Delta *ni se presentó* al juicio",
+  "*600 € por pasajero* por 4 horas de retraso"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "2.400 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "nueva-york-manhattan-aerea.mp4",
+ "portada_desde": 6,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 6 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Delta ni se presentó al juicio.",
+    "Una familia de 4 cobra 2.400 €",
+    "por un retraso de 4 horas."
+   ],
+   "locucion": "Delta ni se presentó al juicio. Una familia de cuatro cobra dos mil cuatrocientos euros por un retraso de cuatro horas.",
+   "voz": "../../../../voz-sentencias/D77/1.mp3",
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 4,
+     "x": 16
+    },
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 6
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "vuelo DL127 con salida programada el día 23 de agosto de 2023 a las",
+    "10:45 horas desde el aeropuerto de Madrid y llegada prevista al aeropuerto",
+    "de Nueva York a las 13:00 horas del mismo día (Doc. Nº 4), sin embargo,",
+    "dicho vuelo sufrió un gran retraso de 4 horas y 2 minutos (Doc. Nº 5)."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *vuelo DL127 con salida programada el día 23 de agosto de 2023 a las 10:45 horas desde el aeropuerto de Madrid* […] *dicho vuelo sufrió un gran retraso de 4 horas y 2 minutos*…»",
+   "subtitulos": [
+    "Una familia volaba con Delta de Madrid a Nueva York.",
+    "El vuelo llegó con 4 horas y 2 minutos",
+    "de retraso."
+   ],
+   "locucion": "Una familia volaba con Delta de Madrid a Nueva York. El vuelo llegó con cuatro horas y dos minutos de retraso.",
+   "voz": "../../../../voz-sentencias/D77/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "madrid-barajas-noche_8292056.mp4",
+   "planos": [
+    {
+     "stock": "madrid-barajas-noche_8292056.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 16,
+     "y": 100,
+     "escala": 1.5,
+     "eq": "brightness=0.06:contrast=1.2"
+    },
+    {
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "La demandada se ha mantenido en rebeldía procesal durante todo el",
+    "procedimiento."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La demandada se ha mantenido en rebeldía procesal durante todo el procedimiento.*»",
+   "subtitulos": [
+    "Delta no contestó a la demanda,",
+    "y estuvo en rebeldía",
+    "durante todo el procedimiento."
+   ],
+   "locucion": "Delta no contestó a la demanda, y estuvo en rebeldía durante todo el procedimiento.",
+   "voz": "../../../../voz-sentencias/D77/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "compensación económica indicada de 600 € a cada pasajero, en total,",
+    "2.400 €, no habiendo la demandada aportado nada en contrario."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *600 € a cada pasajero, en total, 2.400 €, no habiendo la demandada aportado nada en contrario.*»",
+   "subtitulos": [
+    "Como el trayecto supera los 3.500 kilómetros,",
+    "600 € por pasajero.",
+    "Y Delta no aportó nada en contra."
+   ],
+   "locucion": "Como el trayecto supera los tres mil quinientos kilómetros, seiscientos euros por pasajero. Y Delta no aportó nada en contra.",
+   "voz": "../../../../voz-sentencias/D77/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "planos": [
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 12,
+     "dur": 5
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Delta tendrá que pagarles: seiscientos euros a cada uno de los cuatro, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D77/5.mp3",
+   "cabecera": "Lo que Delta tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.400 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.400 €",
+     "d": "600 € a cada uno de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "desde": 2
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si llegas con más de 3 horas de retraso, puedes tener derecho a compensación,",
+    "aunque el vuelo no se cancele.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si llegas con más de tres horas de retraso, puedes tener derecho a compensación, aunque el vuelo no se cancele. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D77/6.mp3",
+   "grande": "¿Más de 3 horas de retraso?|*También tienes derecho*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 6 y 7",
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "desde": 0,
+   "tam": 74,
+   "x": 42
+  }
+ ]
+}

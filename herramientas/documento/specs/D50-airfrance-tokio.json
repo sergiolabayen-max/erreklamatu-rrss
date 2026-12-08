@@ -1,0 +1,223 @@
+{
+ "id": "D50-airfrance-tokio",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D50.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Logroño, plaza n.º 2 · 21 de abril de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "No cogió el primer vuelo y Air France|*le negó el segundo*",
+  "El juez: *«superrigidez totalmente absurda»*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "600 €",
+  "de compensación"
+ ],
+ "portada_stock": "tokio-aerea_4250617.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 4 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "No cogió el primer vuelo de su viaje,",
+    "y Air France no le dejó subir al segundo, a Tokio.",
+    "El juez dice que no cabe en su asombro ante la defensa de la aerolínea."
+   ],
+   "locucion": "No cogió el primer vuelo de su viaje, y Air France no le dejó subir al segundo, a Tokio. El juez dice que no cabe en su asombro ante la defensa de la aerolínea.",
+   "voz": "../../../../voz-sentencias/D50/1.mp3",
+   "stock": "tokio-aerea_4250617.mp4",
+   "planos": [
+    {
+     "stock": "tokio-aerea_4250617.mp4",
+     "desde": 3,
+     "dur": 5
+    },
+    {
+     "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+     "desde": 0,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "No obstante, por razones no indicadas, el actor decidió",
+    "procurarse un sistema alternativo de transporte hasta la",
+    "la villa parisina, se vio sorprendido el actor cuando el",
+    "personal de la puerta de acceso le denegó el mismo,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*No obstante, por razones no indicadas, el actor decidió procurarse un sistema alternativo de transporte hasta la ciudad de París* […] *el personal de la puerta de acceso le denegó el mismo*…»",
+   "subtitulos": [
+    "Un pasajero tenía dos vuelos el mismo día: de Madrid a París y de París a Tokio.",
+    "Por razones que no explicó, llegó a París por su cuenta.",
+    "Y en la puerta de embarque le dijeron que, sin el primer vuelo, perdía el segundo."
+   ],
+   "locucion": "Un pasajero tenía dos vuelos el mismo día: de Madrid a París y de París a Tokio. Por razones que no explicó, llegó a París por su cuenta. Y en la puerta de embarque le dijeron que, sin el primer vuelo, perdía el segundo.",
+   "voz": "../../../../voz-sentencias/D50/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "paris-torre-eiffel-aerea.mp4",
+   "planos": [
+    {
+     "stock": "paris-torre-eiffel-aerea.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "azafata-tierra-mostrador-pasaporte_2744579.mp4",
+     "desde": 1,
+     "x": 64
+    }
+   ],
+   "columna": [
+    270,
+    1600
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "el sistema secuencial forzoso es una garantía para el",
+    "consumidor. Mala garantía podría ser aquello que únicamente",
+    "constituye una restricción y ninguna ventaja, presentando una",
+    "superrigidez totalmente absurda."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Mala garantía podría ser aquello que únicamente constituye una restricción y ninguna ventaja, presentando una superrigidez totalmente absurda.*»",
+   "subtitulos": [
+    "Air France dijo que usar los vuelos en orden es una garantía para el pasajero.",
+    "El juez responde: mala garantía, la que solo es una restricción.",
+    "Y habla de una superrigidez totalmente absurda."
+   ],
+   "locucion": "Air France dijo que usar los vuelos en orden es una garantía para el pasajero. El juez responde: mala garantía, la que solo es una restricción. Y habla de una superrigidez totalmente absurda.",
+   "voz": "../../../../voz-sentencias/D50/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 53
+    },
+    {
+     "stock": "mostrador-pasajera-documento_2289936.mp4",
+     "desde": 1,
+     "x": 77
+    }
+   ],
+   "columna": [
+    270,
+    1600
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "Resulta incuestionable que el no uso de un primer vuelo en",
+    "el transcurso de un viaje secuencial no autoriza a la compañía",
+    "aérea para impedir el acceso al viajero al segundo de los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Resulta incuestionable que el no uso de un primer vuelo en el transcurso de un viaje secuencial no autoriza a la compañía aérea para impedir el acceso al viajero al segundo de los vuelos.*»",
+   "subtitulos": [
+    "Para el juez, no usar el primer vuelo no autoriza a la aerolínea",
+    "a impedirte subir al segundo. Le denegaron el embarque",
+    "en contra de la ley, y hay que compensarlo."
+   ],
+   "locucion": "Para el juez, no usar el primer vuelo no autoriza a la aerolínea a impedirte subir al segundo. Le denegaron el embarque en contra de la ley, y hay que compensarlo.",
+   "voz": "../../../../voz-sentencias/D50/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9
+    }
+   ],
+   "columna": [
+    270,
+    1600
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Air France tendrá que pagarle: seiscientos euros de compensación, más los intereses y las costas. El billete que compró por su cuenta, en cambio, no se lo devuelven.",
+   "voz": "../../../../voz-sentencias/D50/5.mp3",
+   "cabecera": "Lo que Air France tendrá que pagarle",
+   "total": [
+    "En total:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas (el billete que compró, no)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "tokio-aerea_4250617.mp4",
+   "desde": 10
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si no usas un vuelo de tu reserva, la aerolínea puede intentar anularte los siguientes.",
+    "Si te pasa, reclama: este juez lo considera abusivo.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si no usas un vuelo de tu reserva, la aerolínea puede intentar anularte los siguientes. Si te pasa, reclama: este juez lo considera abusivo. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D50/6.mp3",
+   "grande": "¿Te niegan un vuelo por no usar el anterior? *Reclama*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 4 y 7",
+   "stock": "viajera-movil-tarjeta-embarque_3253591.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 77
+  }
+ ]
+}

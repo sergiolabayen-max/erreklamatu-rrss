@@ -1,0 +1,189 @@
+{
+ "id": "D41-vueling-carro",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D41.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 28 de febrero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El carro del bebé llegó|*5 días tarde*",
+  "*300 € al padre y 300 € a la niña*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "600 €",
+  "para padre e hija"
+ ],
+ "portada_stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "El carro de su bebé llegó 5 días tarde.",
+    "La jueza les dio 300 € al padre y 300 € a la niña."
+   ],
+   "locucion": "El carro de su bebé llegó cinco días tarde. La jueza les dio trescientos euros al padre y trescientos a la niña.",
+   "voz": "../../../../voz-sentencias/D41/1.mp3",
+   "stock": "padre-bebe-capucha_5632108.mp4",
+   "planos": [
+    {
+     "stock": "padre-bebe-capucha_5632108.mp4",
+     "desde": 1,
+     "dur": 4,
+     "x": 67
+    },
+    {
+     "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+     "desde": 0,
+     "x": 64,
+     "eq": "brightness=0.04"
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "con la compañía demandada facturando un carro de bebé que no recibieron a su",
+    "llegada a destino, sino cinco días después. Asimismo, indica el demandante que el"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… volaron desde Bilbao a Copenhague *con la compañía demandada facturando un carro de bebé que no recibieron a su llegada a destino, sino cinco días después.*»",
+   "subtitulos": [
+    "Un padre y su hija, un bebé de pocos meses,",
+    "volaron de Bilbo a Copenhague con Vueling.",
+    "El carro, facturado, no llegó con ellos: se lo entregaron 5 días después."
+   ],
+   "locucion": "Un padre y su hija, un bebé de pocos meses, volaron de Bilbo a Copenhague con Vueling. El carro, facturado, no llegó con ellos: se lo entregaron cinco días después.",
+   "voz": "../../../../voz-sentencias/D41/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "copenhague-aerea.mp4",
+   "planos": [
+    {
+     "stock": "copenhague-aerea.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "mujer-cinta-equipajes_5951.mp4",
+     "desde": 6,
+     "x": 64
+    }
+   ],
+   "ocultar": [
+    "19",
+    "agosto",
+    "2024",
+    "4",
+    "enero",
+    "2025",
+    "13",
+    "febrero"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "servicio de equipajes en el propio mostrador de Vueling presentando el",
+    "en el mostrador de la compañía aérea, quien considero debería darse por enterada"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… se ha efectuado queja en el *servicio de equipajes en el propio mostrador de Vueling presentando el* correspondiente PIR […] *sin que resulte exigible una reclamación adicional*…»",
+   "subtitulos": [
+    "Vueling dijo que el parte del aeropuerto no bastaba.",
+    "La jueza responde que sí: la queja se hizo en el propio mostrador de Vueling.",
+    "Y un carro es imprescindible para un bebé que todavía no anda."
+   ],
+   "locucion": "Vueling dijo que el parte del aeropuerto no bastaba. La jueza responde que sí: la queja se hizo en el propio mostrador de Vueling. Y un carro es imprescindible para un bebé que todavía no anda.",
+   "voz": "../../../../voz-sentencias/D41/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "zona-equipajes-mostradores_7387456.mp4",
+   "planos": [
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 2,
+     "dur": 6
+    },
+    {
+     "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
+     "desde": 1,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: trescientos euros al padre y trescientos a la niña de daño moral, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D41/4.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "300 € al padre",
+     "d": "de daño moral",
+     "palabra": "padre"
+    },
+    {
+     "t": "300 € a la niña",
+     "d": "de daño moral",
+     "palabra": "niña"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "copenhague-aerea.mp4",
+   "desde": 3,
+   "x": 42
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te falta una maleta o un carro, haz el parte en el mostrador",
+    "de la aerolínea antes de salir. Y, por si acaso, reclama también por escrito.",
+    "Tienes 2 años para reclamar."
+   ],
+   "locucion": "Si te falta una maleta o un carro, haz el parte en el mostrador de la aerolínea antes de salir. Y, por si acaso, reclama también por escrito. Tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D41/5.mp3",
+   "grande": "¿Falta la maleta o el carro? *Parte en el mostrador y reclamación por escrito*",
+   "pequeno": "Con el Convenio de Montreal tienes 2 años.",
+   "norma": "Convenio de Montreal de 1999, arts. 19, 22, 31 y 35",
+   "stock": "pasajeros-recogiendo-maletas-cinta_5321253.mp4",
+   "desde": 2,
+   "tam": 66,
+   "x": 25
+  }
+ ],
+ "portada_x": 58
+}

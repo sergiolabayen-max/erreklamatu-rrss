@@ -1,0 +1,188 @@
+{
+ "id": "D38-aireuropa-puntacana",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D38.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 10 de Bilbo · 3 de noviembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Air Europa ya había pagado *4.443 € por el retraso*",
+  "Ahora paga *otros 4.200 € por la cancelación*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "4.200 €",
+  "para 7 pasajeros"
+ ],
+ "portada_stock": "punta-cana-aerea_6480448.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Air Europa ya les había pagado más de 4.000 € por un retraso.",
+    "Y ahora la jueza le obliga a pagar otros 4.200 €",
+    "por la cancelación del mismo viaje."
+   ],
+   "locucion": "Air Europa ya les había pagado más de cuatro mil euros por un retraso. Y ahora la jueza le obliga a pagar otros cuatro mil doscientos por la cancelación del mismo viaje.",
+   "voz": "../../../../voz-sentencias/D38/1.mp3",
+   "stock": "punta-cana-aerea_6480448.mp4",
+   "planos": [
+    {
+     "stock": "punta-cana-aerea_6480448.mp4",
+     "desde": 0,
+     "dur": 6,
+     "x": 67
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 6,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "fue cancelado sin previo aviso; los actores fueron recolocados en el vuelo",
+    "aterrizando en su destino final con más de 23 horas de retraso."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«El vuelo Punta Cana Madrid *fue cancelado sin previo aviso; los actores fueron recolocados en el vuelo* […] *aterrizando en su destino final con más de 23 horas de retraso.*»",
+   "subtitulos": [
+    "7 pasajeros volvían de Punta Cana a Bilbo, con escala en Madrid.",
+    "Su vuelo, el UX34, se canceló,",
+    "y los recolocaron en el del día siguiente, que también salió tarde:",
+    "más de 23 horas de retraso."
+   ],
+   "locucion": "Siete pasajeros volvían de Punta Cana a Bilbo, con escala en Madrid. Su vuelo, el UX34, se canceló, y los recolocaron en el del día siguiente, que también salió tarde: más de veintitrés horas de retraso.",
+   "voz": "../../../../voz-sentencias/D38/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 2,
+     "dur": 7,
+     "x": 58
+    },
+    {
+     "stock": "madre-nina-dormidas-terminal_56937.mp4",
+     "desde": 2,
+     "x": 20
+    }
+   ],
+   "ocultar": [
+    "7",
+    "8",
+    "agosto",
+    "2023"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Esto es, no existe identidad ni en el objeto ni en la causa de pedir.",
+    "solicitar una doble compensación en este tipo de supuestos; tanto por la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Esto es, no existe identidad ni en el objeto ni en la causa de pedir.* […] *solicitar una doble compensación en este tipo de supuestos; tanto por la cancelación del vuelo inicial, como por el retraso en el vuelo alternativo* proporcionado.»",
+   "subtitulos": [
+    "Air Europa ya había pagado 4.443,27 € por el retraso del vuelo alternativo,",
+    "y dijo que el asunto estaba juzgado.",
+    "La jueza responde que no: una cosa es la cancelación del primer vuelo",
+    "y otra el retraso del segundo."
+   ],
+   "locucion": "Air Europa ya había pagado cuatro mil cuatrocientos cuarenta y tres euros por el retraso del vuelo alternativo, y dijo que el asunto estaba juzgado. La jueza responde que no: una cosa es la cancelación del primer vuelo y otra el retraso del segundo.",
+   "voz": "../../../../voz-sentencias/D38/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-contando-billetes-euro_7244231.mp4",
+   "planos": [
+    {
+     "stock": "manos-contando-billetes-euro_7244231.mp4",
+     "desde": 2,
+     "dur": 7
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 0,
+     "x": 70
+    }
+   ],
+   "ocultar": [
+    "7",
+    "8",
+    "agosto",
+    "2023"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Air Europa tendrá que pagarles ahora: seiscientos euros a cada uno de los siete pasajeros, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D38/4.mp3",
+   "cabecera": "Lo que Air Europa tendrá que pagarles ahora",
+   "total": [
+    "En total, para los 7:",
+    "4.200 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "por la cancelación del vuelo",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "punta-cana-aerea_6480448.mp4",
+   "desde": 1,
+   "x": 67
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo y el alternativo también llega tarde,",
+    "pueden ser dos compensaciones distintas.",
+    "Guarda los dos billetes. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo y el alternativo también llega tarde, pueden ser dos compensaciones distintas. Guarda los dos billetes. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D38/5.mp3",
+   "grande": "¿Cancelación y el alternativo también tarde? *Pueden ser dos compensaciones*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, art. 7; STJUE de 12 de marzo de 2020",
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "desde": 0,
+   "tam": 66,
+   "x": 53
+  }
+ ],
+ "portada_x": 67
+}

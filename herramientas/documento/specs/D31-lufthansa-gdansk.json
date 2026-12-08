@@ -1,0 +1,174 @@
+{
+ "id": "D31-lufthansa-gdansk",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D31.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 13 de Bilbo · 25 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Lufthansa demostró|*que hacía mal tiempo*",
+  "Pero la jueza le dijo que *eso no basta*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "5.374,72 €",
+  "para 8 pasajeros"
+ ],
+ "portada_stock": "gdansk-aerea.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, art. 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Lufthansa les canceló el vuelo en Polonia",
+    "y culpó al mal tiempo.",
+    "Y demostró que hacía mal tiempo.",
+    "Pero, para la jueza, eso no basta."
+   ],
+   "locucion": "Lufthansa les canceló el vuelo en Polonia y culpó al mal tiempo. Y demostró que hacía mal tiempo. Pero, para la jueza, eso no basta.",
+   "voz": "../../../../voz-sentencias/D31/1.mp3",
+   "stock": "gdansk-aerea.mp4",
+   "planos": [
+    {
+     "stock": "gdansk-aerea.mp4",
+     "desde": 1,
+     "dur": 6,
+     "x": 58
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 4,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "ocultar": [
+    "30",
+    "junio",
+    "2024"
+   ],
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "cancelación del vuelo LH 1387 Gdansk -Frankfurt de 30 de junio de 2024",
+    "mas 2174,7 euros de gastos por vuelos alternativos para llegar a destino"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *cancelación del vuelo LH 1387 Gdansk-Frankfurt* […] *más 2174,7 euros de gastos por vuelos alternativos para llegar a destino* en Bilbao.»",
+   "subtitulos": [
+    "8 pasajeros volvían de Gdansk a Bilbo.",
+    "Su vuelo a Fráncfort, el LH1387, se canceló,",
+    "y tuvieron que comprarse otros vuelos para llegar."
+   ],
+   "locucion": "Ocho pasajeros volvían de Gdansk a Bilbo. Su vuelo a Fráncfort, el LH1387, se canceló, y tuvieron que comprarse otros vuelos para llegar.",
+   "voz": "../../../../voz-sentencias/D31/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "planos": [
+    {
+     "stock": "hombre-billete-movil_8620745.mp4",
+     "desde": 2,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "demostrado la situacion meteorológica, pero no la afectacion generalizada",
+    "del trafico aéreo, por lo que sus alegaciones sobre multiples vuelos"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… solo ha *demostrado la situación meteorológica, pero no la afectación generalizada del tráfico aéreo*…»",
+   "subtitulos": [
+    "La jueza lo explica así: Lufthansa demostró el tiempo que hacía,",
+    "pero no que afectara de forma generalizada al tráfico aéreo.",
+    "Y eso es lo que tenía que probar."
+   ],
+   "locucion": "La jueza lo explica así: Lufthansa demostró el tiempo que hacía, pero no que afectara de forma generalizada al tráfico aéreo. Y eso es lo que tenía que probar.",
+   "voz": "../../../../voz-sentencias/D31/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "deshielo-ala-avion_768192.mp4",
+   "planos": [
+    {
+     "stock": "deshielo-ala-avion_768192.mp4",
+     "desde": 4,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada uno de compensación, los dos mil ciento setenta y cuatro euros de los vuelos que se compraron, y además los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D31/4.mp3",
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 8:",
+    "5.374,72 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "400 € a cada uno",
+     "d": "de compensación por la cancelación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "2.174,72 €",
+     "d": "de los vuelos que tuvieron que comprar",
+     "palabra": "dos mil"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "avion-despegando-atardecer_3036567.mp4",
+   "desde": 0,
+   "x": 20
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo por mal tiempo, no lo des por perdido:",
+    "la aerolínea tiene que probar que ese tiempo impidió volar.",
+    "Guarda los billetes que compres. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo por mal tiempo, no lo des por perdido: la aerolínea tiene que probar que ese tiempo impidió volar. Guarda los billetes que compres. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D31/5.mp3",
+   "grande": "¿Cancelado por mal tiempo? *La aerolínea tiene que probarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, art. 5.3",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "desde": 6,
+   "tam": 74,
+   "x": 55
+  }
+ ],
+ "portada_x": 58
+}

@@ -1,0 +1,217 @@
+{
+ "id": "D67-vueling-rebeldia",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D67.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 12 de Bilbo · 29 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling *ni contestó* a la demanda",
+  "12 pasajeros cobran *13.509,42 €*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "13.509,42 €",
+  "para 12 pasajeros"
+ ],
+ "portada_stock": "las-canteras-gran-canaria_3449043.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling ni siquiera contestó a la demanda.",
+    "12 pasajeros cobran",
+    "13.509 €."
+   ],
+   "locucion": "Vueling ni siquiera contestó a la demanda. Doce pasajeros cobran trece mil quinientos nueve euros.",
+   "voz": "../../../../voz-sentencias/D67/1.mp3",
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "las-canteras-gran-canaria_3449043.mp4",
+     "desde": 2,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "para un viaje desde Bilbao a Las Palmas de Gran Canaria con escala en Barcelona",
+    "a realizar el día 24 de octubre de 2023. El vuelo desde Bilbao fue cancelado sin",
+    "previo aviso siendo reubicadas en un vuelo al día siguiente. Reclaman la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *un viaje desde Bilbao a Las Palmas de Gran Canaria con escala en Barcelona* […] *El vuelo desde Bilbao fue cancelado sin previo aviso siendo reubicadas en un vuelo al día siguiente.*»",
+   "subtitulos": [
+    "12 pasajeros volaban de Bilbo a Las Palmas de Gran Canaria, con escala en Barcelona.",
+    "Vueling canceló el vuelo sin previo aviso,",
+    "y los recolocó al día siguiente."
+   ],
+   "locucion": "Doce pasajeros volaban de Bilbo a Las Palmas de Gran Canaria, con escala en Barcelona. Vueling canceló el vuelo sin previo aviso, y los recolocó al día siguiente.",
+   "voz": "../../../../voz-sentencias/D67/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "las-canteras-gran-canaria_3449043.mp4",
+   "planos": [
+    {
+     "stock": "las-canteras-gran-canaria_3449043.mp4",
+     "desde": 6,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 2,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "La parte demandada no contestó a la demanda en el plazo concedido a tal efecto",
+    "siendo declarada en situación de rebeldía procesal por diligencia de ordenación."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La parte demandada no contestó a la demanda en el plazo concedido a tal efecto siendo declarada en situación de rebeldía procesal*…»",
+   "subtitulos": [
+    "Vueling no contestó a la demanda en el plazo que tenía,",
+    "y fue declarada",
+    "en rebeldía."
+   ],
+   "locucion": "Vueling no contestó a la demanda en el plazo que tenía, y fue declarada en rebeldía.",
+   "voz": "../../../../voz-sentencias/D67/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "En cuanto a los gastos reclamados se reclama el importe de las reservas ( doc, 2),",
+    "del hotel abonado y no disfrutado, (doc.5), costes que tiene que asumir la",
+    "compañía en caso de cancelación."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el importe de las reservas* […] *del hotel abonado y no disfrutado* […] *costes que tiene que asumir la compañía en caso de cancelación.*»",
+   "subtitulos": [
+    "La jueza da por acreditada la cancelación. Y recuerda que las reservas",
+    "y el hotel pagado y no disfrutado",
+    "son costes que tiene que asumir la compañía."
+   ],
+   "locucion": "La jueza da por acreditada la cancelación. Y recuerda que las reservas y el hotel pagado y no disfrutado son costes que tiene que asumir la compañía.",
+   "voz": "../../../../voz-sentencias/D67/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+   "planos": [
+    {
+     "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 67
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: cuatrocientos euros a cada uno de los doce, el reembolso de sus billetes, los gastos, y dos mil cuatrocientos euros por daños morales. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D67/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 12:",
+    "13.509,42 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "4.800 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "6.309,42 €",
+     "d": "reembolso de los billetes (3.348,77 €) y gastos (2.960,65 €)",
+     "palabra": "reembolso"
+    },
+    {
+     "t": "2.400 €",
+     "d": "por daños morales",
+     "palabra": "dos mil"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "las-canteras-gran-canaria_3449043.mp4",
+   "desde": 10,
+   "x": 36
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Que la aerolínea no te responda no significa que no tengas derecho.",
+    "Guarda las reservas y las facturas del hotel.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Que la aerolínea no te responda no significa que no tengas derecho. Guarda las reservas y las facturas del hotel. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D67/6.mp3",
+   "grande": "¿La aerolínea no te responde?|*No lo des por perdido*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7",
+   "stock": "hotel-recepcion-timbre_2800396.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 36
+  }
+ ],
+ "portada_x": 36
+}

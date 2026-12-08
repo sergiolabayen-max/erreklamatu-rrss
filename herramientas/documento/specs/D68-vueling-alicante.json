@@ -1,0 +1,225 @@
+{
+ "id": "D68-vueling-alicante",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D68.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 13 de Bilbo · 28 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling alegó|*niebla en Bilbo*",
+  "Ese día, de 25 vuelos, *solo se cancelaron 2*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "250 €",
+  "por pasajera, más gastos"
+ ],
+ "portada_stock": "alicante-postiguet-aerea_7629746.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling dijo que la niebla impidió despegar.",
+    "Pero ese día, de 25 vuelos en Bilbo,",
+    "solo se cancelaron 2."
+   ],
+   "locucion": "Vueling dijo que la niebla impidió despegar. Pero ese día, de veinticinco vuelos en Bilbo, solo se cancelaron dos.",
+   "voz": "../../../../voz-sentencias/D68/1.mp3",
+   "stock": "pista-niebla-avion_3519707.mp4",
+   "planos": [
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 30,
+     "y": 100,
+     "escala": 1.5
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 4,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "llegada a Alicante a las 00:15 horas del 21/09/2023, con más de 15 horas de",
+    "retraso sobre la hora inicialmente prevista, motivo por el que reclaman la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *llegada a Alicante* […] *con más de 15 horas de retraso sobre la hora inicialmente prevista*…»",
+   "subtitulos": [
+    "6 pasajeras iban a volar de Bilbo a Alicante.",
+    "Vueling canceló el vuelo,",
+    "y llegaron con más de 15 horas de retraso."
+   ],
+   "locucion": "Seis pasajeras iban a volar de Bilbo a Alicante. Vueling canceló el vuelo, y llegaron con más de quince horas de retraso.",
+   "voz": "../../../../voz-sentencias/D68/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "alicante-postiguet-aerea_7629746.mp4",
+   "planos": [
+    {
+     "stock": "alicante-postiguet-aerea_7629746.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "captura de pantalla, que únicamente acredita que ese fue el motivo que se",
+    "consignó por el empleado que introdujo los datos como motivo de la",
+    "cancelación, no que realmente el motivo concurriera."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *únicamente acredita que ese fue el motivo que se consignó por el empleado que introdujo los datos como motivo de la cancelación, no que realmente el motivo concurriera.*»",
+   "subtitulos": [
+    "Vueling aportó un certificado propio y una captura de su base de datos.",
+    "Para el juez, eso solo prueba el motivo que anotó un empleado,",
+    "no que fuera real."
+   ],
+   "locucion": "Vueling aportó un certificado propio y una captura de su base de datos. Para el juez, eso solo prueba el motivo que anotó un empleado, no que fuera real.",
+   "voz": "../../../../voz-sentencias/D68/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "manos-tarjeta-portatil_7457768.mp4",
+     "desde": 0,
+     "x": 77
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "concurrencia de circunstancias sobrevenidas justificativas de la cancelación. De",
+    "los 25 vuelos solo dos fueron anulados, y otro despegó en hora, figurando los",
+    "22 restantes únicamente como vuelos con retraso en el despegue, por lo que"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *De los 25 vuelos solo dos fueron anulados, y otro despegó en hora, figurando los 22 restantes únicamente como vuelos con retraso en el despegue*…»",
+   "subtitulos": [
+    "Y en Flightstats, de 25 vuelos,",
+    "solo se cancelaron 2. Los demás despegaron,",
+    "aunque fuera con retraso."
+   ],
+   "locucion": "Y en Flightstats, de veinticinco vuelos, solo se cancelaron dos. Los demás despegaron, aunque fuera con retraso.",
+   "voz": "../../../../voz-sentencias/D68/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+   "planos": [
+    {
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 67
+    },
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 1,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagar: doscientos cincuenta euros de compensación por pasajera, y veintinueve euros con treinta de gastos. A una de ellas, cincuenta euros más por el retraso de su maleta. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D68/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagar",
+   "total": [
+    "Por pasajera:",
+    "279,30 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "250 €",
+     "d": "de compensación por pasajera",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "29,30 €",
+     "d": "de gastos por pasajera",
+     "palabra": "veintinueve"
+    },
+    {
+     "t": "50 € más",
+     "d": "a una de ellas, por el retraso de su maleta",
+     "palabra": "una de ellas"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "alicante-postiguet-aerea_7629746.mp4",
+   "desde": 8,
+   "x": 70
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si la aerolínea alega mal tiempo, tiene que probarlo.",
+    "Sus propios papeles no bastan.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea alega mal tiempo, tiene que probarlo. Sus propios papeles no bastan. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D68/6.mp3",
+   "grande": "¿Alegan mal tiempo?|*Tienen que probarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "stock": "pasajeros-preocupados-panel_7578374.mp4",
+   "desde": 1,
+   "tam": 84,
+   "x": 64
+  }
+ ],
+ "portada_x": 70
+}

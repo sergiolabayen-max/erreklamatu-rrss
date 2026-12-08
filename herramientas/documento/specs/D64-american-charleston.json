@@ -1,0 +1,206 @@
+{
+ "id": "D64-american-charleston",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D64.pdf",
+ "rotulo": "Sentencia de la Sección de lo Mercantil del Tribunal de Instancia de Bilbo, plaza n.º 1 · 5 de febrero de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Gastaron *7.048,11 € en billetes* para volver el mismo día",
+  "El juez les da *600 € a cada uno*. ¿Por qué?"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.400 €",
+  "de 7.048,11 € reclamados"
+ ],
+ "portada_stock": "charleston-aerea_0001.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19 y 35; Reglamento (CE) 261/2004 como referencia. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Se gastaron más de 7.000 € en billetes para volver el mismo día.",
+    "El juez solo les da 600 € a cada uno.",
+    "¿Por qué?"
+   ],
+   "locucion": "Se gastaron más de siete mil euros en billetes para volver el mismo día. El juez solo les da seiscientos euros a cada uno. ¿Por qué?",
+   "voz": "../../../../voz-sentencias/D64/1.mp3",
+   "stock": "mujer-tarjeta-portatil-pago_5074581.mp4",
+   "planos": [
+    {
+     "stock": "mujer-tarjeta-portatil-pago_5074581.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "charleston-aerea_0001.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "importe de los vuelos alternativos (7.048,11 euros) adquiridos para volver a",
+    "Bilbao, procedentes de Charleston, con escala en Philadelphia y Madrid, el",
+    "03.06.24. Dicen que el primer vuelo de conexión fue cancelado (doc. 4),",
+    "ofreciéndoles un vuelo alternativo al días siguiente (doc. 5), sin hospedaje."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el importe de los vuelos alternativos (7.048,11 euros) adquiridos para volver a Bilbao, procedentes de Charleston, con escala en Philadelphia y Madrid* […] *el primer vuelo de conexión fue cancelado*…»",
+   "subtitulos": [
+    "4 pasajeros volvían de Charleston a Bilbo, con escalas en Filadelfia y Madrid.",
+    "Les cancelaron el primer vuelo, y les ofrecieron otro al día siguiente.",
+    "Ellos compraron billetes nuevos para volver ese mismo día."
+   ],
+   "locucion": "Cuatro pasajeros volvían de Charleston a Bilbo, con escalas en Filadelfia y Madrid. Les cancelaron el primer vuelo, y les ofrecieron otro al día siguiente. Ellos compraron billetes nuevos para volver ese mismo día.",
+   "voz": "../../../../voz-sentencias/D64/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "charleston-aerea_0001.mp4",
+   "planos": [
+    {
+     "stock": "charleston-aerea_0001.mp4",
+     "desde": 8,
+     "dur": 5
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "1. La cancelación de la primera escala, que obligó a la reubicación al día",
+    "siguiente, no estuvo justificada por ninguna causa extraordinaria, por lo que",
+    "las molestias e incovenientes deben ser indemnizados por la aerolínea. El",
+    "gran retraso en la llegada a destino ya supone un daño moral indemnizable"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La cancelación de la primera escala, que obligó a la reubicación al día siguiente, no estuvo justificada por ninguna causa extraordinaria* […] *El gran retraso en la llegada a destino ya supone un daño moral indemnizable*…»",
+   "subtitulos": [
+    "Para el juez, la cancelación no estaba justificada,",
+    "y el gran retraso ya es un daño moral",
+    "que se indemniza."
+   ],
+   "locucion": "Para el juez, la cancelación no estaba justificada, y el gran retraso ya es un daño moral que se indemniza.",
+   "voz": "../../../../voz-sentencias/D64/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "siguiente es ajustada a la operativa normal en este tipo de trayectos, y",
+    "no está acreditada esa emergencia para regresar a Bilbao el mismo día,",
+    "sino que, aunque lo hubiese estado, no podrían imputarse los gastos a la",
+    "transportista (art. 1.107 CC)."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La reubicación que les ofreció la aerolínea para viajar en el vuelo del día siguiente es ajustada a la operativa normal* […] *aunque lo hubiese estado, no podrían imputarse los gastos a la transportista*…»",
+   "subtitulos": [
+    "Pero el vuelo del día siguiente era una alternativa normal. No probaron ninguna urgencia",
+    "para volver ese día. Y aunque la hubieran probado, dice el juez,",
+    "esos billetes no se podrían cargar a la aerolínea."
+   ],
+   "locucion": "Pero el vuelo del día siguiente era una alternativa normal. No probaron ninguna urgencia para volver ese día. Y aunque la hubieran probado, dice el juez, esos billetes no se podrían cargar a la aerolínea.",
+   "voz": "../../../../voz-sentencias/D64/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-tarjeta-portatil_7457768.mp4",
+   "planos": [
+    {
+     "stock": "manos-tarjeta-portatil_7457768.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 77
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que American tendrá que pagarles: seiscientos euros a cada uno de los cuatro, más los intereses. Los billetes nuevos, no. Y cada parte paga sus costas.",
+   "voz": "../../../../voz-sentencias/D64/5.mp3",
+   "cabecera": "Lo que American tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.400 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.400 €",
+     "d": "600 € a cada uno, por el gran retraso",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(los billetes nuevos, no; cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "charleston-aerea_0001.mp4",
+   "desde": 10
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo y te ofrecen otro razonable, piénsalo antes de comprar",
+    "billetes por tu cuenta: puede que no te los devuelvan. Consúltanos antes.",
+    "Ojo: aquí tienes 2 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo y te ofrecen otro razonable, piénsalo antes de comprar billetes por tu cuenta: puede que no te los devuelvan. Consúltanos antes. Ojo: aquí tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D64/6.mp3",
+   "grande": "¿Comprar otro billete por tu cuenta?|*Consúltanos antes*",
+   "pequeno": "Con el Convenio de Montreal tienes 2 años.",
+   "norma": "Convenio de Montreal de 1999, art. 19 · Código Civil, art. 1107",
+   "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 45
+  }
+ ]
+}

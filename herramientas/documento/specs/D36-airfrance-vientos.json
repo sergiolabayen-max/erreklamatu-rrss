@@ -1,0 +1,168 @@
+{
+ "id": "D36-airfrance-vientos",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D36.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Bilbo · 17 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Air France canceló su vuelo por|*«vientos fuertes»*",
+  "El juez miró el viento de esa noche: *8 a 10 nudos*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "3.000 €",
+  "para 5 pasajeros"
+ ],
+ "portada_stock": "rio-cristo-aerea.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Air France canceló su vuelo de Bilbo a París",
+    "~por «vientos fuertes».",
+    "El juez fue a mirar qué viento hacía esa noche en Bilbo:",
+    "entre 8 y 10 nudos."
+   ],
+   "locucion": "Air France canceló su vuelo de Bilbo a París por «vientos fuertes». El juez fue a mirar qué viento hacía esa noche en Bilbo: entre ocho y diez nudos.",
+   "voz": "../../../../voz-sentencias/D36/1.mp3",
+   "stock": "rio-cristo-aerea.mp4",
+   "planos": [
+    {
+     "stock": "rio-cristo-aerea.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 92
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "(AESA), y todo ello con respecto a la existencia de vientos fuertes que impidieron",
+    "al avión que debía de aterrizar en el aeropuerto de Bilbao, el día anterior, para"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… la existencia de *vientos fuertes que impidieron al avión que debía de aterrizar en el aeropuerto de Bilbao, el día anterior*…»",
+   "subtitulos": [
+    "5 pasajeros iban de Bilbo a Río de Janeiro, con escala en París.",
+    "Su primer vuelo, el AF1377, se canceló.",
+    "Air France dijo que el viento impidió que el avión",
+    "aterrizara en Bilbo la noche anterior."
+   ],
+   "locucion": "Cinco pasajeros iban de Bilbo a Río de Janeiro, con escala en París. Su primer vuelo, el AF1377, se canceló. Air France dijo que el viento impidió que el avión aterrizara en Bilbo la noche anterior.",
+   "voz": "../../../../voz-sentencias/D36/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "avion-despegando-frontal_3007629.mp4",
+   "planos": [
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 12,
+     "dur": 7
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "existencia de viento reseñable que justifique la cancelación apuntada, ya que",
+    "vientos de 8 o 10 nudos no es una velocidad reseñable."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… ni de *existencia de viento reseñable que justifique la cancelación apuntada, ya que vientos de 8 o 10 nudos no es una velocidad reseñable.*»",
+   "subtitulos": [
+    "Pero los partes meteorológicos de Bilbo de esa noche",
+    "marcaban vientos de 8 a 10 nudos.",
+    "Para el juez, no es una velocidad reseñable."
+   ],
+   "locucion": "Pero los partes meteorológicos de Bilbo de esa noche marcaban vientos de ocho a diez nudos. Para el juez, no es una velocidad reseñable.",
+   "voz": "../../../../voz-sentencias/D36/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 9,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Air France tendrá que pagarles: seiscientos euros a cada uno, tres mil euros en total, más los intereses.",
+   "voz": "../../../../voz-sentencias/D36/4.mp3",
+   "cabecera": "Lo que Air France tendrá que pagarles",
+   "total": [
+    "En total, para los 5:",
+    "3.000 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "de compensación por la cancelación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "rio-cristo-aerea.mp4",
+   "desde": 8,
+   "x": 92
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Un aviso: los más de 1.400 € de los coches y del vuelo que se pagaron por su cuenta",
+    "no se los dieron, porque habían rechazado el vuelo alternativo de Air France.",
+    "Antes de buscarte otra solución, consúltanos."
+   ],
+   "locucion": "Un aviso: los más de mil cuatrocientos euros de los coches y del vuelo que se pagaron por su cuenta no se los dieron, porque habían rechazado el vuelo alternativo de Air France. Antes de buscarte otra solución, consúltanos.",
+   "voz": "../../../../voz-sentencias/D36/5.mp3",
+   "grande": "¿Te ofrecen otro vuelo? *Consúltanos antes de pagar otro*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 8",
+   "stock": "mostrador-facturacion-pasaporte_2744563.mp4",
+   "desde": 4,
+   "tam": 74,
+   "x": 47
+  }
+ ],
+ "portada_x": 92
+}

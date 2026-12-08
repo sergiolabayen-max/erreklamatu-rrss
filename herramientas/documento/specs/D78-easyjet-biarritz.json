@@ -1,0 +1,211 @@
+{
+ "id": "D78-easyjet-biarritz",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D78.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia e Instrucción n.º 3 de Irun · 24 de junio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "easyJet no les ofreció alternativa:|*alquilaron un coche*",
+  "Tendrá que pagarlo, *y 250 € a cada uno*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.572,73 €",
+  "con el coche de alquiler"
+ ],
+ "portada_stock": "biarritz-playa-aerea_2912890.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "easyJet les canceló el vuelo y no les ofreció ninguna alternativa.",
+    "~Alquilaron un coche,",
+    "y easyJet tendrá que pagarlo."
+   ],
+   "locucion": "easyJet les canceló el vuelo y no les ofreció ninguna alternativa. Alquilaron un coche, y easyJet tendrá que pagarlo.",
+   "voz": "../../../../voz-sentencias/D78/1.mp3",
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 2,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+     "desde": 1,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "4501, contratado por la parte actora con la mercantil demandada con",
+    "origen en Paris (CDG) y destino Biarritz (BIQ), con salida programada a las",
+    "10:50 horas, fue cancelado sin previo aviso, alegando la avería de la",
+    "aeronave. La actora alega que, la demandada no les ofreció alternativa"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *con origen en Paris (CDG) y destino Biarritz (BIQ)* […] *fue cancelado sin previo aviso, alegando la avería de la aeronave.*»",
+   "subtitulos": [
+    "Una familia iba a volar de París a Biarritz.",
+    "easyJet canceló el vuelo sin previo aviso,",
+    "alegando una avería."
+   ],
+   "locucion": "Una familia iba a volar de París a Biarritz. easyJet canceló el vuelo sin previo aviso, alegando una avería.",
+   "voz": "../../../../voz-sentencias/D78/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "paris-torre-eiffel-aerea.mp4",
+   "planos": [
+    {
+     "stock": "paris-torre-eiffel-aerea.mp4",
+     "desde": 2,
+     "dur": 5
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 4,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Por lo expuesto, la demandada debe abonar a la actora 466,54 euros en",
+    "concepto de alquiler del vehículo, 72,19 euros, en concepto de gastos de",
+    "combustible y 34 euros en concepto de peajes, ex art. 5.1.c) del"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la demandada debe abonar a la actora 466,54 euros en concepto de alquiler del vehículo, 72,19 euros, en concepto de gastos de combustible y 34 euros en concepto de peajes*…»",
+   "subtitulos": [
+    "Como no les ofreció alternativa, alquilaron un coche:",
+    "466 €,",
+    "más gasolina y peajes."
+   ],
+   "locucion": "Como no les ofreció alternativa, alquilaron un coche: cuatrocientos sesenta y seis euros, más gasolina y peajes.",
+   "voz": "../../../../voz-sentencias/D78/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+   "planos": [
+    {
+     "stock": "coche-asiento-trasero-autopista_9222585.mp4",
+     "desde": 4,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "biarritz-playa-aerea_2912890.mp4",
+     "desde": 4
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "demandada, la que se encontraría en disposición de aportar prueba que",
+    "acreditara el cumplimiento del contrato o su incumplimiento por causa",
+    "extraordinaria, ni que hubiera ofrecido a la actora una alternativa de",
+    "desplazamiento al destino, en virtud del principio de facilidad probatoria"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la demandada, la que se encontraría en disposición de aportar prueba que acreditara el cumplimiento del contrato o su incumplimiento por causa extraordinaria, ni que hubiera ofrecido a la actora una alternativa*…»",
+   "subtitulos": [
+    "easyJet ni se presentó al juicio. Y era ella la que tenía que probar",
+    "la avería, o que había ofrecido",
+    "una alternativa."
+   ],
+   "locucion": "easyJet ni se presentó al juicio. Y era ella la que tenía que probar la avería, o que había ofrecido una alternativa.",
+   "voz": "../../../../voz-sentencias/D78/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que easyJet tendrá que pagarles: doscientos cincuenta euros a cada uno, y quinientos setenta y dos euros con setenta y tres del coche, la gasolina y los peajes. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D78/5.mp3",
+   "cabecera": "Lo que easyJet tendrá que pagarles",
+   "total": [
+    "En total:",
+    "1.572,73 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.000 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos cincuenta"
+    },
+    {
+     "t": "572,73 €",
+     "d": "coche de alquiler, gasolina y peajes",
+     "palabra": "quinientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "biarritz-playa-aerea_2912890.mp4",
+   "desde": 10
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan el vuelo y no te ofrecen alternativa,",
+    "guarda las facturas de cómo llegaste a tu destino.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo y no te ofrecen alternativa, guarda las facturas de cómo llegaste a tu destino. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D78/6.mp3",
+   "grande": "¿Sin alternativa?|*Guarda las facturas de cómo llegaste*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 7 y 8",
+   "stock": "mujer-tarjeta-portatil-pago_5074581.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 36
+  }
+ ]
+}

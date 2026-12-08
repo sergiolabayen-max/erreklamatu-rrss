@@ -1,0 +1,184 @@
+{
+ "id": "D42-iberia-american",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D42.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia e Instrucción n.º 1 de Eibar · 21 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El vuelo retrasado lo operaba|*American Airlines*",
+  "Pero condenaron a Iberia, *que vendió el billete*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.400 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "miami-skyline-aerea_4923218.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, art. 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "El vuelo que se retrasó lo operaba American Airlines.",
+    "Pero el billete se lo había vendido Iberia.",
+    "Y la jueza condenó a Iberia."
+   ],
+   "locucion": "El vuelo que se retrasó lo operaba American Airlines. Pero el billete se lo había vendido Iberia. Y la jueza condenó a Iberia.",
+   "voz": "../../../../voz-sentencias/D42/1.mp3",
+   "stock": "miami-skyline-aerea_4923218.mp4",
+   "planos": [
+    {
+     "stock": "miami-skyline-aerea_4923218.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+     "desde": 2,
+     "x": 53
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "El despegue del vuelo Orlando-Miami sufrió un retraso de 6 horas y 45 minutos,",
+    "Finalmente, aterrizaron en Madrid con más de 4 horas de retraso respecto de la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*El despegue del vuelo Orlando-Miami sufrió un retraso de 6 horas y 45 minutos* […] *Finalmente, aterrizaron en Madrid con más de 4 horas de retraso*…»",
+   "subtitulos": [
+    "Una familia de 4 volvía de Orlando a Madrid, con escala en Miami.",
+    "El primer vuelo salió con casi 7 horas de retraso,",
+    "perdieron la conexión y llegaron a Madrid más de 4 horas tarde."
+   ],
+   "locucion": "Una familia de cuatro volvía de Orlando a Madrid, con escala en Miami. El primer vuelo salió con casi siete horas de retraso, perdieron la conexión y llegaron a Madrid más de cuatro horas tarde.",
+   "voz": "../../../../voz-sentencias/D42/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "miami-skyline-aerea_4923218.mp4",
+   "planos": [
+    {
+     "stock": "miami-skyline-aerea_4923218.mp4",
+     "desde": 5,
+     "dur": 6,
+     "x": 36
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 2,
+     "x": 87
+    }
+   ],
+   "ocultar": [
+    "23",
+    "julio",
+    "2022"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "Y debe condenarse a la demandada al pago de la cantidad precitada, sin perjuicio",
+    "de las acciones de repetición que en su caso pueda después ejercitar contra"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Y debe condenarse a la demandada al pago de la cantidad precitada, sin perjuicio de las acciones de repetición que en su caso pueda después ejercitar contra* AMERICAN AIRLINES…»",
+   "subtitulos": [
+    "Iberia pidió que respondiera American, que operaba el vuelo.",
+    "La jueza condenó a Iberia, que les vendió los billetes,",
+    "sin perjuicio de que después reclame a American."
+   ],
+   "locucion": "Iberia pidió que respondiera American, que operaba el vuelo. La jueza condenó a Iberia, que les vendió los billetes, sin perjuicio de que después reclame a American.",
+   "voz": "../../../../voz-sentencias/D42/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "ejecutivo-entregando-documentos_2552355.mp4",
+   "planos": [
+    {
+     "stock": "ejecutivo-entregando-documentos_2552355.mp4",
+     "desde": 1,
+     "dur": 6
+    },
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 8,
+     "x": 67
+    }
+   ],
+   "ocultar": [
+    "23",
+    "julio",
+    "2022"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: seiscientos euros a cada uno de los cuatro, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D42/4.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.400 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "por llegar más de 4 horas tarde",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "desde": 0,
+   "x": 77
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu vuelo lo opera una aerolínea distinta de la que te vendió el billete,",
+    "no lo des por perdido: consúltanos a quién reclamar,",
+    "porque depende de cada caso."
+   ],
+   "locucion": "Si tu vuelo lo opera una aerolínea distinta de la que te vendió el billete, no lo des por perdido: consúltanos a quién reclamar, porque depende de cada caso.",
+   "voz": "../../../../voz-sentencias/D42/5.mp3",
+   "grande": "¿Lo opera otra aerolínea?|*No lo des por perdido*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, art. 7",
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "desde": 0,
+   "tam": 74,
+   "x": 70
+  }
+ ],
+ "portada_x": 36
+}

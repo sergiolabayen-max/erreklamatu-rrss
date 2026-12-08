@@ -1,0 +1,184 @@
+{
+ "id": "D53-etihad-male",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D53.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 6 de Pamplona-Iruña · 20 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Etihad le negó el embarque en las Maldivas *por no usar la ida*",
+  "La jueza le da *1.610,71 €*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.610,71 €",
+  "para un pasajero"
+ ],
+ "portada_stock": "maldivas-maafushi-aerea_5869655.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19 y 35. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "En las Maldivas, Etihad no le dejó subir al avión",
+    "porque no había usado el vuelo de ida. La jueza le da 600 € de daño moral,",
+    "más el vuelo y el hotel que tuvo que pagar."
+   ],
+   "locucion": "En las Maldivas, Etihad no le dejó subir al avión porque no había usado el vuelo de ida. La jueza le da seiscientos euros de daño moral, más el vuelo y el hotel que tuvo que pagar.",
+   "voz": "../../../../voz-sentencias/D53/1.mp3",
+   "stock": "maldivas-maafushi-aerea_5869655.mp4",
+   "planos": [
+    {
+     "stock": "maldivas-maafushi-aerea_5869655.mp4",
+     "desde": 2,
+     "dur": 5
+    },
+    {
+     "stock": "empleada-mostrador-pasajero_1833528.mp4",
+     "desde": 1,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "compañía aérea había creado. Es un hecho objetivo y no controvertido que",
+    "al actor se le denegó el embarque, lo que obligó al mismo a tomar un vuelo",
+    "posterior y pasar un día más en Male, sin posibilidad de regresar; todo ello",
+    "no debe ser soportado por el consumidor."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Es un hecho objetivo y no controvertido que al actor se le denegó el embarque, lo que obligó al mismo a tomar un vuelo posterior y pasar un día más en Male, sin posibilidad de regresar; todo ello no debe ser soportado por el consumidor.*»",
+   "subtitulos": [
+    "Tuvo que comprar otro vuelo y pasar un día más en Malé.",
+    "Para la jueza, es un hecho objetivo,",
+    "y es algo que no debe soportar el pasajero."
+   ],
+   "locucion": "Tuvo que comprar otro vuelo y pasar un día más en Malé. Para la jueza, es un hecho objetivo, y es algo que no debe soportar el pasajero.",
+   "voz": "../../../../voz-sentencias/D53/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-gafas-movil-sala-espera_4874054.mp4",
+   "planos": [
+    {
+     "stock": "hombre-gafas-movil-sala-espera_4874054.mp4",
+     "desde": 3,
+     "dur": 5,
+     "x": 67
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "que el actor fue alojado en el hotel Saii Lagoon de Male, es una afirmación",
+    "que no está sustentada en prueba alguna, por lo cual carece del necesario"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *en cuanto a la manifestación de la demandada de que el actor fue alojado en el hotel Saii Lagoon de Male, es una afirmación que no está sustentada en prueba alguna*…»",
+   "subtitulos": [
+    "Etihad dijo que le había alojado en un hotel.",
+    "La jueza responde que es una afirmación",
+    "que no está sustentada en prueba alguna."
+   ],
+   "locucion": "Etihad dijo que le había alojado en un hotel. La jueza responde que es una afirmación que no está sustentada en prueba alguna.",
+   "voz": "../../../../voz-sentencias/D53/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hotel-recepcion-timbre_2800396.mp4",
+   "planos": [
+    {
+     "stock": "hotel-recepcion-timbre_2800396.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+     "desde": 0,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Etihad tendrá que pagarle: seiscientos euros de daño moral, novecientos cuarenta y dos euros del vuelo que tuvo que comprar, y sesenta y nueve euros del hotel. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D53/4.mp3",
+   "cabecera": "Lo que Etihad tendrá que pagarle",
+   "total": [
+    "En total:",
+    "1.610,71 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "de daño moral",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "941,98 €",
+     "d": "del vuelo que tuvo que comprar",
+     "palabra": "novecientos"
+    },
+    {
+     "t": "68,73 €",
+     "d": "del hotel",
+     "palabra": "sesenta"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "maldivas-maafushi-aerea_5869655.mp4",
+   "desde": 8
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si vuelas fuera de Europa con una aerolínea no europea, no se aplica",
+    "el Reglamento europeo, pero sí el Convenio de Montreal.",
+    "Ojo: ahí tienes 2 años para reclamar."
+   ],
+   "locucion": "Si vuelas fuera de Europa con una aerolínea no europea, no se aplica el Reglamento europeo, pero sí el Convenio de Montreal. Ojo: ahí tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D53/5.mp3",
+   "grande": "¿Vuelo fuera de Europa con aerolínea no europea?|*Convenio de Montreal*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal de 1999, arts. 19 y 35",
+   "stock": "ala-avion-nubes_8440916.mp4",
+   "desde": 2,
+   "tam": 66,
+   "x": 80
+  }
+ ]
+}

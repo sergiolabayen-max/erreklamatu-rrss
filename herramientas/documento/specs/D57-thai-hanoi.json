@@ -1,0 +1,215 @@
+{
+ "id": "D57-thai-hanoi",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D57.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 1 · 1 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Les cancelaron la vuelta desde Vietnam *sin ninguna alternativa*",
+  "Thai y Lufthansa pagarán, juntas, *7.983,32 €*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "7.983,32 €",
+  "para 4 pasajeros"
+ ],
+ "portada_stock": "hanoi-lago-aerea_4870513.mp4",
+ "portada_desde": 4,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 8 y 9; Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Volvían de Vietnam a Bilbo, y les cancelaron los vuelos sin darles ninguna alternativa.",
+    "Thai Airways y Lufthansa tendrán que pagarles, entre las dos,",
+    "7.983 €."
+   ],
+   "locucion": "Volvían de Vietnam a Bilbo, y les cancelaron los vuelos sin darles ninguna alternativa. Thai Airways y Lufthansa tendrán que pagarles, entre las dos, siete mil novecientos ochenta y tres euros.",
+   "voz": "../../../../voz-sentencias/D57/1.mp3",
+   "stock": "hanoi-lago-aerea_4870513.mp4",
+   "planos": [
+    {
+     "stock": "hanoi-lago-aerea_4870513.mp4",
+     "desde": 4,
+     "dur": 5
+    },
+    {
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 0,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "cancelación de ambos vuelos, esto es, del vuelo de Bangkok a Munich,",
+    "operado por la codemandada THAI AIRWAYS y el vuelo de Munich a",
+    "Bilbao, operado por la codemandada LUFTHANSA, trae causa de una",
+    "circunstancia extraordinaria consistente en una huelga general en el sector"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la cancelación de ambos vuelos, esto es, del vuelo de Bangkok a Munich, operado por la codemandada THAI AIRWAYS y el vuelo de Munich a Bilbao, operado por la codemandada LUFTHANSA, trae causa de una circunstancia extraordinaria consistente en una huelga general*…»",
+   "subtitulos": [
+    "Eran 4 pasajeros, con escalas en Bangkok y en Múnich. Una huelga general del transporte",
+    "en Alemania canceló los vuelos a Múnich y a Bilbo.",
+    "Para el juez, es una circunstancia extraordinaria: no hay compensación."
+   ],
+   "locucion": "Eran cuatro pasajeros, con escalas en Bangkok y en Múnich. Una huelga general del transporte en Alemania canceló los vuelos a Múnich y a Bilbo. Para el juez, es una circunstancia extraordinaria: no hay compensación.",
+   "voz": "../../../../voz-sentencias/D57/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "munich-dron_690454.mp4",
+   "planos": [
+    {
+     "stock": "munich-dron_690454.mp4",
+     "desde": 0,
+     "dur": 6,
+     "x": 80
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 14,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 10,
+   "subrayar": [
+    "absoluta ausencia de la más mínima atención por parte de ambas",
+    "aerolíneas con las que contrataron los vuelos, quienes se limitaron a",
+    "cancelarlos sin brindar atención ni alternativa alguna a los demandantes, ni",
+    "tampoco el reembolso de los billetes comprados."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la absoluta ausencia de la más mínima atención por parte de ambas aerolíneas con las que contrataron los vuelos, quienes se limitaron a cancelarlos sin brindar atención ni alternativa alguna a los demandantes, ni tampoco el reembolso de los billetes comprados.*»",
+   "subtitulos": [
+    "Pero las 2 aerolíneas se limitaron a cancelar los vuelos:",
+    "sin ninguna atención, sin alternativa",
+    "y sin devolverles el dinero."
+   ],
+   "locucion": "Pero las dos aerolíneas se limitaron a cancelar los vuelos: sin ninguna atención, sin alternativa y sin devolverles el dinero.",
+   "voz": "../../../../voz-sentencias/D57/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 1,
+     "dur": 4,
+     "x": 87
+    },
+    {
+     "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+     "desde": 1,
+     "x": 45
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 10,
+   "subrayar": [
+    "sus propios medios una forma alternativa de volver a su lugar de origen, lo",
+    "que han acreditado suficientemente que hicieron empleando el mismo",
+    "medio de transporte, a precios normales de mercado (Documentos nº 5 y 6",
+    "de la demanda), por lo que nada obsta a que prospere su reclamación,",
+    "debiendo condenarse solidariamente a las codemandadas a resarcir los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *los demandantes tuvieran que contratar por sus propios medios una forma alternativa de volver a su lugar de origen* […] *a precios normales de mercado* […] *debiendo condenarse solidariamente a las codemandadas*…»",
+   "subtitulos": [
+    "Tuvieron que pagarse el viaje de vuelta por su cuenta, a precios normales de mercado.",
+    "Y el juez condena a las 2 aerolíneas, solidariamente,",
+    "a devolvérselo."
+   ],
+   "locucion": "Tuvieron que pagarse el viaje de vuelta por su cuenta, a precios normales de mercado. Y el juez condena a las dos aerolíneas, solidariamente, a devolvérselo.",
+   "voz": "../../../../voz-sentencias/D57/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-tarjeta-portatil_7457768.mp4",
+   "planos": [
+    {
+     "stock": "manos-tarjeta-portatil_7457768.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 77
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Thai Airways y Lufthansa tendrán que pagarles: mil novecientos noventa y cinco euros a cada uno de los cuatro, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D57/5.mp3",
+   "cabecera": "Lo que Thai Airways y Lufthansa tendrán que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "7.983,32 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.995,83 €",
+     "d": "a cada uno de los 4, por el viaje de vuelta",
+     "palabra": "novecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "hanoi-lago-aerea_4870513.mp4",
+   "desde": 14
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Aunque una huelga libre a la aerolínea de la compensación,",
+    "tiene que ofrecerte una alternativa o devolverte el billete.",
+    "Si no lo hace y te pagas el viaje, se reclama. Guarda las facturas."
+   ],
+   "locucion": "Aunque una huelga libre a la aerolínea de la compensación, tiene que ofrecerte una alternativa o devolverte el billete. Si no lo hace y te pagas el viaje, se reclama. Guarda las facturas.",
+   "voz": "../../../../voz-sentencias/D57/6.mp3",
+   "grande": "¿Huelga y sin alternativa? *El viaje que te pagues se reclama*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 8 y 9 · Código Civil, art. 1124",
+   "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 87
+  }
+ ]
+}

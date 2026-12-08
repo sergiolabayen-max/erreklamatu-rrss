@@ -1,0 +1,221 @@
+{
+ "id": "D51-avianca-cali",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D51.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 13 de Bilbo · 14 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Le cancelaron la ida y Avianca|*le anuló la vuelta*",
+  "El juez condena a Avianca: *1.943,22 €*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "1.943,22 €",
+  "para un pasajero"
+ ],
+ "portada_stock": "cali-aerea_9415116.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 3.5, 4 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Le cancelaron el primer vuelo, y no pudo coger los siguientes.",
+    "Por eso, Avianca le anuló la vuelta desde Colombia.",
+    "Y el juez le da la razón al pasajero."
+   ],
+   "locucion": "Le cancelaron el primer vuelo, y no pudo coger los siguientes. Por eso, Avianca le anuló la vuelta desde Colombia. Y el juez le da la razón al pasajero.",
+   "voz": "../../../../voz-sentencias/D51/1.mp3",
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "dur": 4,
+     "x": 36
+    },
+    {
+     "stock": "cali-aerea_9415116.mp4",
+     "desde": 2,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "como motivo que se le había cancelado por la entidad demandada la reserva",
+    "que tenía por no haber utilizado todos los vuelos que tenía reservados para el",
+    "trayecto de ida, sin ofrecerle otra alternativa de viaje que tuvo que procurarse"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *se le había cancelado por la entidad demandada la reserva que tenía por no haber utilizado todos los vuelos que tenía reservados para el trayecto de ida, sin ofrecerle otra alternativa de viaje*…»",
+   "subtitulos": [
+    "Volvía de Cali a Bilbo, con escala en Madrid. En la puerta de embarque, le dijeron",
+    "que Avianca le había cancelado la reserva por no haber utilizado todos los vuelos de ida.",
+    "Y no le ofrecieron ninguna alternativa."
+   ],
+   "locucion": "Volvía de Cali a Bilbo, con escala en Madrid. En la puerta de embarque, le dijeron que Avianca le había cancelado la reserva por no haber utilizado todos los vuelos de ida. Y no le ofrecieron ninguna alternativa.",
+   "voz": "../../../../voz-sentencias/D51/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+   "planos": [
+    {
+     "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+     "desde": 0,
+     "dur": 6,
+     "x": 42
+    },
+    {
+     "stock": "empleada-mostrador-pasajero_1833528.mp4",
+     "desde": 1,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "tratado por su parte de una denegación de embarque injustificada ni de una",
+    "cancelación de la reserva, sino de la mera aplicación de las cláusulas del",
+    "contrato."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *no habiéndose tratado por su parte de una denegación de embarque injustificada ni de una cancelación de la reserva, sino de la mera aplicación de las cláusulas del contrato.*»",
+   "subtitulos": [
+    "Avianca dijo que no era una denegación de embarque,",
+    "sino la mera aplicación",
+    "de las cláusulas del contrato."
+   ],
+   "locucion": "Avianca dijo que no era una denegación de embarque, sino la mera aplicación de las cláusulas del contrato.",
+   "voz": "../../../../voz-sentencias/D51/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "presentación (no show) del pasajero al embarque de los dos siguientes",
+    "trayectos del viaje, no fue debida a culpa suya, sino de la compañía que operó",
+    "el primer trayecto del viaje en representación de la demandada, lo que"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la no presentación (no show) del pasajero al embarque de los dos siguientes trayectos del viaje, no fue debida a culpa suya, sino de la compañía que operó el primer trayecto del viaje en representación de la demandada*…»",
+   "subtitulos": [
+    "Para el juez, si no se presentó a esos vuelos no fue por su culpa,",
+    "sino por la cancelación del primero.",
+    "Y responde Avianca, que fue quien le vendió el viaje."
+   ],
+   "locucion": "Para el juez, si no se presentó a esos vuelos no fue por su culpa, sino por la cancelación del primero. Y responde Avianca, que fue quien le vendió el viaje.",
+   "voz": "../../../../voz-sentencias/D51/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "madrid-barajas-noche_8292056.mp4",
+     "desde": 4,
+     "x": 16,
+     "y": 100,
+     "escala": 1.5,
+     "eq": "brightness=0.06:contrast=1.2"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Avianca tendrá que pagarle: seiscientos euros de compensación, mil trescientos cuatro euros del billete que tuvo que comprar para volver, y treinta y nueve euros de taxis. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D51/5.mp3",
+   "cabecera": "Lo que Avianca tendrá que pagarle",
+   "total": [
+    "En total:",
+    "1.943,22 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "1.304 €",
+     "d": "del billete que compró para volver",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "39,22 €",
+     "d": "de taxis",
+     "palabra": "taxis"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "cali-aerea_9415116.mp4",
+   "desde": 7,
+   "x": 58
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cancelan un vuelo y por eso no coges los siguientes,",
+    "la aerolínea no puede tratarte como si no te hubieras presentado.",
+    "Guarda las tarjetas de embarque. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan un vuelo y por eso no coges los siguientes, la aerolínea no puede tratarte como si no te hubieras presentado. Guarda las tarjetas de embarque. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D51/6.mp3",
+   "grande": "¿Te anulan la vuelta por un vuelo que te cancelaron? *Reclama*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 3.5, 4 y 7",
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "desde": 2,
+   "tam": 74,
+   "x": 53
+  }
+ ],
+ "portada_x": 58
+}

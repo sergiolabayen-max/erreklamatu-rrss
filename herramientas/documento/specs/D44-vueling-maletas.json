@@ -1,0 +1,173 @@
+{
+ "id": "D44-vueling-maletas",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D44.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 13 · 9 de febrero de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Cuatro viajeros, dos maletas *y tres días sin ellas*",
+  "La jueza indemniza *a los cuatro*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "1.272,61 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "copenhague-aerea.mp4",
+ "portada_desde": 6,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "4 viajeros y solo 2 maletas.",
+    "Vueling las entregó 3 días tarde.",
+    "Y la jueza indemnizó a los 4, no solo a quien las facturó."
+   ],
+   "locucion": "Cuatro viajeros y solo dos maletas. Vueling las entregó tres días tarde. Y la jueza indemnizó a los cuatro, no solo a quien las facturó.",
+   "voz": "../../../../voz-sentencias/D44/1.mp3",
+   "stock": "maletas-cinta-vertical_3626062.mp4",
+   "planos": [
+    {
+     "stock": "maletas-cinta-vertical_3626062.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+     "desde": 0,
+     "x": 64,
+     "eq": "brightness=0.04"
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "retraso de 3 días en la entrega del equipaje facturado consistente en 2 maletas para",
+    "cuatro viajeros. No cabe duda sobre la aplicabilidad del convenio invocado por la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… efectiva circunstancia de *retraso de 3 días en la entrega del equipaje facturado consistente en 2 maletas para cuatro viajeros.*»",
+   "subtitulos": [
+    "Una familia voló de Bilbo a Copenhague, con escala en Barcelona.",
+    "Sus 2 maletas llegaron 3 días después,",
+    "y tuvieron que comprar ropa y productos de aseo."
+   ],
+   "locucion": "Una familia voló de Bilbo a Copenhague, con escala en Barcelona. Sus dos maletas llegaron tres días después, y tuvieron que comprar ropa y productos de aseo.",
+   "voz": "../../../../voz-sentencias/D44/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "copenhague-aerea.mp4",
+   "planos": [
+    {
+     "stock": "copenhague-aerea.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 42
+    },
+    {
+     "stock": "manos-haciendo-maleta_8358758.mp4",
+     "desde": 2,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "CUARTO.- Viene considerando la jurisprudencia la suficiencia de la reclamación",
+    "efectuada como en el caso de autos mediante el PIR, habiéndose devuelto las"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Viene considerando la jurisprudencia la suficiencia de la reclamación efectuada como en el caso de autos mediante el PIR*…»",
+   "subtitulos": [
+    "Vueling ni siquiera se presentó al juicio.",
+    "La jueza dio por bueno el parte que hicieron en el aeropuerto,",
+    "y los tiques de lo que compraron."
+   ],
+   "locucion": "Vueling ni siquiera se presentó al juicio. La jueza dio por bueno el parte que hicieron en el aeropuerto, y los tiques de lo que compraron.",
+   "voz": "../../../../voz-sentencias/D44/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "zona-equipajes-mostradores_7387456.mp4",
+   "planos": [
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 4
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: quinientos cincuenta y dos euros de las compras, y ciento ochenta euros a cada uno de daño moral. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D44/4.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "1.272,61 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "552,61 €",
+     "d": "de ropa y aseo que tuvieron que comprar",
+     "palabra": "quinientos"
+    },
+    {
+     "t": "180 € a cada uno",
+     "d": "de daño moral",
+     "palabra": "ciento"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "copenhague-aerea.mp4",
+   "desde": 3,
+   "x": 42
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu maleta no llega, haz el parte antes de salir del aeropuerto,",
+    "y guarda los tiques de lo imprescindible que compres.",
+    "Tienes 2 años para reclamar."
+   ],
+   "locucion": "Si tu maleta no llega, haz el parte antes de salir del aeropuerto, y guarda los tiques de lo imprescindible que compres. Tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D44/5.mp3",
+   "grande": "¿Tu maleta no llega?|*Parte en el aeropuerto y guarda los tiques*",
+   "pequeno": "Con el Convenio de Montreal tienes 2 años.",
+   "norma": "Convenio de Montreal de 1999, arts. 19, 22 y 35",
+   "stock": "mujer-llamada-maleta-malas-noticias_9723846.mp4",
+   "desde": 2,
+   "tam": 66,
+   "x": 67
+  }
+ ],
+ "portada_x": 42
+}

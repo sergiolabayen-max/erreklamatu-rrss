@@ -1,0 +1,182 @@
+{
+ "id": "D55-vueling-bebe",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D55.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 10 de Bilbo · 17 de julio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling no quería pagar *al bebé que viajaba en el regazo*",
+  "Su billete costó 35,98 €: *la jueza le da 250 €*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.090,75 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "padre-bebe-capucha_5632108.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 3.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "El billete de su bebé costó 35,98 €.",
+    "Vueling decía que no le debía nada.",
+    "La jueza le da 250 €, como a los demás."
+   ],
+   "locucion": "El billete de su bebé costó treinta y cinco euros con noventa y ocho. Vueling decía que no le debía nada. La jueza le da doscientos cincuenta euros, como a los demás.",
+   "voz": "../../../../voz-sentencias/D55/1.mp3",
+   "stock": "bebe-portabebes-primer-plano_3036534.mp4",
+   "planos": [
+    {
+     "stock": "bebe-portabebes-primer-plano_3036534.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "madre-bebe-portabebes-aeropuerto_3036272.mp4",
+     "desde": 0,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "oposición, pues al momento del vuelo era menor de 2 años, según acredita",
+    "su documentación. Los viajeros menores de dos años no ocupan asiento,",
+    "sino que viajan en el regazo de sus padres, madres o acompañantes Al"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *al momento del vuelo era menor de 2 años* […] *Los viajeros menores de dos años no ocupan asiento, sino que viajan en el regazo de sus padres, madres o acompañantes*…»",
+   "subtitulos": [
+    "Una familia de 4 volaba de Sevilla a Bilbo. Vueling les canceló el vuelo",
+    "y los recolocó al día siguiente. Y dijo que el bebé, como era menor de 2 años,",
+    "no ocupaba asiento: viajaba en el regazo."
+   ],
+   "locucion": "Una familia de cuatro volaba de Sevilla a Bilbo. Vueling les canceló el vuelo y los recolocó al día siguiente. Y dijo que el bebé, como era menor de dos años, no ocupaba asiento: viajaba en el regazo.",
+   "voz": "../../../../voz-sentencias/D55/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "sevilla-plaza-espana-aerea_5944130.mp4",
+   "planos": [
+    {
+     "stock": "sevilla-plaza-espana-aerea_5944130.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 58
+    },
+    {
+     "stock": "madre-bebe-avion_3030775.mp4",
+     "desde": 0,
+     "x": 50,
+     "eq": "brightness=0.08:contrast=1.15"
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "no viajaba gratuitamente, sino con un billete de precio",
+    "reducido puesto a la venta por la demandada a disposición del público. En",
+    "concreto, el precio de su billete era de 35,98 euros según consta en el",
+    "documento nº 3 de la demanda. Por lo que sí que tiene derecho a"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el menor no viajaba gratuitamente, sino con un billete de precio reducido puesto a la venta por la demandada a disposición del público.* En concreto, el precio de su billete era de 35,98 euros […] *Por lo que sí que tiene derecho a compensación*»",
+   "subtitulos": [
+    "La jueza responde que el bebé no viajaba gratis, sino con un billete",
+    "de precio reducido que se vende a cualquiera.",
+    "Así que sí tiene derecho a compensación."
+   ],
+   "locucion": "La jueza responde que el bebé no viajaba gratis, sino con un billete de precio reducido que se vende a cualquiera. Así que sí tiene derecho a compensación.",
+   "voz": "../../../../voz-sentencias/D55/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "madre-bebe-juguetes-avion_4390045.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: doscientos cincuenta euros a cada uno de los cuatro, también al bebé, y noventa euros de la noche extra de alojamiento. Además, los intereses.",
+   "voz": "../../../../voz-sentencias/D55/4.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "1.090,75 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.000 €",
+     "d": "250 € a cada uno, también al bebé",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "90,75 €",
+     "d": "de la noche extra de alojamiento",
+     "palabra": "noventa"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
+   "desde": 1,
+   "x": 58
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu bebé tiene su propio billete, aunque sea muy barato,",
+    "también cuenta para la compensación.",
+    "Guarda la factura de su billete. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si tu bebé tiene su propio billete, aunque sea muy barato, también cuenta para la compensación. Guarda la factura de su billete. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D55/5.mp3",
+   "grande": "¿Tu bebé tiene billete propio? *También cuenta para la compensación*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 3.3 y 7",
+   "stock": "padre-bebe-capucha_5632108.mp4",
+   "desde": 0,
+   "tam": 66,
+   "x": 67
+  }
+ ],
+ "portada_x": 67
+}

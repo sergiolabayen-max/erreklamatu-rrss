@@ -29,10 +29,13 @@ CSS = f"""*{{box-sizing:border-box}} .e{{position:absolute;left:110px;width:860p
 # En TikTok la foto de perfil y los botones empiezan en x = 913, y = 504: cualquier renglón que baje de ahí tiene que acabar antes de 905. Se encoge solo.
 BOTONES = """<script>window.addEventListener('load',()=>{document.querySelectorAll('[data-bot]').forEach(el=>{
  let k=parseFloat(getComputedStyle(el).fontSize);const mal=()=>{const r=document.createRange();r.selectNodeContents(el);return [...r.getClientRects()].some(q=>q.bottom-k*.35>492&&q.right>905)};
- while(mal()&&k>40){k-=1;el.style.fontSize=k+'px'}})})</script>"""
+ while(mal()&&k>40){k-=1;el.style.fontSize=k+'px'}});
+ // titular de tres renglones: el velo baja con él, para que el verde se lea también sobre fondos claros
+ setTimeout(()=>{const b=Math.max(0,...[...document.querySelectorAll('.cab')].map(e=>e.getBoundingClientRect().bottom));if(b>505){const v=document.createElement('div');
+ v.style.cssText=`position:absolute;left:0;right:0;top:${b-330}px;height:530px;background:linear-gradient(rgba(0,24,60,0),rgba(0,24,60,.50) 38%,rgba(0,24,60,.50) 60%,rgba(0,24,60,.22) 80%,rgba(0,24,60,0))`;const h=document.querySelector('.cab');h.parentNode.insertBefore(v,h)}},60)})</script>"""
 
 def cab(pill, tit, tam=88, peq="", lim=660):
-    return f"""<div class="e" style="top:{TOP}px" data-max="{lim}"><span class="ep">{pill}</span>
+    return f"""<div class="e cab" style="top:{TOP}px" data-max="{lim}"><span class="ep">{pill}</span>
 <div class="et" style="font-size:{tam}px;margin-top:9px" data-bot>{tit.replace("|", "<br>")}</div>{f'<div data-bot style="margin-top:12px;font:600 40px/1.25 Poppins;text-shadow:0 2px 10px rgba({OSC},.8);text-wrap:balance">{html.escape(peq)}</div>' if peq else ''}</div>{BOTONES}"""
 
 def titular(doc, pill, tit, tam, peq="", extra=""): return doc(f'<div class="velo"></div>{cab(pill, tit, tam, peq)}{extra}', CSS)
@@ -78,11 +81,15 @@ def subtitulo(t, color="#fff"):
 
 def partir(f, tope=38):
     """Parte una frase larga en subtítulos de dos líneas a cuerpo completo (unos 38 caracteres), mejor tras una coma o antes de una conjunción."""
-    if len(f) <= tope or f.startswith("~"): return [f]
+    if f.startswith("~"): return [f]
+    import re
+    fr = re.split(r"(?<=[.?!…:])\s+(?=[¿¡A-ZÁÉÍÓÚÑ«])", f)                # una frase nueva empieza siempre en un subtítulo nuevo, salvo que quepan juntas
+    if len(fr) > 1 and len(f) > tope: return [x for q in fr for x in partir(q, tope)]
+    if len(f) <= tope: return [f]
     p = f.split(" "); n = -(-len(f) // tope); obj = len(f) / n; mejor = None
     for k in range(1, len(p)):
         a = " ".join(p[:k]); c = abs(len(a) - obj) - (8 if a[-1] in ",;:." else 0) - (4 if p[k].lower() in ("que", "y", "o", "pero", "porque", "para", "en", "de", "con", "sin", "a", "hasta", "mientras") else 0)
-        if p[k-1].lower() in ("de", "a", "el", "la", "los", "las", "un", "una", "en", "y", "o", "que", "con", "por", "para", "te", "se", "no", "tu", "su"): c += 8
+        if p[k-1].lower() in ("de", "a", "el", "la", "los", "las", "un", "una", "en", "y", "o", "que", "con", "por", "para", "te", "se", "no", "le", "les", "lo", "al", "del", "tu", "su", "sus", "ni", "si", "más", "muy", "uno", "cada", "sin", "han", "ha", "había", "tiene", "tienes", "tendrá"): c += 8
         if len(a) <= tope and (mejor is None or c < mejor[0]): mejor = (c, k)
     k = mejor[1]; return [" ".join(p[:k])] + partir(" ".join(p[k:]), tope)
 

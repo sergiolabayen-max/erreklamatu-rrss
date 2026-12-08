@@ -1,23 +1,22 @@
 {
  "id": "D23-airfrance-saigon",
- "diseno": "zonas",
+ "diseno": "escena",
  "categoria": "UN CASO REAL",
  "pdf": "sentencia-D23.pdf",
  "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 17 de mayo de 2025",
  "cita_etiqueta": "Texto literal de la sentencia",
  "portada_pie": "Caso real de ERREKLAMATU",
  "titulo": [
-  "Un retraso de dos horas en Saigón acabó en 19 horas al llegar a Bilbo",
+  "De dos horas de retraso en Saigón|*a 19 horas en Bilbo*",
   "Y Air France *ni se presentó* al juicio"
  ],
- "titulo_tam": 72,
+ "titulo_tam": 80,
  "portada_dato": [
   "4.800 €",
   "para 8 pasajeros: 600 € a cada uno"
  ],
  "portada_stock": "saigon-ho-chi-minh-aerea_3333951.mp4",
  "portada_desde": 3,
- "portada_foto_y": 50,
  "cierre": {
   "titulo": "¿Te ha pasado?",
   "texto": "Te ayudamos a reclamar a la aerolínea.",
@@ -40,18 +39,19 @@
     "La jueza le obliga a pagar 600 € a cada uno de estos 8 pasajeros."
    ],
    "locucion": "Un retraso de dos horas en Saigón acabó siendo de diecinueve horas al llegar a Bilbo. Air France ni siquiera se presentó al juicio. La jueza le obliga a pagar seiscientos euros a cada uno de estos ocho pasajeros.",
-   "voz": "../../../recursos/voces/airfrance-saigon/AS-1.mp3",
-   "modo": "lleno",
+   "voz": "../../../../voz-sentencias/D23/1.mp3",
    "stock": "saigon-ho-chi-minh-aerea_3333951.mp4",
    "planos": [
     {
      "stock": "saigon-ho-chi-minh-aerea_3333951.mp4",
      "desde": 1,
-     "dur": 6
+     "dur": 6,
+     "x": 47
     },
     {
      "stock": "panel-llegadas_3055336.mp4",
-     "desde": 2
+     "desde": 2,
+     "x": 58
     }
    ]
   },
@@ -74,10 +74,9 @@
     "y Air France los recolocó en otro vuelo, el 25 de marzo."
    ],
    "locucion": "Su vuelo de Saigón a París, el AF253, salió con dos horas y siete minutos de retraso. Perdieron la conexión a Bilbo, y Air France los recolocó en otro vuelo, el veinticinco de marzo.",
-   "voz": "../../../recursos/voces/airfrance-saigon/AS-2.mp3",
+   "voz": "../../../../voz-sentencias/D23/2.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "avion-despegando-frontal_3007629.mp4",
    "planos": [
     {
@@ -87,7 +86,8 @@
     },
     {
      "stock": "mano-reloj-macro_2362760.mp4",
-     "desde": 1
+     "desde": 1,
+     "x": 42
     }
    ]
   },
@@ -109,15 +109,15 @@
     "Con 3 horas o más, hay compensación."
    ],
    "locucion": "Y lo que cuenta no es el retraso del primer vuelo, sino la hora a la que llegas a tu destino final. Con tres horas o más, hay compensación.",
-   "voz": "../../../recursos/voces/airfrance-saigon/AS-3.mp3",
+   "voz": "../../../../voz-sentencias/D23/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "panel-llegadas_3055336.mp4",
    "planos": [
     {
      "stock": "panel-llegadas_3055336.mp4",
-     "desde": 10
+     "desde": 10,
+     "x": 58
     }
    ]
   },
@@ -125,7 +125,7 @@
    "tipo": "lista",
    "subtitulos": [],
    "locucion": "Esto es lo que Air France tendrá que pagarles: seiscientos euros a cada uno de los ocho pasajeros, más los intereses y las costas.",
-   "voz": "../../../recursos/voces/airfrance-saigon/AS-4.mp3",
+   "voz": "../../../../voz-sentencias/D23/4.mp3",
    "cabecera": "Lo que Air France tendrá que pagarles",
    "total": [
     "En total, para los 8:",
@@ -144,9 +144,9 @@
      "palabra": "intereses"
     }
    ],
-   "modo": "lleno",
    "stock": "avion-silueta-cielo-dorado_3035784.mp4",
-   "desde": 1
+   "desde": 1,
+   "x": 72
   },
   {
    "tipo": "consejo",
@@ -156,13 +156,15 @@
     "Guarda las tarjetas de embarque de todos los vuelos. Tienes 5 años para reclamar."
    ],
    "locucion": "Si un pequeño retraso te hace perder la conexión, no lo des por perdido: cuenta la llegada a tu destino final. Guarda las tarjetas de embarque de todos los vuelos. Tienes cinco años para reclamar.",
-   "voz": "../../../recursos/voces/airfrance-saigon/AS-5.mp3",
-   "grande": "¿Conexión perdida? *Cuenta la llegada al destino final*",
-   "pequeno": "Guarda las tarjetas de embarque de todos los vuelos. Tienes 5 años.",
+   "voz": "../../../../voz-sentencias/D23/5.mp3",
+   "grande": "¿Conexión perdida?|*Cuenta la llegada al destino final*",
+   "pequeno": "",
    "norma": "Reglamento (CE) 261/2004, art. 7 · TJUE, asuntos C-402/07 y C-581/10",
-   "modo": "marco",
    "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
-   "desde": 0
+   "desde": 0,
+   "tam": 74,
+   "x": 53
   }
- ]
+ ],
+ "portada_x": 47
 }

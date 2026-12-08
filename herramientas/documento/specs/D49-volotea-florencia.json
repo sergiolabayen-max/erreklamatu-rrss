@@ -1,0 +1,181 @@
+{
+ "id": "D49-volotea-florencia",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D49.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 3 de Bilbo · 12 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "*Un pájaro*|libró a Volotea de la compensación",
+  "Pero no del hotel *ni de las entradas al museo*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "845,13 €",
+  "para 5 pasajeros"
+ ],
+ "portada_stock": "florencia-duomo-aerea_860237.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 9 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un pájaro libró a Volotea de pagar la compensación",
+    "por cancelar un vuelo a Florencia.",
+    "Pero no del hotel ni de las entradas al museo que perdieron."
+   ],
+   "locucion": "Un pájaro libró a Volotea de pagar la compensación por cancelar un vuelo a Florencia. Pero no del hotel ni de las entradas al museo que perdieron.",
+   "voz": "../../../../voz-sentencias/D49/1.mp3",
+   "stock": "florencia-duomo-aerea_860237.mp4",
+   "planos": [
+    {
+     "stock": "florencia-duomo-aerea_860237.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "importe decompensación económica por la cancelación del vuelo Bilbao-",
+    "horas, llegando a su destino con más de 19 horas de retraso; (ii) los gastos de hotel,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la cancelación del vuelo Bilbao-Florencia* […] siendo reubicados en un vuelo previsto para el día […] *llegando a su destino con más de 19 horas de retraso*…»",
+   "subtitulos": [
+    "5 pasajeros iban de Bilbo a Florencia.",
+    "Volotea canceló el vuelo y los recolocó al día siguiente:",
+    "llegaron con más de 19 horas de retraso."
+   ],
+   "locucion": "Cinco pasajeros iban de Bilbo a Florencia. Volotea canceló el vuelo y los recolocó al día siguiente: llegaron con más de diecinueve horas de retraso.",
+   "voz": "../../../../voz-sentencias/D49/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 14,
+     "dur": 5,
+     "x": 58
+    },
+    {
+     "stock": "pareja-recepcion-hotel_2384284.mp4",
+     "desde": 2,
+     "x": 36
+    }
+   ],
+   "ocultar": [
+    "13",
+    "14",
+    "abril",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "impacto de un ave durante el balanceo de despegue de la aeronave en el vuelo",
+    "Florencia a Cagliari, procediendo a aplicar el procedimiento estándar ( documento"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… el capitán de la aeronave informa del *impacto de un ave durante el balanceo de despegue de la aeronave en el vuelo Florencia a Cagliari*…»",
+   "subtitulos": [
+    "El avión había sufrido el impacto de un ave en el vuelo anterior,",
+    "y hubo que revisarlo. Para la jueza, es una circunstancia extraordinaria:",
+    "no hay compensación."
+   ],
+   "locucion": "El avión había sufrido el impacto de un ave en el vuelo anterior, y hubo que revisarlo. Para la jueza, es una circunstancia extraordinaria: no hay compensación.",
+   "voz": "../../../../voz-sentencias/D49/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "avion-despegando-frontal_3007629.mp4",
+   "planos": [
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9,
+     "dur": 5
+    },
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Pero Volotea tendrá que pagarles ochocientos cuarenta y cinco euros: el hotel, la comida y los traslados, la noche de hotel que perdieron en Florencia y las entradas al museo. Además, los intereses.",
+   "voz": "../../../../voz-sentencias/D49/4.mp3",
+   "cabecera": "Lo que Volotea tendrá que pagarles",
+   "total": [
+    "En total, para los 5:",
+    "845,13 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "Hotel, comida y traslados",
+     "d": "de la noche de espera",
+     "palabra": "hotel"
+    },
+    {
+     "t": "La noche de hotel perdida",
+     "d": "y las entradas al museo",
+     "palabra": "museo"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "florencia-duomo-aerea_860237.mp4",
+   "desde": 6
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Aunque haya una circunstancia extraordinaria, la aerolínea te debe los gastos",
+    "de la espera, y a veces lo que pierdes en destino.",
+    "Guarda las reservas y los tiques. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Aunque haya una circunstancia extraordinaria, la aerolínea te debe los gastos de la espera, y a veces lo que pierdes en destino. Guarda las reservas y los tiques. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D49/5.mp3",
+   "grande": "¿Circunstancia extraordinaria? *Los gastos se reclaman igual*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 9 y 12",
+   "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+   "desde": 0,
+   "tam": 74,
+   "x": 67
+  }
+ ]
+}

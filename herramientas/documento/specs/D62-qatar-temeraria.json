@@ -1,0 +1,208 @@
+{
+ "id": "D62-qatar-temeraria",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D62.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 5 de Donostia · 19 de septiembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Qatar alegó *un pájaro que no probó* y una sentencia de otro caso",
+  "El juez la declara *temeraria*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "600 €",
+  "con declaración de temeridad"
+ ],
+ "portada_stock": "doha-skyline-atardecer.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Qatar dijo que un pájaro había chocado con el avión. No lo probó.",
+    "Y presentó una sentencia de otro caso, con otra aerolínea.",
+    "El juez la declara temeraria."
+   ],
+   "locucion": "Qatar dijo que un pájaro había chocado con el avión. No lo probó. Y presentó una sentencia de otro caso, con otra aerolínea. El juez la declara temeraria.",
+   "voz": "../../../../voz-sentencias/D62/1.mp3",
+   "stock": "avion-despegando-frontal_3007629.mp4",
+   "planos": [
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9,
+     "dur": 5
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "horas del consabido vuelo cuya distancia era igualmente mayor a los 3.500 kilómetros,",
+    "afirma, sin embargo, que el aquello habría tenido lugar como consecuencia de",
+    "circunstancia extraordinaria alguna como lo sería “como consecuencia del impacto de un"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el retraso superior a cuatro horas del consabido vuelo cuya distancia era igualmente mayor a los 3.500 kilómetros* […] *“como consecuencia del impacto de un ave contra el avión*…»",
+   "subtitulos": [
+    "Una pasajera llegó con más de 4 horas de retraso,",
+    "en un vuelo de más de 3.500 kilómetros.",
+    "Qatar alegó que fue por el impacto de un ave."
+   ],
+   "locucion": "Una pasajera llegó con más de cuatro horas de retraso, en un vuelo de más de tres mil quinientos kilómetros. Qatar alegó que fue por el impacto de un ave.",
+   "voz": "../../../../voz-sentencias/D62/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "doha-skyline-atardecer.mp4",
+   "planos": [
+    {
+     "stock": "doha-skyline-atardecer.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 53
+    },
+    {
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "entre partes tanto demandante como demandada (“TURKISH AIRWAYS”) de todo punto",
+    "distintas. Otro tanto ocurre con los hechos en la medida en que el transporte aéreo",
+    "fundamento de la reclamación tuvo lugar con posterioridad a la propia resolución, con lo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *entre partes tanto demandante como demandada (“TURKISH AIRWAYS”) de todo punto distintas. Otro tanto ocurre con los hechos*…»",
+   "subtitulos": [
+    "Y aportó una sentencia anterior, como si el asunto ya estuviera juzgado.",
+    "Pero era de otro caso: otras partes, otra aerolínea,",
+    "y anterior a este vuelo."
+   ],
+   "locucion": "Y aportó una sentencia anterior, como si el asunto ya estuviera juzgado. Pero era de otro caso: otras partes, otra aerolínea, y anterior a este vuelo.",
+   "voz": "../../../../voz-sentencias/D62/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "mano-papel-mesa-madera_5761375.mp4",
+     "desde": 2,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "mínimamente fidedigna del consabido “impacto” de ave alguna contra la aeronave de",
+    "En cualquier caso, y a la vista de lo endeble de la posición procesal asumida por",
+    "la parte demandada en el seno del presente procedimiento, y, señaladamente, lo aducido",
+    "acerca de la Sentencia Previa, entiendo igualmente necesario declarar su temeridad."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *en absoluto consta en autos acreditación siquiera mínimamente fidedigna del consabido “impacto” de ave alguna* […] *a la vista de lo endeble de la posición procesal* […] *entiendo igualmente necesario declarar su temeridad.*»",
+   "subtitulos": [
+    "Del pájaro, dice el juez, no hay ninguna prueba mínimamente fiable.",
+    "Y por lo endeble de su defensa,",
+    "declara la temeridad de Qatar."
+   ],
+   "locucion": "Del pájaro, dice el juez, no hay ninguna prueba mínimamente fiable. Y por lo endeble de su defensa, declara la temeridad de Qatar.",
+   "voz": "../../../../voz-sentencias/D62/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Qatar tendrá que pagarle: seiscientos euros de compensación, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D62/5.mp3",
+   "cabecera": "Lo que Qatar tendrá que pagarle",
+   "total": [
+    "En total:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas, con declaración de temeridad",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "doha-skyline-atardecer.mp4",
+   "desde": 6,
+   "x": 53
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si la aerolínea alega una circunstancia extraordinaria, tiene que probarla.",
+    "No basta con decirlo.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea alega una circunstancia extraordinaria, tiene que probarla. No basta con decirlo. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D62/6.mp3",
+   "grande": "¿Alegan una circunstancia extraordinaria?|*Tienen que probarla*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "desde": 1,
+   "tam": 66,
+   "x": 53
+  }
+ ],
+ "portada_x": 53
+}

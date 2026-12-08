@@ -1,0 +1,211 @@
+{
+ "id": "D80-vueling-tenerife",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D80.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 10 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "La niebla libró a Vueling|*de la compensación*",
+  "Pero no de pagar *1.473,79 €* de gastos"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "1.473,79 €",
+  "de gastos"
+ ],
+ "portada_stock": "tenerife-nubes-puerto-cruz_939505.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 8 y 9. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "La niebla libró a Vueling de pagar la compensación.",
+    "Pero no de pagar los gastos:",
+    "1.473 €."
+   ],
+   "locucion": "La niebla libró a Vueling de pagar la compensación. Pero no de pagar los gastos: mil cuatrocientos setenta y tres euros.",
+   "voz": "../../../../voz-sentencias/D80/1.mp3",
+   "stock": "pista-niebla-avion_3519707.mp4",
+   "planos": [
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 30,
+     "y": 100,
+     "escala": 1.5
+    },
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "demandantes, que el cierre de la pista en el aeropuerto de Tenerife del día",
+    "11 de febrero de 2024, fue una circunstancia ajena a la compañía que no",
+    "cancelados y que acredita la niebla densa fue la que provocó la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el cierre de la pista en el aeropuerto de Tenerife del día 11 de febrero de 2024, fue una circunstancia ajena a la compañía* […] *la niebla densa fue la que provocó la cancelación*…»",
+   "subtitulos": [
+    "9 pasajeros tenían un vuelo con Vueling, y se canceló.",
+    "La pista del aeropuerto de Tenerife",
+    "se cerró por niebla densa."
+   ],
+   "locucion": "Nueve pasajeros tenían un vuelo con Vueling, y se canceló. La pista del aeropuerto de Tenerife se cerró por niebla densa.",
+   "voz": "../../../../voz-sentencias/D80/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "tenerife-nubes-puerto-cruz_939505.mp4",
+   "planos": [
+    {
+     "stock": "tenerife-nubes-puerto-cruz_939505.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 10,
+     "x": 30,
+     "y": 100,
+     "escala": 1.5
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "compensación objetiva no exime a la compañía aérea demandada de la",
+    "obligación de indemnizar al pasajero de los gastos adicionales en los que"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la no procedencia de la compensación objetiva no exime a la compañía aérea demandada de la obligación de indemnizar al pasajero de los gastos adicionales*…»",
+   "subtitulos": [
+    "La jueza lo da por probado: no hay compensación.",
+    "Pero recuerda que eso no libra a la aerolínea",
+    "de pagar los gastos."
+   ],
+   "locucion": "La jueza lo da por probado: no hay compensación. Pero recuerda que eso no libra a la aerolínea de pagar los gastos.",
+   "voz": "../../../../voz-sentencias/D80/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "integridad de los gastos extraordinarios dado que tuvieron que ser",
+    "abonados independientemente que aceptaran el vuelo alternativo ofrecido",
+    "o no los pasjeros habida cuenta que ela no asunción del transporte"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *tuvieron que ser abonados independientemente que aceptaran el vuelo alternativo ofrecido o no los pasjeros*…»",
+   "subtitulos": [
+    "Y da igual que aceptaran o no",
+    "el vuelo alternativo:",
+    "los gastos se pagan igual."
+   ],
+   "locucion": "Y da igual que aceptaran o no el vuelo alternativo: los gastos se pagan igual.",
+   "voz": "../../../../voz-sentencias/D80/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 6,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: mil cuatrocientos setenta y tres euros con setenta y nueve de gastos, más los intereses. La compensación, no. Y cada parte paga sus costas.",
+   "voz": "../../../../voz-sentencias/D80/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total:",
+    "1.473,79 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.473,79 €",
+     "d": "de gastos",
+     "palabra": "mil cuatrocientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(la compensación, no; cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "tenerife-nubes-puerto-cruz_939505.mp4",
+   "desde": 8,
+   "x": 42
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Aunque la causa sea extraordinaria, la aerolínea tiene que pagar tus gastos.",
+    "Guarda todos los tickets.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Aunque la causa sea extraordinaria, la aerolínea tiene que pagar tus gastos. Guarda todos los tickets. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D80/6.mp3",
+   "grande": "¿Causa extraordinaria?|*Los gastos se pagan igual*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 9 · Código Civil, art. 1124",
+   "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 58
+  }
+ ],
+ "portada_x": 42
+}

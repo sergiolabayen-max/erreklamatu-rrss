@@ -1,0 +1,226 @@
+{
+ "id": "D54-aireuropa-bebe",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D54.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 1 · 1 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Air Europa no quería pagar *a un bebé que viajaba en brazos*",
+  "El juez le da *600 €*, igual que a su madre"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.200 €",
+  "para la madre y el bebé"
+ ],
+ "portada_stock": "madre-bebe-portabebes-aeropuerto_3036272.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 3.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Air Europa aceptó pagar a la madre,",
+    "pero no a su bebé, porque viajaba en sus brazos.",
+    "El juez le da al bebé 600 €, igual que a ella."
+   ],
+   "locucion": "Air Europa aceptó pagar a la madre, pero no a su bebé, porque viajaba en sus brazos. El juez le da al bebé seiscientos euros, igual que a ella.",
+   "voz": "../../../../voz-sentencias/D54/1.mp3",
+   "stock": "madre-bebe-avion_3030775.mp4",
+   "planos": [
+    {
+     "stock": "madre-bebe-avion_3030775.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 50,
+     "eq": "brightness=0.08:contrast=1.15"
+    },
+    {
+     "stock": "bebe-portabebes-primer-plano_3036534.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "cancelación de su vuelo por problemas técnicos, sin más explicación,",
+    "siendo reubicados en el vuelo UX7610 con salida desde el aeropuerto de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *fueron informados de la cancelación de su vuelo por problemas técnicos, sin más explicación, siendo reubicados en el vuelo UX7610*…»",
+   "subtitulos": [
+    "Una madre y su hijo, de menos de 2 años, volaban de Bilbo a Lima, con escala en Madrid.",
+    "Les cancelaron el vuelo por problemas técnicos,",
+    "y los recolocaron 9 días después."
+   ],
+   "locucion": "Una madre y su hijo, de menos de dos años, volaban de Bilbo a Lima, con escala en Madrid. Les cancelaron el vuelo por problemas técnicos, y los recolocaron nueve días después.",
+   "voz": "../../../../voz-sentencias/D54/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "lima-miraflores-aerea_0001.mp4",
+   "planos": [
+    {
+     "stock": "lima-miraflores-aerea_0001.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "x": 36
+    }
+   ],
+   "ocultar": [
+    "23",
+    "diciembre",
+    "2024",
+    "1",
+    "enero",
+    "2025",
+    "21:05",
+    "2"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "En concreto, la contestación a la demanda refiere que el menor pagó una",
+    "cantidad de 93,14 € por su vuelo, luego consta acreditado que no viajó",
+    "gratuitamente, como acredita el documento nº 2 de la contestación."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el menor pagó una cantidad de 93,14 € por su vuelo, luego consta acreditado que no viajó gratuitamente*…»",
+   "subtitulos": [
+    "El bebé no tenía asiento, pero pagó 93 € por su billete.",
+    "Para el juez, no viajó gratis,",
+    "y esa tarifa está al alcance de cualquiera."
+   ],
+   "locucion": "El bebé no tenía asiento, pero pagó noventa y tres euros por su billete. Para el juez, no viajó gratis, y esa tarifa está al alcance de cualquiera.",
+   "voz": "../../../../voz-sentencias/D54/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "madre-bebe-juguetes-avion_4390045.mp4",
+   "planos": [
+    {
+     "stock": "madre-bebe-juguetes-avion_4390045.mp4",
+     "desde": 1,
+     "dur": 5
+    },
+    {
+     "stock": "bebe-biberon-manos_6077255.mp4",
+     "desde": 2,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "del reglamento, que se refiere -por el contrario- a billetes que no se",
+    "encuentren a disposición del público, como son los billetes para empleados",
+    "de las aerolíneas y sus familiares."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *a billetes que no se encuentren a disposición del público, como son los billetes para empleados de las aerolíneas y sus familiares.*»",
+   "subtitulos": [
+    "El Reglamento deja fuera, por ejemplo,",
+    "los billetes para empleados de las aerolíneas y sus familias.",
+    "No el de un bebé que paga su tarifa."
+   ],
+   "locucion": "El Reglamento deja fuera, por ejemplo, los billetes para empleados de las aerolíneas y sus familias. No el de un bebé que paga su tarifa.",
+   "voz": "../../../../voz-sentencias/D54/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 53
+    },
+    {
+     "stock": "azafata-tierra-mostrador-pasaporte_2744579.mp4",
+     "desde": 4,
+     "x": 64
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Air Europa tendrá que pagarles: seiscientos euros a la madre y seiscientos euros al bebé, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D54/5.mp3",
+   "cabecera": "Lo que Air Europa tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "1.200 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "para la madre",
+     "palabra": "madre"
+    },
+    {
+     "t": "600 €",
+     "d": "para el bebé",
+     "palabra": "bebé"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
+   "desde": 1,
+   "x": 58
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu bebé viaja en tus brazos, pero con un billete pagado, aunque sea barato,",
+    "también puede tener derecho a compensación.",
+    "Guarda el billete. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si tu bebé viaja en tus brazos, pero con un billete pagado, aunque sea barato, también puede tener derecho a compensación. Guarda el billete. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D54/6.mp3",
+   "grande": "¿Tu bebé viaja en brazos con billete pagado?|*También puede cobrar*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 3.3 y 7",
+   "stock": "madre-bebe-portabebes-aeropuerto_3036272.mp4",
+   "desde": 0,
+   "tam": 66,
+   "x": 42
+  }
+ ],
+ "portada_x": 42
+}

@@ -1,0 +1,184 @@
+{
+ "id": "D52-plusultra-cartagena",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D52.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Tolosa, plaza n.º 3 · 16 de julio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "No las dejaron embarcar en la ida…|*ni en la vuelta*",
+  "Plus Ultra pagará *2.782 €* a dos pasajeras"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.782 €",
+  "para 2 pasajeras"
+ ],
+ "portada_stock": "cartagena-indias-aerea_5322093.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 4, 7 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "No las dejaron subir al avión en la ida.",
+    "Y en la vuelta, tampoco: porque no habían usado la ida.",
+    "Plus Ultra tendrá que pagarles 2.782 €."
+   ],
+   "locucion": "No las dejaron subir al avión en la ida. Y en la vuelta, tampoco: porque no habían usado la ida. Plus Ultra tendrá que pagarles dos mil setecientos ochenta y dos euros.",
+   "voz": "../../../../voz-sentencias/D52/1.mp3",
+   "stock": "azafata-tierra-mostrador-pasaporte_2744579.mp4",
+   "planos": [
+    {
+     "stock": "azafata-tierra-mostrador-pasaporte_2744579.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 64
+    },
+    {
+     "stock": "cartagena-indias-aerea_5322093.mp4",
+     "desde": 2,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Es decir, en dicho procedimiento lo que se reclama es la indemnización",
+    "que corresponde por la denegación de embarque del primer vuelo, el de",
+    "ida desde Madrid a Bogotá, mientras que en este el motivo de la",
+    "reclamación es la denegación de embarque del vuelo de vuelta, desde",
+    "Cartagena de Indias a Madrid."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *en dicho procedimiento lo que se reclama es la indemnización que corresponde por la denegación de embarque del primer vuelo, el de ida desde Madrid a Bogotá, mientras que en este el motivo de la reclamación es la denegación de embarque del vuelo de vuelta, desde Cartagena de Indias a Madrid.*»",
+   "subtitulos": [
+    "Dos pasajeras volaban de Madrid a Bogotá, y volvían desde Cartagena de Indias.",
+    "La ida se reclama en otro juicio.",
+    "Este es por la vuelta: tampoco las dejaron embarcar."
+   ],
+   "locucion": "Dos pasajeras volaban de Madrid a Bogotá, y volvían desde Cartagena de Indias. La ida se reclama en otro juicio. Este es por la vuelta: tampoco las dejaron embarcar.",
+   "voz": "../../../../voz-sentencias/D52/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "cartagena-indias-aerea_5322093.mp4",
+   "planos": [
+    {
+     "stock": "cartagena-indias-aerea_5322093.mp4",
+     "desde": 12,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 2,
+     "x": 64
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "cuenta que las demandantes tuvieron que adquirir en el momento un vuelo",
+    "para su retorno a España porque la aerolínea les denegó sin justificación el",
+    "embarque, no proponiendo ninguna otra alternativa de vuelo para las"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *las demandantes tuvieron que adquirir en el momento un vuelo para su retorno* […] *porque la aerolínea les denegó sin justificación el embarque, no proponiendo ninguna otra alternativa de vuelo para las mismas sin coste*…»",
+   "subtitulos": [
+    "El juez dice que la aerolínea les denegó el embarque sin justificación,",
+    "y que no les propuso ningún otro vuelo sin coste.",
+    "Tuvieron que comprar uno en el momento para volver."
+   ],
+   "locucion": "El juez dice que la aerolínea les denegó el embarque sin justificación, y que no les propuso ningún otro vuelo sin coste. Tuvieron que comprar uno en el momento para volver.",
+   "voz": "../../../../voz-sentencias/D52/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "planos": [
+    {
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 55
+    },
+    {
+     "stock": "mujer-tarjeta-portatil-pago_5074581.mp4",
+     "desde": 2,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Plus Ultra tendrá que pagarles: seiscientos euros a cada una de compensación, y setecientos noventa y un euros a cada una por el vuelo que tuvieron que comprar. Además, las costas.",
+   "voz": "../../../../voz-sentencias/D52/4.mp3",
+   "cabecera": "Lo que Plus Ultra tendrá que pagarles",
+   "total": [
+    "En total, para las 2:",
+    "2.782 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.200 €",
+     "d": "600 € a cada una de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "1.582 €",
+     "d": "791 € a cada una por el vuelo de vuelta",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "cartagena-indias-aerea_5322093.mp4",
+   "desde": 18,
+   "x": 36
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te niegan el embarque y no te ofrecen otro vuelo, el billete que compres",
+    "para volver también se reclama, además de la compensación.",
+    "Guarda la factura. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te niegan el embarque y no te ofrecen otro vuelo, el billete que compres para volver también se reclama, además de la compensación. Guarda la factura. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D52/5.mp3",
+   "grande": "¿Te niegan el embarque sin alternativa? *El billete que compres también se reclama*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 4, 7 y 12",
+   "stock": "manos-tarjeta-portatil_7457768.mp4",
+   "desde": 0,
+   "tam": 66,
+   "x": 77
+  }
+ ],
+ "portada_x": 36
+}

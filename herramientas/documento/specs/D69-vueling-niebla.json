@@ -1,0 +1,233 @@
+{
+ "id": "D69-vueling-niebla",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D69.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 22 de junio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling alegó niebla *con noticias de otro día*",
+  "La jueza: *2.365,57 €* para 3 pasajeros"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.365,57 €",
+  "para 3 pasajeros"
+ ],
+ "portada_stock": "pista-niebla-avion_3519707.mp4",
+ "portada_desde": 4,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Vueling alegó niebla.",
+    "Sus pruebas: un parte meteorológico sin respaldo oficial,",
+    "y noticias de otro día."
+   ],
+   "locucion": "Vueling alegó niebla. Sus pruebas: un parte meteorológico sin respaldo oficial, y noticias de otro día.",
+   "voz": "../../../../voz-sentencias/D69/1.mp3",
+   "stock": "pista-niebla-avion_3519707.mp4",
+   "planos": [
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 6,
+     "dur": 4,
+     "x": 30,
+     "y": 100,
+     "escala": 1.5
+    },
+    {
+     "stock": "mano-papel-mesa-madera_5761375.mp4",
+     "desde": 2,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "La parte demandada reconoce el incidente acepta la cancelación del vuelo",
+    "empero sostiene que no debe indemnizar a la demandante al tratarse de",
+    "una circunstancia extraordinaria prevista en el artículo 5.3 del Reglamento",
+    "y que entiende existió debido a densa niebla, circunstancia extraordinaria"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La parte demandada reconoce el incidente acepta la cancelación del vuelo* […] *y que entiende existió debido a densa niebla*…»",
+   "subtitulos": [
+    "3 pasajeros tenían un vuelo con Vueling,",
+    "y se canceló. Vueling dijo",
+    "que fue por una densa niebla."
+   ],
+   "locucion": "Tres pasajeros tenían un vuelo con Vueling, y se canceló. Vueling dijo que fue por una densa niebla.",
+   "voz": "../../../../voz-sentencias/D69/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 6,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 14,
+     "x": 30,
+     "y": 100,
+     "escala": 1.5
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "cancelado. En este sentido, no se estima como prueba suficiente el",
+    "certificado de METAR que se aporta, por cuanto que no viene refrendado",
+    "por ninguna documental emitida por un organismo público, como ENAIRE,",
+    "que acredite la afectación de este concreto vuelo Tampoco las notas de",
+    "prensa acreditan la niebla alegada el día 29 de diciembre tida vez que",
+    "hablan de una previsión y por otro lado del día 28 y no del 29 de dicembre."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *no se estima como prueba suficiente el certificado de METAR que se aporta, por cuanto que no viene refrendado por ninguna documental emitida por un organismo público, como ENAIRE* […] *hablan de una previsión y por otro lado del día 28 y no del 29*…»",
+   "subtitulos": [
+    "Para la jueza, el parte meteorológico que aportó no basta: no lo respalda",
+    "ningún organismo público, como Enaire. Y las noticias",
+    "hablaban de una previsión, y de otro día."
+   ],
+   "locucion": "Para la jueza, el parte meteorológico que aportó no basta: no lo respalda ningún organismo público, como Enaire. Y las noticias hablaban de una previsión, y de otro día.",
+   "voz": "../../../../voz-sentencias/D69/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 6,
+     "x": 16
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "Bus por valor de 18,02 euros, tren por importe de 330,23 euros, metro por",
+    "importe de 54,07 euros, hotel para dos noches por impoorte de 1016,66",
+    "euros, ropa por importe de 149,01 euros y y Manutención por importe de",
+    "Gastos todos ellos derivados de la cancelación sufrida y que deben ser",
+    "abonados a los actores como daños y perjuicios sufridos."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *Gastos todos ellos derivados de la cancelación sufrida y que deben ser abonados a los actores como daños y perjuicios sufridos.*»",
+   "subtitulos": [
+    "Así que tendrá que pagarles también todos sus gastos:",
+    "autobús, tren, metro, dos noches de hotel,",
+    "ropa y comidas."
+   ],
+   "locucion": "Así que tendrá que pagarles también todos sus gastos: autobús, tren, metro, dos noches de hotel, ropa y comidas.",
+   "voz": "../../../../voz-sentencias/D69/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pareja-recepcion-hotel_2384284.mp4",
+   "planos": [
+    {
+     "stock": "pareja-recepcion-hotel_2384284.mp4",
+     "desde": 0,
+     "dur": 3,
+     "x": 36
+    },
+    {
+     "stock": "manos-haciendo-maleta_8358758.mp4",
+     "desde": 0,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: doscientos cincuenta euros a cada uno de compensación, y mil seiscientos quince euros de gastos. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D69/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 3:",
+    "2.365,57 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "750 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "1.615,57 €",
+     "d": "de gastos: hotel, transporte, ropa y comidas",
+     "palabra": "mil seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "pista-niebla-avion_3519707.mp4",
+   "desde": 20,
+   "x": 30,
+   "y": 100,
+   "escala": 1.5
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Guarda los tickets de todo lo que pagues por una cancelación:",
+    "hotel, transporte, comida, ropa.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Guarda los tickets de todo lo que pagues por una cancelación: hotel, transporte, comida, ropa. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D69/6.mp3",
+   "grande": "¿Gastos por una cancelación? *Guarda todos los tickets*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "stock": "ticket-impresora_7668855.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 87
+  }
+ ],
+ "portada_x": 30,
+ "portada_y": 100,
+ "portada_escala": 1.5
+}

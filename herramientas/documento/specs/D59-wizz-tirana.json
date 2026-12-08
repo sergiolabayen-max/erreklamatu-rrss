@@ -1,0 +1,229 @@
+{
+ "id": "D59-wizz-tirana",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D59.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 10 · 8 de julio de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Wizz Air avisó del cambio de vuelo… *a un correo equivocado*",
+  "Pagará *2.111,15 €* a cuatro pasajeros"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.111,15 €",
+  "para 4 pasajeros"
+ ],
+ "portada_stock": "tirana-aerea_7455307.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Wizz Air dijo que había avisado del cambio de vuelo con tiempo.",
+    "Pero mandó el aviso a un correo",
+    "que no era el de la reserva."
+   ],
+   "locucion": "Wizz Air dijo que había avisado del cambio de vuelo con tiempo. Pero mandó el aviso a un correo que no era el de la reserva.",
+   "voz": "../../../../voz-sentencias/D59/1.mp3",
+   "stock": "mujer-portatil-correo-casa_1468692.mp4",
+   "planos": [
+    {
+     "stock": "mujer-portatil-correo-casa_1468692.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "tirana-aerea_7455307.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "Madrid Tirana con salida el 17 de abril de 2025 a las 22 horas. El 16 de",
+    "abril, al intentar hacer el checkin les informaron de que su vuleo había",
+    "sido cancelado y modificado para el 15 de abril sin previo aviso. Se"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *al intentar hacer el checkin les informaron de que su vuleo había sido cancelado y modificado* […] *sin previo aviso*.»",
+   "subtitulos": [
+    "4 pasajeros iban a volar de Madrid a Tirana. Al hacer el check-in, el día antes,",
+    "les dijeron que su vuelo se había adelantado 2 días,",
+    "sin previo aviso."
+   ],
+   "locucion": "Cuatro pasajeros iban a volar de Madrid a Tirana. Al hacer el check-in, el día antes, les dijeron que su vuelo se había adelantado dos días, sin previo aviso.",
+   "voz": "../../../../voz-sentencias/D59/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "planos": [
+    {
+     "stock": "hombre-billete-movil_8620745.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 0,
+     "x": 55
+    }
+   ],
+   "ocultar": [
+    "17",
+    "abril",
+    "2025",
+    "22",
+    "16",
+    "15"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "prueba aportada a a este respecto resulta insuficiente. Pues se aportan",
+    "cuyo titular desconocemos. Ya",
+    "que el correo electrónico que consta de la demandante en la reserva"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *Pues se aportan correos electrónicos remitidos a la dirección* […] *cuyo titular desconocemos.*»",
+   "subtitulos": [
+    "Wizz Air presentó los correos del aviso.",
+    "Pero se enviaron a una dirección cuyo titular, dice la jueza, desconocemos.",
+    "No era la de la reserva."
+   ],
+   "locucion": "Wizz Air presentó los correos del aviso. Pero se enviaron a una dirección cuyo titular, dice la jueza, desconocemos. No era la de la reserva.",
+   "voz": "../../../../voz-sentencias/D59/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-portatil-correo-casa_1468692.mp4",
+   "planos": [
+    {
+     "stock": "mujer-portatil-correo-casa_1468692.mp4",
+     "desde": 4,
+     "dur": 4,
+     "x": 70
+    },
+    {
+     "stock": "manos-tarjeta-portatil_7457768.mp4",
+     "desde": 2,
+     "x": 77
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "nº 4 de su contestación no acredita el pago de ninguna cantidad a los",
+    "demandantes ni a Booking. Se recoge un supuesto pago de 259,86 euros",
+    "cuya relación con los presentes"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *no acredita el pago de ninguna cantidad a los demandantes ni a Booking. Se recoge un supuesto pago de 259,86 euros* […] *cuya relación con los presentes autos se ignora.*»",
+   "subtitulos": [
+    "Y dijo que ya les había devuelto el dinero.",
+    "Pero su pantallazo recogía un pago a otra persona,",
+    "cuya relación con el caso se ignora."
+   ],
+   "locucion": "Y dijo que ya les había devuelto el dinero. Pero su pantallazo recogía un pago a otra persona, cuya relación con el caso se ignora.",
+   "voz": "../../../../voz-sentencias/D59/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ],
+   "ocultar": [
+    "27",
+    "abril",
+    "2025"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Wizz Air tendrá que pagarles: cuatrocientos euros a cada uno de los cuatro, y quinientos once euros de la reserva que no pudieron disfrutar. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D59/5.mp3",
+   "cabecera": "Lo que Wizz Air tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.111,15 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.600 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "511,15 €",
+     "d": "de la reserva que no pudieron disfrutar",
+     "palabra": "quinientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "tirana-aerea_7455307.mp4",
+   "desde": 8
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si la aerolínea dice que te avisó del cambio, tiene que probarlo.",
+    "Revisa el correo de tu reserva, y si no te llegó nada, reclama.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea dice que te avisó del cambio, tiene que probarlo. Revisa el correo de tu reserva, y si no te llegó nada, reclama. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D59/6.mp3",
+   "grande": "¿Dice que te avisó?|*Tiene que probarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7",
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "desde": 2,
+   "tam": 84,
+   "x": 70
+  }
+ ]
+}

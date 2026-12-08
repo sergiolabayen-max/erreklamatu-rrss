@@ -1,0 +1,216 @@
+{
+ "id": "D56-vueling-esquis",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D56.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Donostia · 13 de noviembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Sus esquís llegaron|*42 días tarde*",
+  "La jueza condena a Vueling: *1.830,12 €*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "1.830,12 €",
+  "para un pasajero"
+ ],
+ "portada_stock": "esquiador-zermatt-matterhorn_0001.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 17, 19 y 22. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling perdió sus esquís en un viaje a Zúrich.",
+    "Aparecieron 42 días después.",
+    "La jueza le da 1.830 €."
+   ],
+   "locucion": "Vueling perdió sus esquís en un viaje a Zúrich. Aparecieron cuarenta y dos días después. La jueza le da mil ochocientos treinta euros.",
+   "voz": "../../../../voz-sentencias/D56/1.mp3",
+   "stock": "esquiador-zermatt-matterhorn_0001.mp4",
+   "planos": [
+    {
+     "stock": "esquiador-zermatt-matterhorn_0001.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 58
+    },
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 0,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "demanda). Los esquís fueron entregados cuarenta y dos días después, el día 16 de",
+    "febrero de 2024. La parte actora alquiló nuevos esquís puesto que el motivo",
+    "principal del viaje fue la de esquiar. La cuantía del alquiler fue de 254,25 euros"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Los esquís fueron entregados cuarenta y dos días después* […] *La parte actora alquiló nuevos esquís puesto que el motivo principal del viaje fue la de esquiar.*»",
+   "subtitulos": [
+    "Volaba de Bilbo a Zúrich para esquiar.",
+    "Los esquís no llegaron con él: se los entregaron 42 días después.",
+    "Y tuvo que alquilar otros."
+   ],
+   "locucion": "Volaba de Bilbo a Zúrich para esquiar. Los esquís no llegaron con él: se los entregaron cuarenta y dos días después. Y tuvo que alquilar otros.",
+   "voz": "../../../../voz-sentencias/D56/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "esquis-soporte-pistas_372438.mp4",
+   "planos": [
+    {
+     "stock": "esquis-soporte-pistas_372438.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 25
+    },
+    {
+     "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+     "desde": 0,
+     "x": 64,
+     "eq": "brightness=0.04"
+    }
+   ],
+   "ocultar": [
+    "16",
+    "febrero",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "de la maleta resulta complicado y la mayoría de las veces de imposible prueba",
+    "directa, debiendo acudirse a datos periféricos de los que inferir la razonabilidad de",
+    "lo que se solicita."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la prueba del contenido de la maleta resulta complicado y la mayoría de las veces de imposible prueba directa, debiendo acudirse a datos periféricos de los que inferir la razonabilidad de lo que se solicita.*»",
+   "subtitulos": [
+    "Vueling ni siquiera se presentó al juicio. La jueza recuerda que el contenido",
+    "de una maleta casi nunca se puede probar directamente,",
+    "y que hay que acudir a datos periféricos."
+   ],
+   "locucion": "Vueling ni siquiera se presentó al juicio. La jueza recuerda que el contenido de una maleta casi nunca se puede probar directamente, y que hay que acudir a datos periféricos.",
+   "voz": "../../../../voz-sentencias/D56/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 2
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "actora se vio privada de dichos esquís durante más de un mes y además en la",
+    "temporada de invierno, momento en el que únicamente pueden ser utilizados. Es"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La parte actora se vio privada de dichos esquís durante más de un mes y además en la temporada de invierno, momento en el que únicamente pueden ser utilizados.*»",
+   "subtitulos": [
+    "Y aquí, se quedó sin sus esquís durante más de un mes,",
+    "en plena temporada de invierno,",
+    "el único momento en que se pueden usar."
+   ],
+   "locucion": "Y aquí, se quedó sin sus esquís durante más de un mes, en plena temporada de invierno, el único momento en que se pueden usar.",
+   "voz": "../../../../voz-sentencias/D56/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "esquiador-zermatt-matterhorn_0001.mp4",
+   "planos": [
+    {
+     "stock": "esquiador-zermatt-matterhorn_0001.mp4",
+     "desde": 6,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarle: doscientos cincuenta y cuatro euros del alquiler de los esquís, y mil quinientos setenta y cinco euros más por los daños y perjuicios. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D56/5.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarle",
+   "total": [
+    "En total:",
+    "1.830,12 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "254,25 €",
+     "d": "del alquiler de otros esquís",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "1.575,87 €",
+     "d": "por los daños y perjuicios",
+     "palabra": "quinientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "esquis-soporte-pistas_372438.mp4",
+   "desde": 6,
+   "x": 25
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu equipaje no llega, haz el parte en el aeropuerto, reclama por escrito",
+    "a la aerolínea y guarda las facturas de lo que alquiles o compres.",
+    "Con el Convenio de Montreal, tienes 2 años para reclamar."
+   ],
+   "locucion": "Si tu equipaje no llega, haz el parte en el aeropuerto, reclama por escrito a la aerolínea y guarda las facturas de lo que alquiles o compres. Con el Convenio de Montreal, tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D56/6.mp3",
+   "grande": "¿Tu equipaje no llega?|*Parte, reclamación por escrito y facturas*",
+   "pequeno": "Con el Convenio de Montreal, tienes 2 años para reclamar.",
+   "norma": "Convenio de Montreal de 1999, arts. 17, 19, 22 y 31",
+   "stock": "maletas-cinta-vertical_3626062.mp4",
+   "desde": 1,
+   "tam": 66
+  }
+ ],
+ "portada_x": 58
+}

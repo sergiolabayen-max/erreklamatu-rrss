@@ -405,11 +405,12 @@ def fondo(t, D, sal):
     cover = f"scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH}"
     if t.get("modo") in ("escena", "velado"):
         # la toma se encaja a 1080 x 1490 (x, y en % y «escala» opcional para acercar) y se prolonga por arriba con su reflejo
+        ss = float(ss); L = dur(src); ss = max(0, min(ss, L - D - 0.1)) if L > D + 0.1 else 0      # la toma no se repite a mitad de plano si da de sí
         h = VH - esc.IY; e = t.get("escala", 1); m = Path(str(sal)).with_suffix(".mask.png"); esc.mascara(m); zz = t.get("zoom", 0.05)
         pre = (f"[0:v]fps=30,scale={round(VW*e/2)*2}:{round(h*e/2)*2}:force_original_aspect_ratio=increase:flags=lanczos,crop={VW}:{h}:(iw-ow)*{t.get('x',50)/100}:(ih-oh)*{t.get('y',40)/100},"
                f"scale=w='trunc({VW}*(1+{zz}*t/{D})/2)*2':h=-2:eval=frame,crop={VW}:{h},setsar=1" + (f",eq={t['eq']}" if t.get("eq") else ""))
         pre += ",gblur=sigma=22[p];" if t["modo"] == "velado" else "[p];"
-        run("ffmpeg", "-v", "error", "-y", "-stream_loop", -1, "-ss", ss, "-i", src, "-loop", 1, "-i", m, "-t", D, "-filter_complex", pre + esc.filtro("[p]", "[1:v]"), "-map", "[v]", "-an", "-r", 30, "-c:v", "libx264", "-crf", 15, sal); return
+        run("ffmpeg", "-v", "error", "-y", "-stream_loop", -1, "-ss", ss, "-i", src, "-loop", 1, "-i", m, "-t", D, "-filter_complex", pre + esc.filtro("[p]", "[1:v]"), "-map", "[v]", "-an", "-r", 30, "-c:v", "libx264", "-preset", "ultrafast", "-crf", 9, sal); return
     if t.get("modo", "lleno") == "lleno":
         fl = f"[0:v]fps=30,{cover},scale=w='{VW}*(1+{z}*t/{D})':h=-1:eval=frame,crop={VW}:{VH},format=yuv420p[v]"
     else:
@@ -426,9 +427,13 @@ def fotogramas(nav, doc, D, carpeta):
     pg.evaluate("document.getAnimations().forEach(a=>a.pause())")
     carpeta.mkdir(exist_ok=True)
     for p in carpeta.iterdir(): p.unlink()
+    # solo se fotografían los fotogramas en los que algo se mueve; el resto son enlaces al anterior (8/12/2026: unas cinco veces más rápido, mismo resultado)
+    act = pg.evaluate("document.getAnimations().map(a=>{const t=a.effect.getComputedTiming();return [t.delay,t.endTime]})"); previa = None
     for i in range(int(round(D * 30))):
-        pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={i*1000/30})")
-        pg.screenshot(path=str(carpeta / f"{i:04d}.png"), omit_background=True)
+        ms = i * 1000 / 30; fo = carpeta / f"{i:04d}.png"
+        if previa is None or any(x - 40 <= ms <= y + 70 for x, y in act):
+            pg.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={ms})"); pg.screenshot(path=str(fo), omit_background=True); previa = fo
+        else: os.link(previa, fo)
     pg.close(); os.unlink(f.name)
 
 def video(spec, out, nav):
@@ -443,6 +448,9 @@ def video(spec, out, nav):
         a = f"{out}/voz/{n:02d}.wav"; va = dur(a) if os.path.exists(a) else 0
         D = round(PRE + va + comic.POST + float(t.get("extra", 0)), 3) if va else float(t.get("dur", 2.5))
         sal = tmp / f"f{n:02d}.mp4"
+        if t["tipo"] == "lista" and va:      # el total se queda a la vista al menos 2,2 s
+            lo = t.get("locucion", ""); ens = [max(0, va * lo.find(i["palabra"]) / len(lo) - 0.2) if i.get("palabra") and lo.find(i["palabra"]) >= 0 else i.get("en", 0) for i in t["items"]]
+            D = round(max(D, PRE + max(ens) + 3.25), 3)
         A = spec.get("diseno") == "amplio"; Z = A or spec.get("diseno") == "zonas"; E = spec.get("diseno", "escena") == "escena"
         if E: t["modo"] = "escena"
         if A and t["tipo"] in ("gancho", "consejo"): t.update(modo="marco", marco_y=AY, marco_h=AH)
@@ -488,13 +496,13 @@ def video(spec, out, nav):
                 nav.png(esc.portada(_zdoc, _cat(spec), e_tit(spec["titulo"][0]), spec.get("titulo_tam", 88), fimg, spec.get("portada_dato")) if E else a_gancho(spec, fimg) if A else z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
         k0 = 1 if t["tipo"] == "cierre" else 2
         for j, (sp, a0, a1) in enumerate(subs):
-            ins += ["-loop", 1, "-t", D, "-i", sp]
+            ins += ["-loop", 1, "-framerate", 3, "-t", D, "-i", sp]
             y = esc.BASE - 240 if E else (ASUB - 20) if A else (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
             fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
         fl.append(f"{cur}format=yuv420p[v]")
-        run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-t", D, "-r", 30, "-c:v", "libx264", "-crf", 18, sal)
+        run("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fl), "-map", "[v]", "-t", D, "-r", 30, "-c:v", "libx264", "-preset", "ultrafast", "-crf", 9, sal)
         segs.append((sal, a if va else None, D))
-        print("tramo", n, t["tipo"], f"{D:.2f}s")
+        print("tramo", n, t["tipo"], f"{D:.2f}s", __import__("time").strftime("%X"), flush=True)
     comic.mezclar_y_cerrar(spec, out, tmp, segs)
     if spec.get("diseno", "escena") == "escena":      # mismo volumen en todos los vídeos (-14 LUFS, el de las redes), medido en dos pasadas; 8/12/2026: salían entre -20 y -14
         for f in Path(out).glob(f"{spec['id']}-video*.mp4"): volumen(f)

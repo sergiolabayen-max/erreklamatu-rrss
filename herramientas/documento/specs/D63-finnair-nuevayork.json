@@ -1,0 +1,212 @@
+{
+ "id": "D63-finnair-nuevayork",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D63.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 28 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Finnair dijo que el vuelo cancelado|*era de Iberia*",
+  "La jueza: *600 € por pasajero*. Los gastos, no"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "3.600 €",
+  "para 6 pasajeros"
+ ],
+ "portada_stock": "nueva-york-manhattan-aerea.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Finnair dijo que el vuelo cancelado lo operaba Iberia. Los documentos decían lo contrario.",
+    "6 pasajeros cobran 3.600 €.",
+    "Pero no todos sus gastos."
+   ],
+   "locucion": "Finnair dijo que el vuelo cancelado lo operaba Iberia. Los documentos decían lo contrario. Seis pasajeros cobran tres mil seiscientos euros. Pero no todos sus gastos.",
+   "voz": "../../../../voz-sentencias/D63/1.mp3",
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "planos": [
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 2,
+     "dur": 5
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "La parte demandada reconoce el incidente acepta la cancelación del vuelo",
+    "pero solicita la desestimación de la demanda por cuanto alega que el vuelo",
+    "cancelado fue operado por IBERIA."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La parte demandada reconoce el incidente acepta la cancelación del vuelo pero solicita la desestimación de la demanda por cuanto alega que el vuelo cancelado fue operado por IBERIA.*»",
+   "subtitulos": [
+    "6 pasajeros tenían un vuelo de Madrid a Nueva York, y se canceló.",
+    "Finnair lo reconoció,",
+    "pero dijo que el vuelo lo operaba Iberia."
+   ],
+   "locucion": "Seis pasajeros tenían un vuelo de Madrid a Nueva York, y se canceló. Finnair lo reconoció, pero dijo que el vuelo lo operaba Iberia.",
+   "voz": "../../../../voz-sentencias/D63/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "madrid-barajas-noche_8292056.mp4",
+   "planos": [
+    {
+     "stock": "madrid-barajas-noche_8292056.mp4",
+     "desde": 4,
+     "dur": 5,
+     "x": 16,
+     "y": 100,
+     "escala": 1.5,
+     "eq": "brightness=0.06:contrast=1.2"
+    },
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 2,
+     "x": 64
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "vuelo que operaba Madrid-Nueva York AY5653 para el 09 de agosto de",
+    "2024 fue cancelado, por lo que ninguna duda cabe que el vuelo cancelado",
+    "fue operado por la demandada, y la parte demandante sufrió una"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el vuelo que operaba Madrid-Nueva York AY5653* […] *fue cancelado, por lo que ninguna duda cabe que el vuelo cancelado fue operado por la demandada*…»",
+   "subtitulos": [
+    "Para la jueza, la documentación demuestra que el vuelo cancelado lo operaba Finnair.",
+    "Y como eran más de 3.500 kilómetros,",
+    "600 € por pasajero."
+   ],
+   "locucion": "Para la jueza, la documentación demuestra que el vuelo cancelado lo operaba Finnair. Y como eran más de tres mil quinientos kilómetros, seiscientos euros por pasajero.",
+   "voz": "../../../../voz-sentencias/D63/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 8
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "Nueva York, no eran para ser disfrutados el día 9 de agosto, sino que eran",
+    "pases validos por 3 días desde el primer uso, documento número 3 de la",
+    "contestación, por lo que habiendo llegado el día 10 pudieron usarlos"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *no eran para ser disfrutados el día 9 de agosto, sino que eran pases validos por 3 días desde el primer uso* […] *habiendo llegado el día 10 pudieron usarlos*…»",
+   "subtitulos": [
+    "Los gastos, en cambio, no. Los bonos turísticos de Nueva York",
+    "valían 3 días desde el primer uso.",
+    "Llegaron al día siguiente, así que pudieron usarlos."
+   ],
+   "locucion": "Los gastos, en cambio, no. Los bonos turísticos de Nueva York valían tres días desde el primer uso. Llegaron al día siguiente, así que pudieron usarlos.",
+   "voz": "../../../../voz-sentencias/D63/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "planos": [
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 14,
+     "dur": 5
+    },
+    {
+     "stock": "mano-papel-mesa-madera_5761375.mp4",
+     "desde": 4,
+     "x": 42
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Finnair tendrá que pagarles: seiscientos euros a cada uno de los seis, más los intereses. Los gastos que reclamaban, no. Y cada parte paga sus costas.",
+   "voz": "../../../../voz-sentencias/D63/5.mp3",
+   "cabecera": "Lo que Finnair tendrá que pagarles",
+   "total": [
+    "En total, para los 6:",
+    "3.600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "3.600 €",
+     "d": "600 € a cada uno de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(los gastos, no; cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "desde": 4
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Los gastos se recuperan si pruebas que los pagaste y que los perdiste por culpa del vuelo.",
+    "Guarda facturas y justificantes de pago, no solo reservas.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Los gastos se recuperan si pruebas que los pagaste y que los perdiste por culpa del vuelo. Guarda facturas y justificantes de pago, no solo reservas. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D63/6.mp3",
+   "grande": "¿Gastos por el vuelo?|*Guarda los justificantes de pago*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7 · Código Civil, art. 1124",
+   "stock": "manos-tarjeta-portatil_7457768.mp4",
+   "desde": 0,
+   "tam": 74,
+   "x": 77
+  }
+ ]
+}

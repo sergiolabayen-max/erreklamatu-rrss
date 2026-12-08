@@ -1,0 +1,182 @@
+{
+ "id": "D39-qatar-srilanka",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D39.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 9 de Vitoria-Gasteiz · 4 de febrero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Atrapado en Doha, sin información,|*17 horas tarde*",
+  "Qatar no pudo probar *ninguna de sus excusas*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "723,44 €",
+  "para 1 pasajero"
+ ],
+ "portada_stock": "doha-skyline-atardecer.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un retraso de 2 horas en Sri Lanka le dejó atrapado en Doha, sin información.",
+    "Llegó a Madrid más de 17 horas tarde.",
+    "Y Qatar no pudo probar ninguna de sus excusas."
+   ],
+   "locucion": "Un retraso de dos horas en Sri Lanka le dejó atrapado en Doha, sin información. Llegó a Madrid más de diecisiete horas tarde. Y Qatar no pudo probar ninguna de sus excusas.",
+   "voz": "../../../../voz-sentencias/D39/1.mp3",
+   "stock": "sri-lanka-sigiriya-aerea.mp4",
+   "planos": [
+    {
+     "stock": "sri-lanka-sigiriya-aerea.mp4",
+     "desde": 14,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+     "desde": 0,
+     "x": 45
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "programado a las 14.30, siendo reubicado y llegando a Madrid con más de 17 horas",
+    "generado por el retraso, quedando atrapado en el aeropuerto de Doha, sin ninguna"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *siendo reubicado y llegando a Madrid con más de 17 horas de retraso* […] *quedando atrapado en el aeropuerto de Doha, sin ninguna explicación*…»",
+   "subtitulos": [
+    "Su vuelo de Sri Lanka a Doha salió con 2 horas y 7 minutos de retraso.",
+    "Perdió la conexión a Madrid, se quedó en Doha sin que nadie le explicara nada,",
+    "y perdió el hotel y el autobús a Gasteiz."
+   ],
+   "locucion": "Su vuelo de Sri Lanka a Doha salió con dos horas y siete minutos de retraso. Perdió la conexión a Madrid, se quedó en Doha sin que nadie le explicara nada, y perdió el hotel y el autobús a Gasteiz.",
+   "voz": "../../../../voz-sentencias/D39/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "doha-skyline-atardecer.mp4",
+   "planos": [
+    {
+     "stock": "doha-skyline-atardecer.mp4",
+     "desde": 8,
+     "dur": 5,
+     "x": 53
+    },
+    {
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+     "desde": 4,
+     "x": 67
+    }
+   ],
+   "ocultar": [
+    "4",
+    "julio",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "previsión y capacidad de decisión, pero no acredita ninguna, siendo una mera",
+    "alegación en el escrito de contestación carente de soporte probatorio, por lo que no"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *pero no acredita ninguna, siendo una mera alegación en el escrito de contestación carente de soporte probatorio*…»",
+   "subtitulos": [
+    "Qatar alegó problemas técnicos, de rotación y de tráfico aéreo.",
+    "Para la jueza, eran meras alegaciones, sin ninguna prueba."
+   ],
+   "locucion": "Qatar alegó problemas técnicos, de rotación y de tráfico aéreo. Para la jueza, eran meras alegaciones, sin ninguna prueba.",
+   "voz": "../../../../voz-sentencias/D39/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "torre-control-dia_1047153.mp4",
+   "planos": [
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 1
+    }
+   ],
+   "ocultar": [
+    "5",
+    "septiembre",
+    "2024"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Qatar tendrá que pagarle: seiscientos euros de daño moral y ciento veintitrés euros del hotel, el autobús y la tarjeta telefónica que tuvo que comprar. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D39/4.mp3",
+   "cabecera": "Lo que Qatar tendrá que pagarle",
+   "total": [
+    "En total:",
+    "723,44 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € de daño moral",
+     "d": "por el retraso y la falta de información",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "123,44 €",
+     "d": "del hotel, el autobús y la tarjeta telefónica",
+     "palabra": "ciento"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "doha-skyline-atardecer.mp4",
+   "desde": 0,
+   "x": 53
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si vuelas desde fuera de Europa con una aerolínea no europea,",
+    "también puedes reclamar, por el Convenio de Montreal.",
+    "Ojo: ahí tienes 2 años."
+   ],
+   "locucion": "Si vuelas desde fuera de Europa con una aerolínea no europea, también puedes reclamar, por el Convenio de Montreal. Ojo: ahí tienes dos años.",
+   "voz": "../../../../voz-sentencias/D39/5.mp3",
+   "grande": "¿Vuelo desde fuera de Europa? *También puedes reclamar*",
+   "pequeno": "Con el Convenio de Montreal tienes 2 años.",
+   "norma": "Convenio de Montreal de 1999, arts. 19 y 35",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "desde": 2,
+   "tam": 74,
+   "x": 55
+  }
+ ],
+ "portada_x": 53
+}

@@ -1,0 +1,169 @@
+{
+ "id": "D27-aireuropa-palma",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D27.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 15 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Air Europa culpó|*a la lluvia de Palma*",
+  "Pero el vuelo *salía de Bilbo*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "1.540,80 €",
+  "para 6 pasajeros"
+ ],
+ "portada_stock": "palma-catedral-aerea.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, art. 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Air Europa culpó a la lluvia de Palma",
+    "del retraso de un vuelo que salía de Bilbo.",
+    "La jueza no lo aceptó."
+   ],
+   "locucion": "Air Europa culpó a la lluvia de Palma del retraso de un vuelo que salía de Bilbo. La jueza no lo aceptó.",
+   "voz": "../../../../voz-sentencias/D27/1.mp3",
+   "stock": "palma-catedral-aerea.mp4",
+   "planos": [
+    {
+     "stock": "palma-catedral-aerea.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "pista-lluvia-ventana.mp4",
+     "desde": 0,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "concurrencia de circunstancias extraordinarias por una afectación del",
+    "aeropuerto de Palma de Mallorca, que hizo que la aeronave que debía"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… alegando la *concurrencia de circunstancias extraordinarias por una afectación del aeropuerto de Palma de Mallorca, que hizo que la aeronave que debía* operar el vuelo […] se retrasara…»",
+   "subtitulos": [
+    "6 pasajeros volaban de Bilbo a Madrid",
+    "y llegaron con más de 3 horas de retraso.",
+    "Air Europa lo reconoció, pero dijo que el avión",
+    "venía tarde de Palma por las intensas lluvias."
+   ],
+   "locucion": "Seis pasajeros volaban de Bilbo a Madrid y llegaron con más de tres horas de retraso. Air Europa lo reconoció, pero dijo que el avión venía tarde de Palma por las intensas lluvias.",
+   "voz": "../../../../voz-sentencias/D27/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pista-lluvia-ventana.mp4",
+   "planos": [
+    {
+     "stock": "pista-lluvia-ventana.mp4",
+     "desde": 4,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "lluvias, se puede considerar que esto responde a criterios organizativos de",
+    "la propia aerolínea demandada y no a circunstancias extraordinarias"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *se puede considerar que esto responde a criterios organizativos de la propia aerolínea demandada y no a circunstancias extraordinarias*…»",
+   "subtitulos": [
+    "Para la jueza, las lluvias eran en Palma, no en Bilbo,",
+    "y organizar los aviones es cosa de la aerolínea.",
+    "No probó una circunstancia extraordinaria que la libre."
+   ],
+   "locucion": "Para la jueza, las lluvias eran en Palma, no en Bilbo, y organizar los aviones es cosa de la aerolínea. No probó una circunstancia extraordinaria que la libre.",
+   "voz": "../../../../voz-sentencias/D27/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "aviones-rodando-pista_831579.mp4",
+   "planos": [
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 20,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Air Europa tendrá que pagarles: doscientos cincuenta euros a cada uno, cuarenta euros con ochenta de un desayuno que tuvieron que pagarse, y además los intereses.",
+   "voz": "../../../../voz-sentencias/D27/4.mp3",
+   "cabecera": "Lo que Air Europa tendrá que pagarles",
+   "total": [
+    "En total, para los 6:",
+    "1.540,80 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "250 € a cada uno",
+     "d": "de compensación por el retraso",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "40,80 €",
+     "d": "de un desayuno que tuvieron que pagarse",
+     "palabra": "cuarenta"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "avion-despegando-atardecer_3036567.mp4",
+   "desde": 0,
+   "x": 20
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si la aerolínea culpa a un problema de un vuelo anterior, no lo des por bueno:",
+    "tiene que probar que no pudo evitarlo.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea culpa a un problema de un vuelo anterior, no lo des por bueno: tiene que probar que no pudo evitarlo. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D27/5.mp3",
+   "grande": "¿Culpan a un vuelo anterior? *Tienen que probar que no pudo evitarse*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, art. 5.3",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "desde": 10,
+   "tam": 66,
+   "x": 55
+  }
+ ],
+ "portada_x": 36
+}

@@ -1,0 +1,164 @@
+{
+ "id": "D37-lufthansa-nuevayork",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D37.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 5 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "*Cuatro maletas perdidas* en Múnich camino de Nueva York",
+  "*60 € por día y por maleta*, sin pedir tiques"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.930 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "nueva-york-manhattan-aerea.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una familia voló a Nueva York y sus 4 maletas se quedaron en Múnich.",
+    "Una no apareció nunca.",
+    "La jueza les dio 60 € por cada día y cada maleta, sin pedirles tiques."
+   ],
+   "locucion": "Una familia voló a Nueva York y sus cuatro maletas se quedaron en Múnich. Una no apareció nunca. La jueza les dio sesenta euros por cada día y cada maleta, sin pedirles tiques.",
+   "voz": "../../../../voz-sentencias/D37/1.mp3",
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "planos": [
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 1,
+     "dur": 6
+    },
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 0,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "8 días después aparecieron dos de las maletas, una apareció 19 días después y la",
+    "última, perteneciente a",
+    "no apareció. Reclaman el importe de 480"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *8 días después aparecieron dos de las maletas, una apareció 19 días después y la última* […] *no apareció.*»",
+   "subtitulos": [
+    "Volaban de Bilbo a Nueva York con escala en Múnich.",
+    "Dos maletas aparecieron a los 8 días, otra a los 19,",
+    "y la cuarta nunca."
+   ],
+   "locucion": "Volaban de Bilbo a Nueva York con escala en Múnich. Dos maletas aparecieron a los ocho días, otra a los diecinueve, y la cuarta nunca.",
+   "voz": "../../../../voz-sentencias/D37/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "maletas-cinta-vertical_3626062.mp4",
+   "planos": [
+    {
+     "stock": "maletas-cinta-vertical_3626062.mp4",
+     "desde": 6
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "considero que el extravío del equipaje genera automáticamente un malestar que se",
+    "considera como un daño moral."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *considero que el extravío del equipaje genera automáticamente un malestar que se considera como un daño moral.*»",
+   "subtitulos": [
+    "Para la jueza, no hace falta probar gastos concretos:",
+    "quedarse lejos de casa sin tus cosas ya es un daño moral.",
+    "60 € por día y por maleta."
+   ],
+   "locucion": "Para la jueza, no hace falta probar gastos concretos: quedarse lejos de casa sin tus cosas ya es un daño moral. Sesenta euros por día y por maleta.",
+   "voz": "../../../../voz-sentencias/D37/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-llamada-maleta-malas-noticias_9723846.mp4",
+   "planos": [
+    {
+     "stock": "mujer-llamada-maleta-malas-noticias_9723846.mp4",
+     "desde": 8,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos ochenta euros por cada maleta de los niños, setecientos diez por la de la madre, descontado lo que ya había pagado, y mil doscientos sesenta por la que no apareció.",
+   "voz": "../../../../voz-sentencias/D37/4.mp3",
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.930 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "480 € por cada maleta de los niños",
+     "d": "8 días a 60 € por día",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "710 € por la de la madre",
+     "d": "descontados 430 € que ya había pagado",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "1.260 € por la que no apareció",
+     "d": "",
+     "palabra": "mil doscientos"
+    }
+   ],
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "desde": 14
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tus maletas no llegan, haz el parte en el aeropuerto",
+    "y reclama por escrito.",
+    "Ojo con el plazo: con el Convenio de Montreal tienes 2 años."
+   ],
+   "locucion": "Si tus maletas no llegan, haz el parte en el aeropuerto y reclama por escrito. Ojo con el plazo: con el Convenio de Montreal tienes dos años.",
+   "voz": "../../../../voz-sentencias/D37/5.mp3",
+   "grande": "¿Maletas que no llegan? *Parte y reclamación por escrito*",
+   "pequeno": "Con el Convenio de Montreal tienes 2 años.",
+   "norma": "Convenio de Montreal de 1999, arts. 17, 22, 31 y 35",
+   "stock": "zona-equipajes-mostradores_7387456.mp4",
+   "desde": 0,
+   "tam": 74
+  }
+ ]
+}

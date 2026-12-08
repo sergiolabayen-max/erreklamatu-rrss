@@ -1,0 +1,180 @@
+{
+ "id": "D45-wizz-viena",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D45.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 11 · 26 de enero de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Wizz Air les canceló|*la ida y la vuelta*",
+  "*Solo cobran la ida*: depende de cuándo avisó"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "2.343,12 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "viena-aerea.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Wizz Air le canceló a esta familia la ida y la vuelta.",
+    "Por la ida cobran. Por la vuelta, no.",
+    "La diferencia está en cuándo les avisó."
+   ],
+   "locucion": "Wizz Air le canceló a esta familia la ida y la vuelta. Por la ida cobran. Por la vuelta, no. La diferencia está en cuándo les avisó.",
+   "voz": "../../../../voz-sentencias/D45/1.mp3",
+   "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+   "planos": [
+    {
+     "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 87
+    },
+    {
+     "stock": "viena-aerea.mp4",
+     "desde": 0,
+     "x": 53
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "reserva que comprendía el vuelo W42986 Bilbao Viena del 18/04/2025 con llegada",
+    "a destino a las 12:25 y el W42985 Viena — Bilbao del día 28/04/2025 con llegada a"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… la reserva que comprendía *el vuelo W42986 Bilbao Viena* […] *y el W42985 Viena – Bilbao*…»",
+   "subtitulos": [
+    "Iban de Bilbo a Viena y volvían 10 días después.",
+    "Wizz Air canceló los 2 vuelos, y el alternativo que les ofrecía para la ida",
+    "llegaba con más de 4 horas de retraso."
+   ],
+   "locucion": "Iban de Bilbo a Viena y volvían diez días después. Wizz Air canceló los dos vuelos, y el alternativo que les ofrecía para la ida llegaba con más de cuatro horas de retraso.",
+   "voz": "../../../../voz-sentencias/D45/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "viena-aerea.mp4",
+   "planos": [
+    {
+     "stock": "viena-aerea.mp4",
+     "desde": 3,
+     "dur": 5,
+     "x": 53
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "catorce días, sino de entre 7 y 14 días, razón por la cual, en aplicación del art. 7",
+    "procede el reconocimiento de la compensación reglamentaria, puesto que no se"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *sino de entre 7 y 14 días, razón por la cual, en aplicación del art. 7 procede el reconocimiento de la compensación reglamentaria*…» «En relación al vuelo de regreso, *sí se cumple el plazo de antelación previsto en el reglamento*…»",
+   "subtitulos": [
+    "La ida se la cancelaron con entre 7 y 14 días de antelación,",
+    "y sin una alternativa que cumpliera el reglamento: hay compensación.",
+    "La vuelta, con más de 2 semanas: no la hay."
+   ],
+   "locucion": "La ida se la cancelaron con entre siete y catorce días de antelación, y sin una alternativa que cumpliera el reglamento: hay compensación. La vuelta, con más de dos semanas: no la hay.",
+   "voz": "../../../../voz-sentencias/D45/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 8,
+     "dur": 6,
+     "x": 42
+    },
+    {
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+     "desde": 10,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Wizz Air tendrá que pagarles: cuatrocientos euros a cada uno de los cuatro, y setecientos cuarenta y tres euros del precio de los billetes. Además, los intereses.",
+   "voz": "../../../../voz-sentencias/D45/4.mp3",
+   "cabecera": "Lo que Wizz Air tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.343,12 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "400 € a cada uno",
+     "d": "por la cancelación de la ida",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "743,12 €",
+     "d": "del precio de los billetes",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "viena-aerea.mp4",
+   "desde": 0,
+   "x": 53
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Ojo: los vuelos que compraron por su cuenta no se los pagaron,",
+    "porque no aceptaron las alternativas de Wizz Air.",
+    "Antes de comprar otro vuelo, consúltanos."
+   ],
+   "locucion": "Ojo: los vuelos que compraron por su cuenta no se los pagaron, porque no aceptaron las alternativas de Wizz Air. Antes de comprar otro vuelo, consúltanos.",
+   "voz": "../../../../voz-sentencias/D45/5.mp3",
+   "grande": "¿Te cancelan con antelación? *Consúltanos antes de comprar otro vuelo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 7 y 8",
+   "stock": "mostrador-facturacion-pasaporte_2744563.mp4",
+   "desde": 4,
+   "tam": 66,
+   "x": 47
+  }
+ ],
+ "portada_x": 53
+}

@@ -1,0 +1,218 @@
+{
+ "id": "D79-tap-lisboa",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D79.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, plaza n.º 10 · 16 de julio de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "TAP dijo que|*ofreció otro vuelo*",
+  "Sus papeles, *llenos de siglas*, no lo prueban"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "1.516,49 €",
+  "para 5 pasajeros"
+ ],
+ "portada_stock": "lisboa-puente-25-abril_2892815.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "TAP dijo que le había ofrecido otro vuelo.",
+    "Su prueba: documentos internos llenos de siglas.",
+    "No convencen a la jueza."
+   ],
+   "locucion": "TAP dijo que le había ofrecido otro vuelo. Su prueba: documentos internos llenos de siglas. No convencen a la jueza.",
+   "voz": "../../../../voz-sentencias/D79/1.mp3",
+   "stock": "mano-papel-mesa-madera_5761375.mp4",
+   "planos": [
+    {
+     "stock": "mano-papel-mesa-madera_5761375.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "S.A. escrito de contestación a la demanda. Se allanaba a la compensación",
+    "objetiva de 1.250 euros. Se oponía a la indemnización solicictada por Dña."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *Se allanaba a la compensación objetiva de 1.250 euros.*»",
+   "subtitulos": [
+    "5 pasajeros tenían un vuelo de Lisboa a Bilbo, y TAP lo canceló sin previo aviso.",
+    "TAP aceptó pagar",
+    "la compensación."
+   ],
+   "locucion": "Cinco pasajeros tenían un vuelo de Lisboa a Bilbo, y TAP lo canceló sin previo aviso. TAP aceptó pagar la compensación.",
+   "voz": "../../../../voz-sentencias/D79/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "lisboa-puente-25-abril_2892815.mp4",
+   "planos": [
+    {
+     "stock": "lisboa-puente-25-abril_2892815.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 30
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 6,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "La demandada se opone alegando que ya ofreción un vuelo",
+    "alternativo a la demandante que esta rechazó. No obstante, no acredita",
+    "dicho ofrecimiento. No se prueba que se comunicase (verbalmente o por"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La demandada se opone alegando que ya ofreción un vuelo alternativo a la demandante que esta rechazó. No obstante, no acredita dicho ofrecimiento.*»",
+   "subtitulos": [
+    "Una de las pasajeras se compró un billete con otra aerolínea.",
+    "TAP dijo que le había ofrecido otro vuelo,",
+    "y que ella lo rechazó."
+   ],
+   "locucion": "Una de las pasajeras se compró un billete con otra aerolínea. TAP dijo que le había ofrecido otro vuelo, y que ella lo rechazó.",
+   "voz": "../../../../voz-sentencias/D79/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-portatil-correo-casa_1468692.mp4",
+   "planos": [
+    {
+     "stock": "mujer-portatil-correo-casa_1468692.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "viajera-movil-tarjeta-embarque_3253591.mp4",
+     "desde": 1,
+     "x": 77
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "reserva, plagado de siglas dificilmente interpretables, en el que no se",
+    "demuestra el envió de ningún tipo de comunicación o propuesta a la",
+    "actora."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *plagado de siglas dificilmente interpretables, en el que no se demuestra el envió de ningún tipo de comunicación o propuesta a la actora.*»",
+   "subtitulos": [
+    "Para la jueza, la documentación interna de TAP, llena de siglas,",
+    "no demuestra que le enviara ninguna propuesta.",
+    "Así que tiene que pagarle el billete."
+   ],
+   "locucion": "Para la jueza, la documentación interna de TAP, llena de siglas, no demuestra que le enviara ninguna propuesta. Así que tiene que pagarle el billete.",
+   "voz": "../../../../voz-sentencias/D79/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que TAP tendrá que pagar: doscientos cincuenta euros a cada uno de los cinco, y doscientos sesenta y seis euros con cuarenta y nueve del billete. Además, los intereses y las costas. La comida, no.",
+   "voz": "../../../../voz-sentencias/D79/5.mp3",
+   "cabecera": "Lo que TAP tendrá que pagar",
+   "total": [
+    "En total, para los 5:",
+    "1.516,49 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.250 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos cincuenta"
+    },
+    {
+     "t": "266,49 €",
+     "d": "el billete que compró una de ellas",
+     "palabra": "doscientos sesenta"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas (la comida, no)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "lisboa-puente-25-abril_2892815.mp4",
+   "desde": 6,
+   "x": 30
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si la aerolínea dice que te ofreció una alternativa, tiene que probarlo.",
+    "Guarda todos los correos y mensajes.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea dice que te ofreció una alternativa, tiene que probarlo. Guarda todos los correos y mensajes. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D79/6.mp3",
+   "grande": "¿Dicen que te ofrecieron otro vuelo?|*Tienen que probarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 7 y 8",
+   "stock": "viajera-movil-tarjeta-embarque_3253591.mp4",
+   "desde": 3,
+   "tam": 74,
+   "x": 77
+  }
+ ],
+ "portada_x": 30
+}

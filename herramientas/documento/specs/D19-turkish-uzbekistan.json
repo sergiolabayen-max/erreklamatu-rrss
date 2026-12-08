@@ -1,23 +1,22 @@
 {
  "id": "D19-turkish-uzbekistan",
- "diseno": "zonas",
+ "diseno": "escena",
  "categoria": "UN CASO REAL",
  "pdf": "sentencia-D19.pdf",
  "rotulo": "Sentencia de la Sección de lo Mercantil del Tribunal de Instancia de Bilbo · 9 de julio de 2026",
  "cita_etiqueta": "Texto literal de la sentencia",
  "portada_pie": "Caso real de ERREKLAMATU",
  "titulo": [
-  "El reglamento europeo no se aplicaba a su vuelo desde Uzbekistán… y aun así ganaron",
+  "El reglamento europeo no se aplicaba…|*y aun así ganaron*",
   "Turkish tendrá que pagarles *600 € a cada uno*"
  ],
- "titulo_tam": 72,
+ "titulo_tam": 80,
  "portada_dato": [
   "15.600 €",
   "para los 26 pasajeros, con intereses"
  ],
  "portada_stock": "grupo-esperando-cenital_8190669.mp4",
  "portada_desde": 2,
- "portada_foto_y": 50,
  "tramos": [
   {
    "tipo": "gancho",
@@ -28,8 +27,7 @@
     "El juez obliga a la aerolínea a pagarles 15.600 €."
    ],
    "locucion": "Veintiséis pasajeros volvían de Uzbekistán a Bilbo con Turkish. Perdieron la conexión en Estambul y llegaron con más de veinte horas de retraso. El juez obliga a la aerolínea a pagarles quince mil seiscientos euros.",
-   "voz": "../../../recursos/voces/turkish-uzbekistan/TU-1.mp3",
-   "modo": "lleno",
+   "voz": "../../../../voz-sentencias/D19/1.mp3",
    "stock": "estambul-aeropuerto-interior_3794598.mp4",
    "planos": [
     {
@@ -39,7 +37,8 @@
     },
     {
      "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
-     "desde": 1
+     "desde": 1,
+     "x": 87
     }
    ]
   },
@@ -61,16 +60,16 @@
     "Y como referencia, toma los 600 € que fija el reglamento."
    ],
    "locucion": "El reglamento europeo no se aplicaba a su vuelo. Aun así, para el juez, este retraso también se paga. Y como referencia, toma los seiscientos euros que fija el reglamento.",
-   "voz": "../../../recursos/voces/turkish-uzbekistan/TU-2.mp3",
+   "voz": "../../../../voz-sentencias/D19/2.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "siluetas-terminal-espera_10349502.mp4",
    "planos": [
     {
      "stock": "siluetas-terminal-espera_10349502.mp4",
      "desde": 1,
-     "dur": 5
+     "dur": 5,
+     "x": 47
     },
     {
      "stock": "grupo-esperando-cenital_8190669.mp4",
@@ -95,15 +94,15 @@
     "ni para la conexión perdida ni para la recolocación de los pasajeros."
    ],
    "locucion": "¿Por qué? Porque Turkish no justificó ninguna causa extraordinaria, ni para la conexión perdida ni para la recolocación de los pasajeros.",
-   "voz": "../../../recursos/voces/turkish-uzbekistan/TU-3.mp3",
+   "voz": "../../../../voz-sentencias/D19/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "modo": "lleno",
    "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
    "planos": [
     {
      "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
-     "desde": 1
+     "desde": 1,
+     "x": 36
     }
    ]
   },
@@ -111,7 +110,7 @@
    "tipo": "lista",
    "subtitulos": [],
    "locucion": "Esto es lo que Turkish tendrá que pagarles: seiscientos euros a cada uno de los veintiséis pasajeros, con sus intereses.",
-   "voz": "../../../recursos/voces/turkish-uzbekistan/TU-4.mp3",
+   "voz": "../../../../voz-sentencias/D19/4.mp3",
    "cabecera": "Lo que Turkish tendrá que pagarles",
    "total": [
     "En total, para los 26:",
@@ -130,9 +129,9 @@
      "palabra": "intereses"
     }
    ],
-   "modo": "lleno",
    "stock": "avion-silueta-cielo-dorado_3035784.mp4",
-   "desde": 1
+   "desde": 1,
+   "x": 72
   },
   {
    "tipo": "consejo",
@@ -142,13 +141,14 @@
     "Pregúntanos si puedes reclamar."
    ],
    "locucion": "¿Vuelas desde fuera de Europa con una aerolínea que no es europea? Si llegas con un gran retraso, no lo des por perdido. Pregúntanos si puedes reclamar.",
-   "voz": "../../../recursos/voces/turkish-uzbekistan/TU-5.mp3",
-   "grande": "¿Vuelo desde fuera de Europa? *No lo des por perdido*",
-   "pequeno": "Aunque no se aplique el reglamento europeo, un gran retraso también puede indemnizarse.",
+   "voz": "../../../../voz-sentencias/D19/5.mp3",
+   "grande": "¿Vuelo desde fuera de Europa?|*No lo des por perdido*",
+   "pequeno": "",
    "norma": "Convenio de Montreal, art. 19",
-   "modo": "marco",
    "stock": "hombre-panel-vuelos-movil_10225897.mp4",
-   "desde": 1
+   "desde": 1,
+   "tam": 74,
+   "x": 67
   }
  ],
  "cierre": {

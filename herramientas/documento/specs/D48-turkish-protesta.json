@@ -1,0 +1,179 @@
+{
+ "id": "D48-turkish-protesta",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D48.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 5 de Donostia · 14 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Reclamaban 720 € por su maleta|*y cobraron 50,98 €*",
+  "Les faltó *la protesta por escrito en 21 días*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "50,98 €",
+  "de 720 € reclamados"
+ ],
+ "portada_stock": "maletas-cinta-vertical_3626062.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, art. 31. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Reclamaban 720 € por el retraso de su equipaje.",
+    "El juez solo les dio 50,98 €,",
+    "lo que la propia aerolínea aceptó pagar. ¿Por qué?"
+   ],
+   "locucion": "Reclamaban setecientos veinte euros por el retraso de su equipaje. El juez solo les dio cincuenta euros con noventa y ocho, lo que la propia aerolínea aceptó pagar. ¿Por qué?",
+   "voz": "../../../../voz-sentencias/D48/1.mp3",
+   "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+   "planos": [
+    {
+     "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+     "desde": 0,
+     "x": 64,
+     "eq": "brightness=0.04"
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Convenio, “[e]n caso de retraso, la protesta deberá hacerla a más tardar dentro de veintiún",
+    "días, a partir de la fecha en que el equipaje o la carga hayan sido puestos a su"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*En caso de retraso, la protesta deberá hacerla a más tardar dentro de veintiún días, a partir de la fecha en que el equipaje o la carga hayan sido puestos a su disposición.*»",
+   "subtitulos": [
+    "Con el Convenio de Montreal, si tu maleta llega tarde,",
+    "tienes que protestar por escrito ante la aerolínea",
+    "en un plazo de 21 días desde que te la entregan."
+   ],
+   "locucion": "Con el Convenio de Montreal, si tu maleta llega tarde, tienes que protestar por escrito ante la aerolínea en un plazo de veintiún días desde que te la entregan.",
+   "voz": "../../../../voz-sentencias/D48/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 4,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Admitir lo contrario equivaldría a confundir el consabido “parte”, eventualmente",
+    "recibido de tercera entidad alguna que se ocupare del “handling”, esto es manejo o"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Admitir lo contrario equivaldría a confundir el consabido “parte”, eventualmente recibido de tercera entidad alguna que se ocupare del “handling”*…»",
+   "subtitulos": [
+    "Para el juez, el parte que se hizo en el aeropuerto,",
+    "ante la empresa que maneja los equipajes,",
+    "no es una protesta dirigida a la aerolínea. Y no había ninguna otra."
+   ],
+   "locucion": "Para el juez, el parte que se hizo en el aeropuerto, ante la empresa que maneja los equipajes, no es una protesta dirigida a la aerolínea. Y no había ninguna otra.",
+   "voz": "../../../../voz-sentencias/D48/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "equipaje-cargando-bodega_3547467.mp4",
+   "planos": [
+    {
+     "stock": "equipaje-cargando-bodega_3547467.mp4",
+     "desde": 1,
+     "dur": 6,
+     "x": 42
+    },
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 6
+    }
+   ],
+   "ocultar": [
+    "16",
+    "noviembre",
+    "2023"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Turkish tendrá que pagarles: cincuenta euros con noventa y ocho, lo que ella misma aceptó, más los intereses. Cada parte paga sus costas.",
+   "voz": "../../../../voz-sentencias/D48/4.mp3",
+   "cabecera": "Lo que Turkish tendrá que pagarles",
+   "total": [
+    "En total:",
+    "50,98 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "50,98 €",
+     "d": "lo que la propia aerolínea aceptó",
+     "palabra": "cincuenta"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "cinta-equipajes-vacia_7283089.mp4",
+   "desde": 0,
+   "x": 36
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu maleta llega tarde, no te quedes solo con el parte del aeropuerto:",
+    "reclama por escrito a la aerolínea en 21 días.",
+    "Y si dudas, consúltanos antes de que pase el plazo."
+   ],
+   "locucion": "Si tu maleta llega tarde, no te quedes solo con el parte del aeropuerto: reclama por escrito a la aerolínea en veintiún días. Y si dudas, consúltanos antes de que pase el plazo.",
+   "voz": "../../../../voz-sentencias/D48/5.mp3",
+   "grande": "¿Maleta con retraso?|*Reclamación por escrito a la aerolínea en 21 días*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal de 1999, art. 31",
+   "stock": "hombre-llamada-maleta-hotel_9724030.mp4",
+   "desde": 3,
+   "tam": 66,
+   "x": 67
+  }
+ ]
+}

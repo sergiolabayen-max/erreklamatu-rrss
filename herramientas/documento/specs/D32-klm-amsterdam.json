@@ -1,0 +1,168 @@
+{
+ "id": "D32-klm-amsterdam",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D32.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 9 de Bilbo · 2 de julio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Un menor, dos noches en Ámsterdam *y nadie le explicó nada*",
+  "La nieve libró a KLM de la compensación, *pero no de todo*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "576,09 €",
+  "400 € de ellos, por daño moral"
+ ],
+ "portada_stock": "amsterdam-nieve-canal.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 9 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un menor que volaba a Estados Unidos perdió la conexión en Ámsterdam",
+    "y tuvo que pasar allí dos noches.",
+    "La nieve libró a KLM de la compensación.",
+    "Pero no de todo."
+   ],
+   "locucion": "Un menor que volaba a Estados Unidos perdió la conexión en Ámsterdam y tuvo que pasar allí dos noches. La nieve libró a KLM de la compensación. Pero no de todo.",
+   "voz": "../../../../voz-sentencias/D32/1.mp3",
+   "stock": "amsterdam-nieve-canal.mp4",
+   "planos": [
+    {
+     "stock": "amsterdam-nieve-canal.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 6,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "los vuelos que tenían que aterrizar en el aeropuerto de Amsterdam donde se",
+    "observa que en su gran mayoría fueron retrasados o cancelados (doc. 5 de la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *los vuelos que tenían que aterrizar en el aeropuerto de Amsterdam* […] *en su gran mayoría fueron retrasados o cancelados*…»",
+   "subtitulos": [
+    "Su vuelo salió de Bilbo con más de 3 horas de retraso.",
+    "KLM demostró que nevaba y que casi todos los vuelos de Ámsterdam",
+    "se retrasaron o se cancelaron. Por eso, no hay compensación."
+   ],
+   "locucion": "Su vuelo salió de Bilbo con más de tres horas de retraso. KLM demostró que nevaba y que casi todos los vuelos de Ámsterdam se retrasaron o se cancelaron. Por eso, no hay compensación.",
+   "voz": "../../../../voz-sentencias/D32/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "deshielo-ala-avion_768192.mp4",
+   "planos": [
+    {
+     "stock": "deshielo-ala-avion_768192.mp4",
+     "desde": 9,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "proporcionara ninguna información en relación con las causas del retraso del vuelo",
+    "y que procedió a reubicarle en un vuelo que le obligó a pasar dos noches en"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… no consta que la demandada les *proporcionara ninguna información en relación con las causas del retraso del vuelo y que procedió a reubicarle en un vuelo que le obligó a pasar dos noches en* Amsterdam.»",
+   "subtitulos": [
+    "Pero la jueza le reprocha otra cosa: nadie le informó de nada,",
+    "y la solución que le dieron fue un vuelo dos días después.",
+    "Por eso le concede 400 € de daño moral."
+   ],
+   "locucion": "Pero la jueza le reprocha otra cosa: nadie le informó de nada, y la solución que le dieron fue un vuelo dos días después. Por eso le concede cuatrocientos euros de daño moral.",
+   "voz": "../../../../voz-sentencias/D32/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+   "planos": [
+    {
+     "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+     "desde": 0,
+     "dur": 6,
+     "x": 45
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 1,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que KLM tendrá que pagarle: ciento setenta y seis euros de taxis, tren y la ropa que tuvo que comprar, y cuatrocientos euros de daño moral.",
+   "voz": "../../../../voz-sentencias/D32/4.mp3",
+   "cabecera": "Lo que KLM tendrá que pagarle",
+   "total": [
+    "En total:",
+    "576,09 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "176,09 €",
+     "d": "de taxis, tren y la ropa que tuvo que comprar",
+     "palabra": "ciento setenta"
+    },
+    {
+     "t": "400 €",
+     "d": "de daño moral",
+     "palabra": "cuatrocientos"
+    }
+   ],
+   "stock": "panel-llegadas_3055336.mp4",
+   "desde": 12,
+   "x": 58
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Aunque la causa sea extraordinaria,",
+    "la aerolínea tiene que informarte y atenderte.",
+    "Guarda los tiques de lo que compres, solo de lo tuyo. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Aunque la causa sea extraordinaria, la aerolínea tiene que informarte y atenderte. Guarda los tiques de lo que compres, solo de lo tuyo. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D32/5.mp3",
+   "grande": "¿Causa extraordinaria?|*Te tienen que informar y atender*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 9 y 12",
+   "stock": "ticket-impresora_7668855.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 87
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "id": "D76-iberia-oporto",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D76.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 17 de Bilbo · 19 de junio de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iberia|*no les ofreció hotel*",
+  "La jueza les suma *200 € por persona*"
+ ],
+ "titulo_tam": 100,
+ "portada_dato": [
+  "900 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "oporto-ribeira-aerea_9467868.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 7, 9 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Iberia no les ofreció hotel.",
+    "Por eso, la jueza les suma 200 € por persona",
+    "a la compensación."
+   ],
+   "locucion": "Iberia no les ofreció hotel. Por eso, la jueza les suma doscientos euros por persona a la compensación.",
+   "voz": "../../../../voz-sentencias/D76/1.mp3",
+   "stock": "siluetas-terminal-espera_10349502.mp4",
+   "planos": [
+    {
+     "stock": "siluetas-terminal-espera_10349502.mp4",
+     "desde": 1,
+     "dur": 4,
+     "x": 47
+    },
+    {
+     "stock": "hotel-recepcion-timbre_2800396.mp4",
+     "desde": 1,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "En relación a la vuelta, se justifica por la parte actora la pérdida del vuelo",
+    "de conexión a Bilbao, por retraso del vuelo Oporto-Barcelona, ofreciendo la",
+    "compañía un vuelo alternativo a las 7.00 AM. Por tanto, sí resulta procedente la",
+    "compensación de 250 € por cada uno de los actores, al haber sufrido un gran retraso"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la pérdida del vuelo de conexión a Bilbao, por retraso del vuelo Oporto-Barcelona* […] *sí resulta procedente la compensación de 250 € por cada uno de los actores*…»",
+   "subtitulos": [
+    "2 pasajeros volvían de Oporto a Bilbo, con escala en Barcelona. Un retraso les hizo perder la conexión,",
+    "y los recolocaron en un vuelo al día siguiente.",
+    "Por eso, 250 € a cada uno."
+   ],
+   "locucion": "Dos pasajeros volvían de Oporto a Bilbo, con escala en Barcelona. Un retraso les hizo perder la conexión, y los recolocaron en un vuelo al día siguiente. Por eso, doscientos cincuenta euros a cada uno.",
+   "voz": "../../../../voz-sentencias/D76/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "oporto-ribeira-aerea_9467868.mp4",
+   "planos": [
+    {
+     "stock": "oporto-ribeira-aerea_9467868.mp4",
+     "desde": 1,
+     "dur": 6
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 3,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "En este caso, no consta acreditado que la demandada ofreciera, según lo",
+    "dispuesto en el Reglamento, “Hotel y transporte al aeropuerto cuando la hora de",
+    "salida prevista sea como mínimo al día siguiente a la hora previamente anunciada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*En este caso, no consta acreditado que la demandada ofreciera, según lo dispuesto en el Reglamento, “Hotel y transporte al aeropuerto*…»",
+   "subtitulos": [
+    "Además, Iberia no acreditó que les ofreciera hotel",
+    "ni traslado al aeropuerto,",
+    "como exige el reglamento."
+   ],
+   "locucion": "Además, Iberia no acreditó que les ofreciera hotel ni traslado al aeropuerto, como exige el reglamento.",
+   "voz": "../../../../voz-sentencias/D76/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hotel-recepcion-timbre_2800396.mp4",
+   "planos": [
+    {
+     "stock": "hotel-recepcion-timbre_2800396.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "siluetas-terminal-espera_10349502.mp4",
+     "desde": 4,
+     "x": 47
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "circunstancias (sin que haya probado nada al respecto), se acoge el plus de daño",
+    "indemnizable, que se cuantifica en 200 € a cada uno de los actores."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *se acoge el plus de daño indemnizable, que se cuantifica en 200 € a cada uno de los actores.*»",
+   "subtitulos": [
+    "Y eso, dice la jueza,",
+    "es un daño añadido:",
+    "200 € más a cada uno."
+   ],
+   "locucion": "Y eso, dice la jueza, es un daño añadido: doscientos euros más a cada uno.",
+   "voz": "../../../../voz-sentencias/D76/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: doscientos cincuenta euros a cada uno, y doscientos más por no ofrecerles hotel. Además, los intereses. Por la ida, cancelada por niebla, nada.",
+   "voz": "../../../../voz-sentencias/D76/5.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "900 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "500 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos cincuenta"
+    },
+    {
+     "t": "400 €",
+     "d": "200 € a cada uno por no ofrecerles hotel",
+     "palabra": "doscientos más"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(por la ida, cancelada por niebla, nada; sin costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "oporto-ribeira-aerea_9467868.mp4",
+   "desde": 3
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si pierdes una conexión y te recolocan al día siguiente, la aerolínea tiene que darte hotel y traslados.",
+    "Si no lo hace, guárdalo todo.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si pierdes una conexión y te recolocan al día siguiente, la aerolínea tiene que darte hotel y traslados. Si no lo hace, guárdalo todo. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D76/6.mp3",
+   "grande": "¿Sin hotel tras perder la conexión?|*Puedes reclamarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 9 y 12",
+   "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+   "desde": 0,
+   "tam": 74,
+   "x": 67
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "D35-lufthansa-belgrado",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D35.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 12 de Bilbo · 28 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "*Sus maletas nunca aparecieron* y Lufthansa no quería pagar el máximo",
+  "La jueza les dio *casi todo*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "3.155,76 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "cinta-equipajes-vacia_7283089.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "2 pasajeros volaron de Bilbo a Belgrado",
+    "y sus maletas nunca aparecieron.",
+    "Lufthansa decía que no tenía por qué pagar el máximo.",
+    "La jueza les dio casi todo."
+   ],
+   "locucion": "Dos pasajeros volaron de Bilbo a Belgrado y sus maletas nunca aparecieron. Lufthansa decía que no tenía por qué pagar el máximo. La jueza les dio casi todo.",
+   "voz": "../../../../voz-sentencias/D35/1.mp3",
+   "stock": "maletas-cinta-vertical_3626062.mp4",
+   "planos": [
+    {
+     "stock": "maletas-cinta-vertical_3626062.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+     "desde": 1,
+     "x": 64,
+     "eq": "brightness=0.04"
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "deducidas de contrario. Reconoce los hechos explicados en la demanda, pero",
+    "considera que la indemnización prevista en el Convenio de Montreal no se aplica"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *Reconoce los hechos explicados en la demanda, pero considera que la indemnización prevista en el Convenio de Montreal no se aplica* de forma automática…»",
+   "subtitulos": [
+    "Cada uno facturó una maleta con Lufthansa.",
+    "Nunca se las devolvieron. Lufthansa reconoció los hechos,",
+    "pero dijo que no había un daño que justificara el máximo."
+   ],
+   "locucion": "Cada uno facturó una maleta con Lufthansa. Nunca se las devolvieron. Lufthansa reconoció los hechos, pero dijo que no había un daño que justificara el máximo.",
+   "voz": "../../../../voz-sentencias/D35/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "zona-equipajes-mostradores_7387456.mp4",
+   "planos": [
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 0,
+     "dur": 5
+    },
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 4,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "prueba diabólica cual es acreditar el efectivo contenido de la maleta."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… hace recaer sobre la parte demandante una *prueba diabólica cual es acreditar el efectivo contenido de la maleta.*»",
+   "subtitulos": [
+    "La jueza responde que demostrar qué había dentro de una maleta",
+    "es casi imposible,",
+    "y que perderla causa siempre un daño moral."
+   ],
+   "locucion": "La jueza responde que demostrar qué había dentro de una maleta es casi imposible, y que perderla causa siempre un daño moral.",
+   "voz": "../../../../voz-sentencias/D35/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-haciendo-maleta_8358758.mp4",
+   "planos": [
+    {
+     "stock": "manos-haciendo-maleta_8358758.mp4",
+     "desde": 1,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: mil quinientos setenta y siete euros a cada uno, algo menos del máximo del Convenio de Montreal, y además los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D35/4.mp3",
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "3.155,76 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.577,88 € a cada uno",
+     "d": "algo menos del máximo del Convenio de Montreal",
+     "palabra": "mil quinientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "equipaje-cargando-bodega_3547467.mp4",
+   "desde": 1,
+   "x": 42
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu maleta no aparece, haz el parte en el aeropuerto antes de salir,",
+    "y reclama también por escrito a la aerolínea.",
+    "Ojo con el plazo: con el Convenio de Montreal tienes 2 años."
+   ],
+   "locucion": "Si tu maleta no aparece, haz el parte en el aeropuerto antes de salir, y reclama también por escrito a la aerolínea. Ojo con el plazo: con el Convenio de Montreal tienes dos años.",
+   "voz": "../../../../voz-sentencias/D35/5.mp3",
+   "grande": "¿Maleta perdida?|*Parte en el aeropuerto y reclamación por escrito*",
+   "pequeno": "con el Convenio de Montreal tienes 2 años.",
+   "norma": "Convenio de Montreal de 1999, arts. 17, 22 y 35",
+   "stock": "hombre-llamada-maleta-hotel_9724030.mp4",
+   "desde": 1,
+   "tam": 66,
+   "x": 67
+  }
+ ],
+ "portada_x": 36
+}

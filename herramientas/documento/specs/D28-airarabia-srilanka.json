@@ -1,0 +1,168 @@
+{
+ "id": "D28-airarabia-srilanka",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D28.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Bilbo · 3 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "De Bilbo a Sri Lanka,|*y una cancelación en Sarajevo*",
+  "Air Arabia dijo que el reglamento europeo *no le afectaba*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "3.600 €",
+  "para 6 viajeras"
+ ],
+ "portada_stock": "sri-lanka-sigiriya-aerea.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "6 viajeras salieron de Bilbo hacia Sri Lanka, con tres escalas.",
+    "En Sarajevo, Air Arabia les canceló el vuelo.",
+    "Y dijo que el reglamento europeo no le afectaba."
+   ],
+   "locucion": "Seis viajeras salieron de Bilbo hacia Sri Lanka, con tres escalas. En Sarajevo, Air Arabia les canceló el vuelo. Y dijo que el reglamento europeo no le afectaba.",
+   "voz": "../../../../voz-sentencias/D28/1.mp3",
+   "stock": "sri-lanka-sigiriya-aerea.mp4",
+   "planos": [
+    {
+     "stock": "sri-lanka-sigiriya-aerea.mp4",
+     "desde": 1,
+     "dur": 6,
+     "x": 42
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 2,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "kilómetros, y que el vuelo programado G9479 fue cancelado por la mercantil",
+    "mismo destino, pero operado al día siguiente 2 de julio de 2024, produciendo un"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… el vuelo programado *G9479 fue cancelado* […] ofreciendo como vuelo alternativo el mismo vuelo, la misma hora y *mismo destino, pero operado al día siguiente*…»",
+   "subtitulos": [
+    "El viaje era Bilbo, Stuttgart, Sarajevo, Dubái y Colombo,",
+    "todo en una sola reserva. Air Arabia canceló el vuelo de Sarajevo a Dubái",
+    "y las recolocó al día siguiente: más de 24 horas de retraso."
+   ],
+   "locucion": "El viaje era Bilbo, Stuttgart, Sarajevo, Dubái y Colombo, todo en una sola reserva. Air Arabia canceló el vuelo de Sarajevo a Dubái y las recolocó al día siguiente: más de veinticuatro horas de retraso.",
+   "voz": "../../../../voz-sentencias/D28/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mostrador-pasajera-documento_2289936.mp4",
+   "planos": [
+    {
+     "stock": "mostrador-pasajera-documento_2289936.mp4",
+     "desde": 0,
+     "dur": 7,
+     "x": 77
+    },
+    {
+     "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+     "desde": 0,
+     "x": 53
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "Es decir, lo importante es valorar el aeropuerto de partida de los vuelos en",
+    "conexión, que en este caso es Bilbao, ergo, es de aplicación el Reglamento (CE)"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Es decir, lo importante es valorar el aeropuerto de partida de los vuelos en conexión, que en este caso es Bilbao, ergo, es de aplicación el Reglamento (CE)* 261/2004…»",
+   "subtitulos": [
+    "Para el juez, lo que cuenta es dónde empieza el viaje.",
+    "Si todo es una sola reserva y sale de Bilbo, se aplica el reglamento europeo.",
+    "Y Air Arabia no justificó la cancelación."
+   ],
+   "locucion": "Para el juez, lo que cuenta es dónde empieza el viaje. Si todo es una sola reserva y sale de Bilbo, se aplica el reglamento europeo. Y Air Arabia no justificó la cancelación.",
+   "voz": "../../../../voz-sentencias/D28/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "avion-despegando-frontal_3007629.mp4",
+   "planos": [
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Air Arabia tendrá que pagarles: seiscientos euros a cada una de las seis viajeras, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D28/4.mp3",
+   "cabecera": "Lo que Air Arabia tendrá que pagarles",
+   "total": [
+    "En total, para las 6:",
+    "3.600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada una",
+     "d": "de compensación por la cancelación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "sri-lanka-sigiriya-aerea.mp4",
+   "desde": 12,
+   "x": 42
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu viaje tiene varias escalas, guarda la reserva completa:",
+    "si todo va en una sola reserva desde Bilbo,",
+    "puede contar el viaje entero. Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si tu viaje tiene varias escalas, guarda la reserva completa: si todo va en una sola reserva desde Bilbo, puede contar el viaje entero. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D28/5.mp3",
+   "grande": "¿Viaje con escalas?|*Guarda la reserva completa*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, art. 3",
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "desde": 8,
+   "tam": 74,
+   "x": 70
+  }
+ ],
+ "portada_x": 42
+}

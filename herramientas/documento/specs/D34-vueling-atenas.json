@@ -1,0 +1,169 @@
+{
+ "id": "D34-vueling-atenas",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D34.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 4 de Bilbo · 23 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Su maleta llegó *17 días tarde*, cuando ya estaban en casa",
+  "Vueling ofrecía 25 € por día. *La jueza les dio 60*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.254,34 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "atenas-acropolis-aerea.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Volaron a Atenas y su maleta llegó 17 días después,",
+    "~cuando ya estaban en casa.",
+    "Vueling ofrecía 25 € por día.",
+    "La jueza les dio 60."
+   ],
+   "locucion": "Volaron a Atenas y su maleta llegó diecisiete días después, cuando ya estaban en casa. Vueling ofrecía veinticinco euros por día. La jueza les dio sesenta.",
+   "voz": "../../../../voz-sentencias/D34/1.mp3",
+   "stock": "atenas-acropolis-aerea.mp4",
+   "planos": [
+    {
+     "stock": "atenas-acropolis-aerea.mp4",
+     "desde": 2,
+     "dur": 6
+    },
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 0,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "ocultar": [
+    "10",
+    "octubre",
+    "2023"
+   ],
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "a los demandantes en el destino, entregándoselo 17 días después, esto es, el 10 de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… entregar el equipaje facturado *a los demandantes en el destino, entregándoselo 17 días después*…»",
+   "subtitulos": [
+    "2 pasajeros volaron de Bilbo a Atenas, con escala en Barcelona.",
+    "Su equipaje no llegó,",
+    "y se lo entregaron 17 días más tarde, con el viaje ya terminado."
+   ],
+   "locucion": "Dos pasajeros volaron de Bilbo a Atenas, con escala en Barcelona. Su equipaje no llegó, y se lo entregaron diecisiete días más tarde, con el viaje ya terminado.",
+   "voz": "../../../../voz-sentencias/D34/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-cinta-equipajes_5951.mp4",
+   "planos": [
+    {
+     "stock": "mujer-cinta-equipajes_5951.mp4",
+     "desde": 2,
+     "x": 64
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "documentación obrante en autos que los pasajeros fueran informados de la",
+    "necesidad de efectuar dicha protesta “adicional” y del breve plazo para efectuarla."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… al no desprenderse de la *documentación obrante en autos que los pasajeros fueran informados de la necesidad de efectuar dicha protesta «adicional» y del breve plazo para efectuarla.*»",
+   "subtitulos": [
+    "Vueling dijo que no habían hecho una protesta por escrito en 21 días.",
+    "Pero la jueza responde que nadie les informó",
+    "de que tuvieran que hacerla, ni del plazo."
+   ],
+   "locucion": "Vueling dijo que no habían hecho una protesta por escrito en veintiún días. Pero la jueza responde que nadie les informó de que tuvieran que hacerla, ni del plazo.",
+   "voz": "../../../../voz-sentencias/D34/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-etiqueta-maleta_7897725.mp4",
+   "planos": [
+    {
+     "stock": "manos-etiqueta-maleta_7897725.mp4",
+     "desde": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: sesenta euros por cada día sin maleta, mil veinte euros a cada uno, y doscientos catorce euros de la ropa y el aseo que tuvieron que comprar. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D34/4.mp3",
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "2.254,34 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "60 € por cada día sin maleta",
+     "d": "1.020 € a cada uno, de daño moral",
+     "palabra": "sesenta"
+    },
+    {
+     "t": "214,34 €",
+     "d": "de la ropa y el aseo que tuvieron que comprar",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "atenas-acropolis-aerea.mp4",
+   "desde": 20
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu maleta llega tarde, además del parte en el aeropuerto,",
+    "envía a la aerolínea una protesta por escrito en los 21 días siguientes a recibirla.",
+    "Y guarda los tiques de lo que compres. Tienes 2 años para reclamar."
+   ],
+   "locucion": "Si tu maleta llega tarde, además del parte en el aeropuerto, envía a la aerolínea una protesta por escrito en los veintiún días siguientes a recibirla. Y guarda los tiques de lo que compres. Tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D34/5.mp3",
+   "grande": "¿Maleta con retraso?|*Protesta por escrito en 21 días*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal de 1999, arts. 31 y 35",
+   "stock": "mujer-llamada-maleta-malas-noticias_9723846.mp4",
+   "desde": 2,
+   "tam": 74,
+   "x": 67
+  }
+ ]
+}

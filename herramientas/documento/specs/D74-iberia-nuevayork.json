@@ -1,0 +1,214 @@
+{
+ "id": "D74-iberia-nuevayork",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D74.pdf",
+ "rotulo": "Sentencia de la Sección Civil del Tribunal de Instancia de Bilbo, plaza n.º 9 · 1 de julio de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iberia les cambió el horario *el mismo día del vuelo*",
+  "Cuenta la hora que compraste: *600 € por pasajero*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "600 €",
+  "por pasajero"
+ ],
+ "portada_stock": "nueva-york-manhattan-aerea.mp4",
+ "portada_desde": 4,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "~Iberia les cambió el horario el mismo día del vuelo,",
+    "y dijo que así el retraso era menor.",
+    "El juez no le da la razón."
+   ],
+   "locucion": "Iberia les cambió el horario el mismo día del vuelo, y dijo que así el retraso era menor. El juez no le da la razón.",
+   "voz": "../../../../voz-sentencias/D74/1.mp3",
+   "stock": "panel-llegadas_3055336.mp4",
+   "planos": [
+    {
+     "stock": "panel-llegadas_3055336.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 58
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "horarios, ni el cambio de vuelos habidos, ni la hora de llegada final a Bilbao el 8-82025, por lo que la cuestión a dilucidar es si, habido un cambio de programación de",
+    "los vuelos de vuelta e informado ello a los demandantes el día mismo día de salida",
+    "7-8-2025, la hora de llegada de referencia para considerar el tiempo de retraso",
+    "habido debe ser la de la programación inicial, o la de programación subsiguiente."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *habido un cambio de programación de los vuelos de vuelta e informado ello a los demandantes el día mismo día de salida* […] *la hora de llegada de referencia* […] *debe ser la de la programación inicial, o la de programación subsiguiente.*»",
+   "subtitulos": [
+    "Un grupo de pasajeros volvía de Nueva York a Bilbo, con escala en Madrid.",
+    "Iberia les avisó del cambio de horario",
+    "el mismo día de salida."
+   ],
+   "locucion": "Un grupo de pasajeros volvía de Nueva York a Bilbo, con escala en Madrid. Iberia les avisó del cambio de horario el mismo día de salida.",
+   "voz": "../../../../voz-sentencias/D74/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "planos": [
+    {
+     "stock": "nueva-york-manhattan-aerea.mp4",
+     "desde": 4,
+     "dur": 5
+    },
+    {
+     "stock": "madrid-barajas-noche_8292056.mp4",
+     "desde": 2,
+     "x": 16,
+     "y": 100,
+     "escala": 1.5,
+     "eq": "brightness=0.06:contrast=1.2"
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Dicho lo anterior, debiendo reconocerse el retraso final, en la llegada a Bilbao",
+    "(llegaron los demandantes a las 16:52 horas), de más de 4 horas respecto de la hora",
+    "de llegada prevista cuando se adquirieron los billetes (prevista para las 12:45"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *el retraso final, en la llegada a Bilbao (llegaron los demandantes a las 16:52 horas), de más de 4 horas respecto de la hora de llegada prevista cuando se adquirieron los billetes (prevista para las 12:45 horas)*…»",
+   "subtitulos": [
+    "Llegaron a Bilbo a las 16:52. Su vuelo tenía que llegar",
+    "a las 12:45:",
+    "más de 4 horas de retraso."
+   ],
+   "locucion": "Llegaron a Bilbo a las cuatro y cincuenta y dos de la tarde. Su vuelo tenía que llegar a las doce y cuarenta y cinco: más de cuatro horas de retraso.",
+   "voz": "../../../../voz-sentencias/D74/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 42
+    },
+    {
+     "stock": "panel-llegadas_3055336.mp4",
+     "desde": 3,
+     "x": 58
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "previstas en el art. 7 del citado Reglamento, siendo así que lo que ha de ponderarse",
+    "para llevar a cabo la comparativa es“la hora de llegada respecto a la prevista para",
+    "el vuelo inicialmente reservado” (art. 7.2 en relación al art. 8 del citado"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *lo que ha de ponderarse para llevar a cabo la comparativa es “la hora de llegada respecto a la prevista para el vuelo inicialmente reservado”*…»",
+   "subtitulos": [
+    "Porque lo que cuenta es la hora de llegada",
+    "del vuelo que compraste,",
+    "no la del horario nuevo."
+   ],
+   "locucion": "Porque lo que cuenta es la hora de llegada del vuelo que compraste, no la del horario nuevo.",
+   "voz": "../../../../voz-sentencias/D74/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: seiscientos euros por pasajero. A una pasajera ya le habían pagado trescientos, así que le paga los otros trescientos. Además, los intereses.",
+   "voz": "../../../../voz-sentencias/D74/5.mp3",
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "Por pasajero:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "por pasajero de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "300 €",
+     "d": "a una pasajera que ya había cobrado otros 300",
+     "palabra": "A una pasajera"
+    },
+    {
+     "t": "Los intereses",
+     "d": "(cada parte paga sus costas)",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "nueva-york-manhattan-aerea.mp4",
+   "desde": 10
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si te cambian el horario a última hora,",
+    "el retraso se cuenta desde la hora que compraste.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cambian el horario a última hora, el retraso se cuenta desde la hora que compraste. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D74/6.mp3",
+   "grande": "¿Te cambian el horario? *Cuenta la hora que compraste*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 7 y 8",
+   "stock": "viajera-movil-tarjeta-embarque_3253591.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 77
+  }
+ ]
+}

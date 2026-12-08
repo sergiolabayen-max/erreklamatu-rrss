@@ -1,0 +1,209 @@
+{
+ "id": "D61-ryanair-bruselas",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D61.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 3 de Vitoria-Gasteiz · 20 de octubre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "A los pasajeros, una excusa.|*Ante la jueza, otra*",
+  "Ryanair pagará *1.750 €* a siete pasajeros"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "1.750 €",
+  "para 7 pasajeros"
+ ],
+ "portada_stock": "bruselas-grand-place-aerea_9198535.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "A los pasajeros, Ryanair les habló de retrasos en las franjas horarias.",
+    "Ante la jueza, del mal tiempo en París.",
+    "Y perdió."
+   ],
+   "locucion": "A los pasajeros, Ryanair les habló de retrasos en las franjas horarias. Ante la jueza, del mal tiempo en París. Y perdió.",
+   "voz": "../../../../voz-sentencias/D61/1.mp3",
+   "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+   "planos": [
+    {
+     "stock": "movil-vuelo-cancelado-tarjeta_8212162.mp4",
+     "desde": 0,
+     "dur": 4,
+     "x": 87
+    },
+    {
+     "stock": "paris-torre-eiffel-aerea.mp4",
+     "desde": 0
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "A esta pretensión se opone la demandada entendiendo que la cancelación se",
+    "debió a las circunstancias meteorológicas existentes en París, que obligaron a la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *la cancelación se debió a las circunstancias meteorológicas existentes en París*…»",
+   "subtitulos": [
+    "7 pasajeros iban a volar de Gasteiz a Bruselas. Ryanair canceló el vuelo,",
+    "y en el juicio alegó",
+    "las condiciones meteorológicas en París."
+   ],
+   "locucion": "Siete pasajeros iban a volar de Gasteiz a Bruselas. Ryanair canceló el vuelo, y en el juicio alegó las condiciones meteorológicas en París.",
+   "voz": "../../../../voz-sentencias/D61/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "bruselas-grand-place-aerea_9198535.mp4",
+   "planos": [
+    {
+     "stock": "bruselas-grand-place-aerea_9198535.mp4",
+     "desde": 2,
+     "dur": 5
+    },
+    {
+     "stock": "paris-torre-eiffel-aerea.mp4",
+     "desde": 4
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "De este informe no puede deducirse que el vuelo que nos ocupa fuera",
+    "cancelado por circunstancias extraordinarias o impredecibles, ni por cuestiones de",
+    "rotación o tiempo de trabajo del personal, hecho que por otra parte, pudo y debió",
+    "ser previsto por la compañía demandada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*De este informe no puede deducirse que el vuelo que nos ocupa fuera cancelado por circunstancias extraordinarias o impredecibles*…»",
+   "subtitulos": [
+    "Para la jueza, de los documentos de Ryanair",
+    "no se deduce ninguna circunstancia extraordinaria.",
+    "Y a los pasajeros les habían dado otro motivo."
+   ],
+   "locucion": "Para la jueza, de los documentos de Ryanair no se deduce ninguna circunstancia extraordinaria. Y a los pasajeros les habían dado otro motivo.",
+   "voz": "../../../../voz-sentencias/D61/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mazo-juez-libros_3091123.mp4",
+   "planos": [
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "dur": 5,
+     "x": 16
+    },
+    {
+     "stock": "hombre-billete-movil_8620745.mp4",
+     "desde": 0,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "apartamiento de la Sentencia anterior, debiendo igualmente ponerse de manifiesto",
+    "que existen otras muchas Sentencias dictadas por este juzgado en relación al vuelo",
+    "FR 3000 de 29 de junio de 2024 en el mismo sentido estimatorio."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *existen otras muchas Sentencias dictadas por este juzgado en relación al vuelo FR 3000 de 29 de junio de 2024 en el mismo sentido estimatorio.*»",
+   "subtitulos": [
+    "Ryanair presentó una sentencia anterior de este mismo juzgado a su favor.",
+    "La jueza se aparta de ella, y recuerda que hay otras muchas",
+    "sobre ese mismo vuelo, a favor de los pasajeros."
+   ],
+   "locucion": "Ryanair presentó una sentencia anterior de este mismo juzgado a su favor. La jueza se aparta de ella, y recuerda que hay otras muchas sobre ese mismo vuelo, a favor de los pasajeros.",
+   "voz": "../../../../voz-sentencias/D61/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 70
+    },
+    {
+     "stock": "tren-belgica-estacion_865441.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Ryanair tendrá que pagarles: doscientos cincuenta euros a cada uno de los siete, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D61/5.mp3",
+   "cabecera": "Lo que Ryanair tendrá que pagarles",
+   "total": [
+    "En total, para los 7:",
+    "1.750 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.750 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "bruselas-grand-place-aerea_9198535.mp4",
+   "desde": 8
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Guarda siempre el mensaje en el que la aerolínea te explica por qué cancela tu vuelo.",
+    "Si luego da otra excusa, te puede servir.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Guarda siempre el mensaje en el que la aerolínea te explica por qué cancela tu vuelo. Si luego da otra excusa, te puede servir. Tienes cinco años para reclamar.",
+   "voz": "../../../../voz-sentencias/D61/6.mp3",
+   "grande": "¿Te cancelan el vuelo?|*Guarda el mensaje con el motivo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7",
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "desde": 3,
+   "tam": 74,
+   "x": 70
+  }
+ ]
+}

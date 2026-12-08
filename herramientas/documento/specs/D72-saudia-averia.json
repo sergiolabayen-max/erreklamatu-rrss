@@ -1,0 +1,206 @@
+{
+ "id": "D72-saudia-averia",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D72.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo (Mercantil), plaza n.º 1 · 30 de noviembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "34 horas de retraso: Saudia alegó *una avería que no probó*",
+  "*600 € a cada uno* de los cuatro"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "2.400 €",
+  "para 4 pasajeros"
+ ],
+ "portada_stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19 y 35; Reglamento (CE) 261/2004 como referencia. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Llegaron con 34 horas de retraso.",
+    "Saudia dijo que fue por una avería.",
+    "No lo probó."
+   ],
+   "locucion": "Llegaron con treinta y cuatro horas de retraso. Saudia dijo que fue por una avería. No lo probó.",
+   "voz": "../../../../voz-sentencias/D72/1.mp3",
+   "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 1,
+     "dur": 4,
+     "x": 87
+    },
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 1,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Induscutido el retraso de 34 horas en la llegada a destino final de los pasajeros, la",
+    "aerolínea tiene que compensarles con el importe previsto para estos en el RC"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Induscutido el retraso de 34 horas en la llegada a destino final de los pasajeros, la aerolínea tiene que compensarles*…»",
+   "subtitulos": [
+    "4 pasajeros llegaron a su destino",
+    "con 34 horas de retraso. Para el juez,",
+    "la aerolínea tiene que compensarles."
+   ],
+   "locucion": "Cuatro pasajeros llegaron a su destino con treinta y cuatro horas de retraso. Para el juez, la aerolínea tiene que compensarles.",
+   "voz": "../../../../voz-sentencias/D72/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "siluetas-terminal-espera_10349502.mp4",
+   "planos": [
+    {
+     "stock": "siluetas-terminal-espera_10349502.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 47
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 6,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "(aplicable por analógica, que es lo que reclaman). La circusntancia que alega la",
+    "transportista (avería), no puede considerarse, por falta de prueba de su carácter",
+    "excepcional, una causa extraordinaria eximente; y el resto de alegaciones"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *La circusntancia que alega la transportista (avería), no puede considerarse, por falta de prueba de su carácter excepcional, una causa extraordinaria eximente*…»",
+   "subtitulos": [
+    "Saudia alegó una avería. Pero no probó que fuera algo excepcional,",
+    "así que no es una circunstancia",
+    "extraordinaria."
+   ],
+   "locucion": "Saudia alegó una avería. Pero no probó que fuera algo excepcional, así que no es una circunstancia extraordinaria.",
+   "voz": "../../../../voz-sentencias/D72/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "aviones-aeropuerto-noche_3031375.mp4",
+   "planos": [
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 9,
+     "dur": 5
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "excepcional, una causa extraordinaria eximente; y el resto de alegaciones",
+    "defensivas (orfandad probatoria, cuantía de la indemnización), tampoco pueden ser",
+    "acogidas para desestimar la demanda de sus pasajeros, a la vista de los documentos"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *y el resto de alegaciones defensivas (orfandad probatoria, cuantía de la indemnización), tampoco pueden ser acogidas para desestimar la demanda de sus pasajeros*…»",
+   "subtitulos": [
+    "Y el resto de su defensa, tampoco:",
+    "ni la falta de pruebas que alegaba,",
+    "ni la cuantía."
+   ],
+   "locucion": "Y el resto de su defensa, tampoco: ni la falta de pruebas que alegaba, ni la cuantía.",
+   "voz": "../../../../voz-sentencias/D72/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Saudia tendrá que pagarles: seiscientos euros a cada uno de los cuatro, más los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D72/5.mp3",
+   "cabecera": "Lo que Saudia tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "2.400 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "2.400 €",
+     "d": "600 € a cada uno",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+   "desde": 10,
+   "x": 87
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Una avería no libra, por sí sola, a la aerolínea: tiene que probar que fue excepcional.",
+    "Consúltanos cuanto antes:",
+    "según el vuelo, el plazo puede ser de solo 2 años."
+   ],
+   "locucion": "Una avería no libra, por sí sola, a la aerolínea: tiene que probar que fue excepcional. Consúltanos cuanto antes: según el vuelo, el plazo puede ser de solo dos años.",
+   "voz": "../../../../voz-sentencias/D72/6.mp3",
+   "grande": "¿Una avería?|*Tienen que probar que fue excepcional*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal, art. 19 · Reglamento (CE) 261/2004 como referencia",
+   "stock": "hombre-gafas-movil-sala-espera_4874054.mp4",
+   "desde": 1,
+   "tam": 74,
+   "x": 67
+  }
+ ],
+ "portada_x": 87
+}

@@ -1,0 +1,218 @@
+{
+ "id": "D81-lufthansa-colonia",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D81.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Getxo, plaza n.º 5 · 13 de abril de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Su maleta volvió 13 días después, *cuando ya había vuelto*",
+  "Lufthansa le pagará *1.597,95 €*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.597,95 €",
+  "por una maleta"
+ ],
+ "portada_stock": "colonia-catedral-aerea_1251660.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 17, 22, 31 y 35. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Su maleta volvió 13 días después, cuando ella ya estaba de vuelta.",
+    "Lufthansa le pagará",
+    "1.597 €."
+   ],
+   "locucion": "Su maleta volvió trece días después, cuando ella ya estaba de vuelta. Lufthansa le pagará mil quinientos noventa y siete euros.",
+   "voz": "../../../../voz-sentencias/D81/1.mp3",
+   "stock": "cinta-equipajes-vacia_7283089.mp4",
+   "planos": [
+    {
+     "stock": "cinta-equipajes-vacia_7283089.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "colonia-catedral-aerea_1251660.mp4",
+     "desde": 2,
+     "x": 80
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "demandante voló en el vuelo operado por la demandada, de Madrid a Colonia, con",
+    "escala en Múnich, en fecha de 24 de septiembre de 2024.",
+    "La demandada devolvió la maleta a la demandante 13 días después de su pérdida,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *voló en el vuelo operado por la demandada, de Madrid a Colonia, con escala en Múnich* […] *La demandada devolvió la maleta a la demandante 13 días después de su pérdida*…»",
+   "subtitulos": [
+    "Una pasajera voló con Lufthansa de Madrid a Colonia, con escala en Múnich.",
+    "Su maleta no llegó,",
+    "y se la devolvieron 13 días después."
+   ],
+   "locucion": "Una pasajera voló con Lufthansa de Madrid a Colonia, con escala en Múnich. Su maleta no llegó, y se la devolvieron trece días después.",
+   "voz": "../../../../voz-sentencias/D81/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "colonia-catedral-aerea_1251660.mp4",
+   "planos": [
+    {
+     "stock": "colonia-catedral-aerea_1251660.mp4",
+     "desde": 6,
+     "dur": 5,
+     "x": 80
+    },
+    {
+     "stock": "mujer-llamada-maleta-malas-noticias_9723846.mp4",
+     "desde": 1,
+     "x": 67
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "La actora sí acredita los efectos y productos (Ac.5) que tuvo que comprar en",
+    "Colonia debido a la pérdida de su equipaje. Ahora bien, este juzgador no va a"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La actora sí acredita los efectos y productos (Ac.5) que tuvo que comprar en Colonia debido a la pérdida de su equipaje.*»",
+   "subtitulos": [
+    "El juez le paga la ropa y los productos",
+    "que tuvo que comprar en Colonia.",
+    "Lo que compró ya de vuelta, no."
+   ],
+   "locucion": "El juez le paga la ropa y los productos que tuvo que comprar en Colonia. Lo que compró ya de vuelta, no.",
+   "voz": "../../../../voz-sentencias/D81/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "manos-haciendo-maleta_8358758.mp4",
+   "planos": [
+    {
+     "stock": "manos-haciendo-maleta_8358758.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 1,
+     "x": 70
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "Lo anterior no generó una simple molestia o incomodidad, sino que supuso un",
+    "claro daño y sufrimiento psicológico, excediendo de lo que es una simple molestia",
+    "inherente al retraso, por lo que este juzgador considera la indemnización por",
+    "importe 780 euros reclamada por la demandante, en concepto de daño moral,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Lo anterior no generó una simple molestia o incomodidad, sino que supuso un claro daño y sufrimiento psicológico* […] *780 euros* […] *en concepto de daño moral*…»",
+   "subtitulos": [
+    "Y como la maleta llegó cuando ya había vuelto del viaje,",
+    "el juez ve algo más que una molestia:",
+    "un daño moral."
+   ],
+   "locucion": "Y como la maleta llegó cuando ya había vuelto del viaje, el juez ve algo más que una molestia: un daño moral.",
+   "voz": "../../../../voz-sentencias/D81/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+   "planos": [
+    {
+     "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 36
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarle: ochocientos diecisiete euros con noventa y cinco por lo que compró, y setecientos ochenta euros por daño moral. Además, los intereses y las costas.",
+   "voz": "../../../../voz-sentencias/D81/5.mp3",
+   "cabecera": "Lo que Lufthansa tendrá que pagarle",
+   "total": [
+    "En total:",
+    "1.597,95 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "817,95 €",
+     "d": "por la ropa y lo que compró en Colonia",
+     "palabra": "ochocientos"
+    },
+    {
+     "t": "780 €",
+     "d": "por daño moral",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "y las costas",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "colonia-catedral-aerea_1251660.mp4",
+   "desde": 10,
+   "x": 80
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Si tu maleta no llega, haz el parte en el aeropuerto, reclama por escrito",
+    "y guarda los tickets de lo que compres.",
+    "Ojo: aquí tienes 2 años para reclamar."
+   ],
+   "locucion": "Si tu maleta no llega, haz el parte en el aeropuerto, reclama por escrito y guarda los tickets de lo que compres. Ojo: aquí tienes dos años para reclamar.",
+   "voz": "../../../../voz-sentencias/D81/6.mp3",
+   "grande": "¿Tu maleta no llega?|*Parte, reclamación y tickets*",
+   "pequeno": "Con el Convenio de Montreal tienes 2 años para reclamar.",
+   "norma": "Convenio de Montreal de 1999, arts. 17, 22 y 31",
+   "stock": "manos-etiqueta-maleta_7897725.mp4",
+   "desde": 1,
+   "tam": 74
+  }
+ ],
+ "portada_x": 80
+}

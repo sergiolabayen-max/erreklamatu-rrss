@@ -1,0 +1,163 @@
+{
+ "id": "D25-avianca-medellin",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D25.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia e Instrucción n.º 4 de Tolosa · 7 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Avianca ignoró la reclamación|*y ni fue al juicio*",
+  "La jueza la declaró *temeraria*"
+ ],
+ "titulo_tam": 88,
+ "portada_dato": [
+  "3.000 €",
+  "para 5 pasajeros, más las costas"
+ ],
+ "portada_stock": "medellin-aerea.mp4",
+ "portada_desde": 3,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Avianca ignoró la reclamación de 5 pasajeros.",
+    "Tampoco se presentó al juicio.",
+    "Y la jueza se lo tuvo en cuenta."
+   ],
+   "locucion": "Avianca ignoró la reclamación de cinco pasajeros. Tampoco se presentó al juicio. Y la jueza se lo tuvo en cuenta.",
+   "voz": "../../../../voz-sentencias/D25/1.mp3",
+   "stock": "medellin-aerea.mp4",
+   "planos": [
+    {
+     "stock": "medellin-aerea.mp4",
+     "desde": 1,
+     "dur": 4,
+     "x": 58
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_7640560.mp4",
+     "desde": 3,
+     "x": 87
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "La salida del vuelo se retrasó 11 horas sin recibir los demandantes",
+    "justificación del motivo. Finalmente llegaron a destino con 11 horas y 18"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*La salida del vuelo se retrasó 11 horas sin recibir los demandantes justificación del motivo.*»",
+   "subtitulos": [
+    "Su vuelo de Medellín a Madrid, el AV16,",
+    "salió con 11 horas de retraso,",
+    "y nadie les explicó por qué."
+   ],
+   "locucion": "Su vuelo de Medellín a Madrid, el AV16, salió con once horas de retraso, y nadie les explicó por qué.",
+   "voz": "../../../../voz-sentencias/D25/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 8,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "Se hace especial declaración de temeridad, de conformidad con el",
+    "extrajudicial, sin haber respondido a la misma, obligando al actor a litigar,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Se hace especial declaración de temeridad* […] al haber recibido la demandada reclamación *extrajudicial, sin haber respondido a la misma, obligando al actor a litigar*…»",
+   "subtitulos": [
+    "La jueza condena a Avianca a pagar las costas y declara su temeridad:",
+    "recibió la reclamación, no respondió",
+    "y obligó a los pasajeros a ir a juicio."
+   ],
+   "locucion": "La jueza condena a Avianca a pagar las costas y declara su temeridad: recibió la reclamación, no respondió y obligó a los pasajeros a ir a juicio.",
+   "voz": "../../../../voz-sentencias/D25/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pareja-preocupada-movil-papeles_9218505.mp4",
+   "planos": [
+    {
+     "stock": "pareja-preocupada-movil-papeles_9218505.mp4",
+     "desde": 12,
+     "x": 36
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Avianca tendrá que pagarles: seiscientos euros a cada uno de los cinco pasajeros, más los intereses y las costas del juicio.",
+   "voz": "../../../../voz-sentencias/D25/4.mp3",
+   "cabecera": "Lo que Avianca tendrá que pagarles",
+   "total": [
+    "En total, para los 5:",
+    "3.000 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 € a cada uno",
+     "d": "por el retraso de 11 horas",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "del juicio",
+     "palabra": "intereses"
+    }
+   ],
+   "stock": "medellin-aerea.mp4",
+   "desde": 12,
+   "x": 58
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "Reclama siempre primero por escrito y guarda la prueba.",
+    "Si la aerolínea no contesta, eso también cuenta en el juicio.",
+    "Cada caso depende de la aerolínea y del vuelo: consúltanos el tuyo."
+   ],
+   "locucion": "Reclama siempre primero por escrito y guarda la prueba. Si la aerolínea no contesta, eso también cuenta en el juicio. Cada caso depende de la aerolínea y del vuelo: consúltanos el tuyo.",
+   "voz": "../../../../voz-sentencias/D25/5.mp3",
+   "grande": "¿La aerolínea no contesta? *Eso también cuenta en el juicio*",
+   "pequeno": "",
+   "norma": "Ley de Enjuiciamiento Civil, art. 394",
+   "stock": "manos-pasaporte-puerta-embarque_3297994.mp4",
+   "desde": 6,
+   "tam": 74,
+   "x": 42
+  }
+ ],
+ "portada_x": 58
+}
