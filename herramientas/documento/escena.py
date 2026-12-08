@@ -37,6 +37,7 @@ BOTONES = """<script>window.addEventListener('load',()=>{document.querySelectorA
 def juntos(t):
     """La cifra y su unidad («4.443 €», «15 horas») no se separan nunca al final de un renglón."""
     import re
+    t = re.sub(r"(?<=\w)-(?=(in|out|go)\b)", "\u2060-\u2060", t)      # «check-in» tampoco se parte
     return re.sub(r"(\d) (?=(€|h\b|horas?\b|días?\b|años?\b|minutos?\b|semanas?\b|noches?\b|pasajer))", "\\1\u00a0", t)
 
 def cab(pill, tit, tam=88, peq="", lim=660):
@@ -55,7 +56,7 @@ def documento(doc, pill, rot, frag, marcas, size, t0, t1, cita, etiqueta):
     aw = 1020; pad = 26; k = (aw - 2 * 14) / size[0]; h = round(size[1] * k) + 2 * pad; y = max(490, round(840 - h / 2))
     bar = "".join(f'<div class="bar" style="left:{(b[0]-6)*k:.1f}px;top:{(b[1]-3)*k:.1f}px;height:{(b[3]-b[1]+9)*k:.1f}px;width:{(b[2]-b[0]+12)*k:.1f}px;animation-delay:{t0+.35+.2*i:.2f}s"></div>' for i, b in enumerate(marcas))
     return doc(f"""<div class="velo"></div><div class="fi" style="position:absolute;inset:0;background:linear-gradient(rgba({OSC},.35),rgba({OSC},.6) 480px,rgba({OSC},.55) 1250px,rgba({OSC},.1) 1600px,rgba({OSC},0));animation-delay:{max(0,t0-.2):.2f}s"></div>
-<div class="e" style="top:{TOP}px"><span class="ep">{pill}</span><div style="font:600 34px/1.28 Poppins;margin-top:16px;text-wrap:balance;text-shadow:0 2px 10px rgba({OSC},.8)">{html.escape(rot)}</div></div>
+<div class="e" style="top:{TOP}px"><span class="ep">{pill}</span><div style="font:600 {min(34, 34 * 94 // max(1, len(rot)))}px/1.28 Poppins;margin:16px -90px 0;text-wrap:balance;text-shadow:0 2px 10px rgba({OSC},.8)">{html.escape(rot)}</div></div>
 <div class="out" style="position:absolute;inset:0;animation-delay:{t1-.3:.2f}s"><div class="an" style="position:absolute;inset:0;animation-delay:{t0:.2f}s"><div class="carta" style="left:30px;width:{aw}px;padding:{pad}px 14px;top:{y}px;height:{h}px"><img src="{Path(frag).resolve().as_uri()}" style="width:100%;display:block"><div style="position:absolute;left:14px;top:{pad}px">{bar}</div></div></div></div>
 <div class="an carta" data-max="1205" style="left:170px;width:740px;top:490px;padding:32px 56px 24px 32px;border-left:14px solid {VERDE};overflow:visible;animation-delay:{t1:.2f}s">
 <div style="font:500 54px/1.27 Lora,serif;color:{NAVY}">{cita}</div><div style="font:700 22px Poppins;letter-spacing:.14em;text-transform:uppercase;margin-top:16px;color:#5a6b8c">{html.escape(etiqueta)}</div></div>""", CSS)
