@@ -48,7 +48,8 @@ Organización de Buffer: «My organization» `6ac0ac1d43529bf27c8b4fb4`. Si un i
 
 **Prohibido, sin excepción:**
 - Mandar Facebook o Instagram a Buffer. Ya no tienen canal allí; los identificadores antiguos (`6ac0ace1ea19ca0bde610b0d` Facebook, `6ac0ae23ea19ca0bde6113a1` Instagram) no existen desde el 11/10/2026.
-- Programar TikTok o YouTube en Metricool. Metricool queda de **reserva**: no se programa nada allí. Lo que queda son borradores (campo `metricool_borradores` de cada pieza); no se activan.
+- Programar TikTok o YouTube en Metricool. Metricool queda de **reserva**: no se programa nada allí.
+  - **Actualización 12/12/2026 (Sergio: «haz lo necesario para que podamos seguir publicando»).** Desde el 22/11/2026 Metricool se usa solo como desahogo de YouTube cuando no cabe en Buffer (2 Shorts por 24 h en el plan gratuito); lo hace la tarea «RRSS: cargar en Buffer las piezas de mañana». Antes de programar NADA en Metricool (cualquier sesión, también el chat), mirar `config/general.metricool_mes`: tope de 20 publicadas al mes, cada red cuenta aparte, se reinicia el día 1. Si está en 20, no se manda a Metricool: el YouTube se mueve a la siguiente hora libre de Buffer (hasta 7 días); solo si no hay hueco, alerta roja y correo. Diciembre de 2026: 19 de 20, recontado con la API de Metricool el 12/12 (las piezas de Facebook e Instagram del 1 y 2/12 también gastaron cupo). Lo que queda son borradores (campo `metricool_borradores` de cada pieza); no se activan.
 - Programar en Meta Business Suite desde una sesión sin las herramientas de navegador. **Una sesión sin navegador (por ejemplo, una sesión en la nube) deja Facebook e Instagram en `pendiente_redes`, no los manda a ninguna otra herramienta y se lo dice a Sergio.**
 
 **Cómo se publica cada red:**
