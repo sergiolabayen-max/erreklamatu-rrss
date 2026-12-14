@@ -458,14 +458,26 @@ def video(spec, out, nav):
         if E: t["modo"] = "escena"
         if A and t["tipo"] in ("gancho", "consejo"): t.update(modo="marco", marco_y=AY, marco_h=AH)
         if Z and t["tipo"] == "consejo": t.setdefault("marco_h", ZMARCO_H); t.setdefault("marco_y", ZMARCO_Y)
-        frases = t.get("subtitulos") or []; frases = [x for f in frases for x in esc.partir(f)] if E else frases; tot = sum(len(f) for f in frases) or 1
+        frases = t.get("subtitulos") or []; frases = [x for f in frases for x in esc.partir(f, spec.get("sub_tope", 38))] if E else frases; tot = sum(len(f) for f in frases) or 1
         if (Z or E) and t["tipo"] == "cierre": frases = []   # en «zonas» el teléfono ya sale en grande en la cortinilla
-        subs = []; t0 = PRE
+        # 14/12/2026 (HN1, Sergio: «los subtítulos parpadean»): el reparto por caracteres cambiaba el subtítulo a destiempo de la voz y
+        # dejaba trozos de menos de 1 s. Ahora cada cambio se engancha a la pausa real de la locución más cercana (silencedetect).
+        lim = [0.0]; acc = 0
+        for f in frases: acc += len(f); lim.append((va or D) * acc / tot)
+        if va and E and len(frases) > 1:
+            r = subprocess.run(["ffmpeg", "-hide_banner", "-i", a, "-af", "silencedetect=noise=-35dB:d=0.10", "-f", "null", "-"], capture_output=True, text=True).stderr
+            import re as _re
+            ss = [float(x) for x in _re.findall(r"silence_start: ([0-9.]+)", r)]; se = [float(x) for x in _re.findall(r"silence_end: ([0-9.]+)", r)]
+            pausas = [(x + y) / 2 for x, y in zip(ss, se)]
+            for i in range(1, len(lim) - 1):
+                cand = [m for m in pausas if lim[i - 1] + 0.7 < m < lim[i + 1] - 0.5 and abs(m - lim[i]) < 0.9]
+                if cand: lim[i] = min(cand, key=lambda m: abs(m - lim[i]))
+        subs = []
         for j, f in enumerate(frases):
-            dd = (va or D) * len(f) / tot; sp = tmp / f"sub-{n}-{j}.png"
-            if f.startswith("~"): t0 += dd; continue   # «~frase»: cuenta el tiempo pero no se pinta (ya la dice el titular)
+            sp = tmp / f"sub-{n}-{j}.png"
+            if f.startswith("~"): continue   # «~frase»: cuenta el tiempo pero no se pinta (ya la dice el titular)
             nav.png(esc.subtitulo(f) if E else a_subtitulo(f) if A else z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
-            subs.append((sp, t0, t0 + dd)); t0 += dd
+            subs.append((sp, PRE + lim[j], PRE + lim[j + 1]))
         if t["tipo"] == "cierre" and E:
             ult = [x for x in spec["tramos"] if x.get("stock")][-1]; ult = {**ult, **(ult["planos"][-1] if ult.get("planos") else {}), "planos": None, "modo": "velado"}
             bg = tmp / "bgc.mp4"; fondo(ult, D, bg); p = tmp / "cierre.png"; nav.png(esc.cierre(_zdoc, spec["cierre"], logo_caja(84)), p, VW, VH, transparente=True)

@@ -22,7 +22,8 @@
    "locucion": "¿Vuelas estas Navidades? Hay huelgas convocadas que pueden afectar a tu vuelo. Estas son las fechas.",
    "subtitulos": [
     "~¿Vuelas estas Navidades?",
-    "Hay huelgas convocadas que pueden afectar a tu vuelo.",
+    "Hay huelgas convocadas",
+    "que pueden afectar a tu vuelo.",
     "Estas son las fechas."
    ],
    "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
@@ -100,7 +101,8 @@
    "subtitulos": [
     "Si te cancelan el vuelo, tú eliges:",
     "el dinero del billete u otro vuelo.",
-    "Y mientras esperas, comida y, si hace falta, hotel."
+    "Y mientras esperas, comida y,",
+    "si hace falta, hotel."
    ],
    "stock": "vuelo-cancelado-viajera_0.mp4",
    "planos": [
@@ -134,7 +136,8 @@
     "Si la huelga es de la propia aerolínea,",
     "y te avisan con menos de catorce días,",
     "además puedes reclamar una compensación.",
-    "Si es de controladores o del aeropuerto, no hay compensación."
+    "Si es de controladores o del aeropuerto,",
+    "no hay compensación."
    ],
    "stock": "avion-pista-atardecer_3119300.mp4",
    "planos": [
@@ -189,5 +192,6 @@
   "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
   "legal": "Reglamento (CE) 261/2004 y TJUE C-28/20. Convocatorias comprobadas el 14/12/2026. Imágenes de archivo."
  },
- "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3"
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "sub_tope": 41
 }
