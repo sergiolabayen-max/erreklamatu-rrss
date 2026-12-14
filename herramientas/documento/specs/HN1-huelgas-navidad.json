@@ -1,0 +1,193 @@
+{
+ "id": "HN1-huelgas-navidad",
+ "diseno": "escena",
+ "categoria": "ACTUALIDAD",
+ "portada_pie": "Vuelos en Navidad · ERREKLAMATU",
+ "titulo": [
+  "¿Vuelas estas Navidades?",
+  "*Estas huelgas* pueden afectar a tu vuelo"
+ ],
+ "titulo_tam": 78,
+ "portada_dato": [
+  "En Navidad",
+  "huelgas convocadas"
+ ],
+ "portada_stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+ "portada_desde": 2,
+ "portada_foto_x": 40,
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "voz": "../../../recursos/voces/huelgas-navidad/HN1-1.mp3",
+   "locucion": "¿Vuelas estas Navidades? Hay huelgas convocadas que pueden afectar a tu vuelo. Estas son las fechas.",
+   "subtitulos": [
+    "~¿Vuelas estas Navidades?",
+    "Hay huelgas convocadas que pueden afectar a tu vuelo.",
+    "Estas son las fechas."
+   ],
+   "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+   "desde": 1,
+   "x": 40
+  },
+  {
+   "tipo": "lista",
+   "voz": "../../../recursos/voces/huelgas-navidad/HN1-2.mp3",
+   "locucion": "En París, el personal de los aeropuertos, del diecisiete al veinte de diciembre. Los tripulantes de cabina de Air France, del diecisiete al veintiséis. En El Prat, los vigilantes de seguridad, del veintiuno de diciembre al siete de enero. Y en Portugal, los tripulantes de easyJet, del treinta de diciembre al tres de enero.",
+   "cabecera": "Huelgas convocadas",
+   "icono": "!",
+   "items": [
+    {
+     "t": "París · 17⁠-⁠20 dic.",
+     "d": "Personal de los aeropuertos",
+     "palabra": "París"
+    },
+    {
+     "t": "Air France · 17⁠-⁠26 dic.",
+     "d": "Tripulantes de cabina",
+     "palabra": "Los tripulantes de cabina"
+    },
+    {
+     "t": "El Prat · 21 dic.⁠-⁠7 ene.",
+     "d": "Paros de los vigilantes",
+     "palabra": "En El Prat"
+    },
+    {
+     "t": "easyJet · 30 dic.⁠-⁠3 ene.",
+     "d": "Tripulantes, en Portugal",
+     "palabra": "Portugal"
+    }
+   ],
+   "total": [
+    "Convocatorias en pie",
+    "a 14 de diciembre"
+   ],
+   "subtitulos": [],
+   "stock": "panel-salidas_0.mp4",
+   "planos": [
+    {
+     "stock": "paris-torre-eiffel_0.mp4",
+     "desde": 0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "panel-salidas_0.mp4",
+     "desde": 2,
+     "dur": 3.5,
+     "x": 40
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 1,
+     "dur": 4.5,
+     "x": 60
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_0.mp4",
+     "desde": 0,
+     "x": 75
+    }
+   ],
+   "extra": 0.8
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/huelgas-navidad/HN1-3.mp3",
+   "locucion": "Si te cancelan el vuelo, tú eliges: el dinero del billete u otro vuelo. Y mientras esperas, comida y, si hace falta, hotel.",
+   "num": "SI TE CANCELAN",
+   "grande": "El dinero del billete *u otro vuelo*",
+   "pequeno": "",
+   "subtitulos": [
+    "Si te cancelan el vuelo, tú eliges:",
+    "el dinero del billete u otro vuelo.",
+    "Y mientras esperas, comida y, si hace falta, hotel."
+   ],
+   "stock": "vuelo-cancelado-viajera_0.mp4",
+   "planos": [
+    {
+     "stock": "vuelo-cancelado-viajera_0.mp4",
+     "desde": 0,
+     "dur": 4.6,
+     "x": 92
+    },
+    {
+     "stock": "cafe-bolleria-mesa_5993996.mp4",
+     "desde": 0,
+     "dur": 2.2,
+     "x": 45
+    },
+    {
+     "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+     "desde": 1.0,
+     "x": 52
+    }
+   ]
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/huelgas-navidad/HN1-4.mp3",
+   "locucion": "Si la huelga es de la propia aerolínea, y te avisan con menos de catorce días, además puedes reclamar una compensación. Si es de controladores o del aeropuerto, no hay compensación.",
+   "num": "¿COMPENSACIÓN?",
+   "grande": "Sí, si la huelga es *de tu aerolínea*",
+   "pequeno": "Y te avisan con menos de 14 días",
+   "subtitulos": [
+    "Si la huelga es de la propia aerolínea,",
+    "y te avisan con menos de catorce días,",
+    "además puedes reclamar una compensación.",
+    "Si es de controladores o del aeropuerto, no hay compensación."
+   ],
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "planos": [
+    {
+     "stock": "avion-pista-atardecer_3119300.mp4",
+     "desde": 0,
+     "dur": 6.0,
+     "x": 45
+    },
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 0,
+     "x": 35
+    }
+   ]
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/huelgas-navidad/HN1-5.mp3",
+   "locucion": "Revisa tu vuelo la víspera, y guarda la tarjeta de embarque y los tiques de lo que pagues.",
+   "num": "QUÉ HACER",
+   "grande": "Revisa tu vuelo *la víspera*",
+   "pequeno": "",
+   "subtitulos": [
+    "Revisa tu vuelo la víspera,",
+    "y guarda la tarjeta de embarque",
+    "y los tiques de lo que pagues."
+   ],
+   "stock": "tarjeta-embarque-pasaporte_0.mp4",
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-pasaporte_0.mp4",
+     "desde": 0,
+     "dur": 2.8,
+     "x": 45
+    },
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 0,
+     "x": 70
+    }
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te han cancelado el vuelo?",
+  "texto": "Te decimos qué puedes reclamar.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004 y TJUE C-28/20. Convocatorias comprobadas el 14/12/2026. Imágenes de archivo."
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3"
+}

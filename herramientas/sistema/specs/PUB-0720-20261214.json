@@ -1,0 +1,111 @@
+[
+ {
+  "id": "PUB-0720",
+  "kicker": "Huelgas de Navidad",
+  "icono": "avion",
+  "slides": [
+   {
+    "tipo": "foto",
+    "foto": "/tmp/claude-0/s/349947423912/scratchpad/huelgas/portada-panel.jpg",
+    "pos": "40% 45%",
+    "antetitulo": "Del 17 de diciembre al 7 de enero",
+    "titulo": "¿Vuelas estas Navidades? *Estas huelgas* pueden afectar a tu vuelo",
+    "sub": "Las convocatorias que siguen en pie a 14 de diciembre, con sus fechas, y qué hacer si te cancelan."
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "París · 17 al 20 de diciembre",
+    "titulo": "Huelga del personal de *los aeropuertos de París*",
+    "texto": [
+     "CGT y FO convocan en Charles de Gaulle y Orly: del jueves 17 a las 5:00 al domingo 20 a medianoche.",
+     "Si vuelas a París o haces escala allí esos días, revisa tu vuelo la víspera."
+    ],
+    "ref": "Preaviso de CGT y FO en ADP, mantenido a 13/12 (Air Journal)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Air France · 17 al 26 de diciembre",
+    "titulo": "Los tripulantes de cabina de *Air France*, convocados a la huelga",
+    "texto": [
+     "UNAC y UNSA PNC/SNPNC-FO han convocado paros del 17 al 26 de diciembre.",
+     "Los pilotos de Air France retiraron su preaviso el 12 de diciembre."
+    ],
+    "ref": "Hosteltur (10/12) y Air Journal (13/12)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "El Prat · 21 de diciembre al 7 de enero",
+    "titulo": "Paros en los *controles de seguridad* del aeropuerto de Barcelona",
+    "texto": [
+     "Los vigilantes de los filtros anuncian paros entre el 21 de diciembre y el 7 de enero, si no hay acuerdo. Servicios mínimos del 90 %.",
+     "En los paros de diciembre hubo colas: llega con tiempo."
+    ],
+    "ref": "CSIF y comité de I-SEC; VIA Empresa (8/12) y Crónica Global (10/12)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Portugal · 27 de diciembre al 3 de enero",
+    "titulo": "Huelgas en *easyJet* y en el personal de tierra de *Ryanair*",
+    "lista": [
+     "**easyJet**: tripulantes de cabina, del 30 de diciembre al 3 de enero. 293 vuelos programados en Lisboa y Oporto.",
+     "**Ryanair**: personal de tierra, 27 y 28 de diciembre. Aún no se sabe en qué aeropuertos."
+    ],
+    "ref": "Sindicatos SNPVAC y SITAVA; EFE (12/12)"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Estado español · sin fecha de fin",
+    "titulo": "Huelgas abiertas en *torres de control* y en *Barajas*",
+    "lista": [
+     "**Controladores de SAERCO**: Lanzarote, Fuerteventura, La Palma, A Coruña, Vigo, Sevilla, Jerez y Cuatro Vientos.",
+     "**Barajas**: paros parciales en el mantenimiento del sistema de equipajes.",
+     "Servicios mínimos en las dos hasta el 31 de enero."
+    ],
+    "ref": "Ministerio de Transportes, resoluciones de servicios mínimos"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Bélgica e Italia",
+    "titulo": "Bélgica, con preaviso sin fecha. *Italia, sin huelgas* en Navidad",
+    "lista": [
+     "**Bélgica**: los controladores aéreos tienen un preaviso hasta el 9 de enero, pero sin ningún día fijado.",
+     "**Italia**: la ley no permite huelgas en el transporte aéreo del 18 de diciembre al 7 de enero."
+    ],
+    "ref": "Preaviso de skeyes · ENAC, franquicia navideña"
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Si te cancelan el vuelo",
+    "titulo": "Tú eliges: *el dinero del billete u otro vuelo*",
+    "lista": [
+     "Y mientras esperas, comida y bebida, y hotel si hay que pasar la noche.",
+     "Huelga de la propia aerolínea (sus pilotos o su tripulación): además, compensación de 250 a 600 € si te avisan con menos de 14 días.",
+     "Huelga de controladores, del aeropuerto o de seguridad: no hay compensación."
+    ],
+    "ref": "Reglamento (CE) 261/2004, arts. 5, 7, 8 y 9 · TJUE, asunto C-28/20",
+    "denso": true
+   },
+   {
+    "tipo": "punto",
+    "antetitulo": "Qué hacer ahora",
+    "titulo": "Revisa tu vuelo la víspera y *guárdalo todo*",
+    "lista": [
+     "Mira el estado del vuelo en la web o en la aplicación de tu aerolínea.",
+     "Guarda la tarjeta de embarque, los avisos de la aerolínea y los tiques de lo que pagues.",
+     "No tienes que aceptar un bono: el reembolso es en dinero."
+    ],
+    "ref": "Reglamento (CE) 261/2004, arts. 7.3 y 8"
+   },
+   {
+    "tipo": "cierre",
+    "titulo": "¿Te han cancelado el vuelo por una huelga? Comenta *VUELO*",
+    "texto": "Miramos tu caso gratis y te decimos qué puedes reclamar.",
+    "lineas": [
+     "Consulta gratuita",
+     "Solo cobramos si ganamos"
+    ],
+    "ref": "Convocatorias comprobadas el 14 de diciembre de 2026"
+   }
+  ]
+ }
+]
