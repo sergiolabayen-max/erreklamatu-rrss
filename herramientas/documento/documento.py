@@ -511,7 +511,7 @@ def video(spec, out, nav):
                 nav.png(esc.portada(_zdoc, _cat(spec), e_tit(spec["titulo"][0]), spec.get("titulo_tam", 88), fimg, spec.get("portada_dato")) if E else a_gancho(spec, fimg) if A else z_gancho(spec, fimg) if Z else capa_gancho(spec, fimg), tmp / "portada.png", VW, VH)
         k0 = 1 if t["tipo"] == "cierre" else 2
         for j, (sp, a0, a1) in enumerate(subs):
-            ins += ["-loop", 1, "-framerate", 3, "-t", D, "-i", sp]
+            ins += ["-loop", 1, "-framerate", 30, "-t", D, "-i", sp]   # 14/12/2026 (PUB-0721): a 3 fps el subtítulo se encendía y apagaba un fotograma en cada cambio
             y = esc.BASE - 240 if E else (ASUB - 20) if A else (ZSUB0 - 20) if Z else (1590 if t["tipo"] == "cierre" else 1500)
             fl.append(f"{cur}[{k0+j}:v]overlay=0:{y}:enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[o{j}]"); cur = f"[o{j}]"
         fl.append(f"{cur}format=yuv420p[v]")
@@ -557,7 +557,7 @@ def voz(spec, out):
         if q: print("voz", n, "ruiditos quitados en", q)
         run("ffmpeg", "-v", "error", "-y", "-i", limpio, "-af",
             "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
-            "silenceremove=stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB:stop_silence=0.22,atempo=1.08,aresample=48000", "-ac", "1", f"{out}/voz/{n:02d}.wav")
+            "silenceremove=stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB:stop_silence=0.22,aresample=48000,rubberband=tempo=1.08:pitchq=quality:window=standard:formant=preserved", "-ac", "1", f"{out}/voz/{n:02d}.wav")
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
