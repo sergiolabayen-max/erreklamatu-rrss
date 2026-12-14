@@ -1,0 +1,195 @@
+{
+ "id": "DH1-bbva-coruna-1995",
+ "nota": "Primer vídeo de sentencias de gastos de hipoteca (modelo, 14/12/2026). AP A Coruña, Secc. 3.ª, S 298/2026, de 15/05/2026 (rollo 777/2025), confirma la del JPI 1 de Ferrol de 19/06/2025. BBVA. Hipoteca de 11/10/1995. 626,30 € + intereses + costas de las dos instancias. Abogado: Óscar Sánchez Setién. Sin nombres de clientes en este archivo (repositorio público).",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-DH1.pdf",
+ "rotulo": "Sentencia de la Audiencia Provincial de A Coruña · 15 de mayo de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Hipoteca de 1995: el BBVA dijo que *era demasiado antigua*",
+  "Tendrá que *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "626,30 €",
+  "hipoteca de 1995"
+ ],
+ "portada_stock": "coruna-torre-hercules-aerea_673646.mp4",
+ "portada_desde": 3,
+ "portada_x": 45,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Firmó su hipoteca con el BBVA en 1995.",
+    "Casi 30 años después reclamó los gastos,",
+    "y el banco dijo que la hipoteca era demasiado antigua.",
+    "Ha perdido."
+   ],
+   "locucion": "Firmó su hipoteca con el BBVA en mil novecientos noventa y cinco. Casi treinta años después reclamó los gastos, y el banco dijo que la hipoteca era demasiado antigua. Ha perdido.",
+   "voz": "../../../../voz-sentencias/DH1/1.mp3",
+   "stock": "mujer-madura-papeles-cocina_9703918.mp4",
+   "planos": [
+    {"stock": "mujer-madura-papeles-cocina_9703918.mp4", "desde": 0, "dur": 6, "x": 50},
+    {"stock": "coruna-torre-hercules-aerea_673646.mp4", "desde": 3, "x": 45}
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "Contratación ya que la fecha de formalización de la escritura",
+    "de préstamo hipotecario es anterior al 4 de mayo de 1998,",
+    "se alega que la acción restitutoria ejercitada de contrario se",
+    "encontraría prescrita."
+   ],
+   "margen": [60, 60],
+   "cita": "«…*la fecha de formalización de la escritura de préstamo hipotecario es anterior al 4 de mayo de 1998* […] *se alega que la acción restitutoria* […] *se encontraría prescrita*.»",
+   "subtitulos": [
+    "Una clienta de Ferrol ganó en el juzgado, y el BBVA recurrió.",
+    "Alegó que la ley no se aplica a las hipotecas anteriores a 1998,",
+    "y que ya era tarde para reclamar."
+   ],
+   "locucion": "Una clienta de Ferrol ganó en el juzgado, y el BBVA recurrió. Alegó que la ley no se aplica a las hipotecas anteriores a mil novecientos noventa y ocho, y que ya era tarde para reclamar.",
+   "voz": "../../../../voz-sentencias/DH1/2.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "firma-escritura-llaves_5669668.mp4",
+   "planos": [
+    {"stock": "firma-escritura-llaves_5669668.mp4", "desde": 0, "dur": 5, "x": 50},
+    {"stock": "juez-mazo-vertical_5712192.mp4", "desde": 1, "x": 50}
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 14,
+   "subrayar": [
+    "disposiciones \"se aplicarán a todos los contratos celebrados",
+    "después del 31 de diciembre de 1994\"».",
+    "de contratación que se declaran nulas, se otorgó el 11 de",
+    "octubre de 1995 y, por lo tanto, es plenamente aplicable la"
+   ],
+   "margen": [60, 60],
+   "cita": "«…*se aplicarán a todos los contratos celebrados después del 31 de diciembre de 1994* […] *se otorgó el 11 de octubre de 1995 y, por lo tanto, es plenamente aplicable la doctrina jurisprudencial*…»",
+   "subtitulos": [
+    "La Audiencia de A Coruña lo rechaza:",
+    "las normas europeas contra las cláusulas abusivas se aplican",
+    "a todos los contratos firmados desde 1995.",
+    "Y esta hipoteca es de octubre de ese año."
+   ],
+   "locucion": "La Audiencia de A Coruña lo rechaza: las normas europeas contra las cláusulas abusivas se aplican a todos los contratos firmados desde mil novecientos noventa y cinco. Y esta hipoteca es de octubre de ese año.",
+   "voz": "../../../../voz-sentencias/DH1/3.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "coruna-torre-hercules-aerea_673646.mp4",
+   "planos": [
+    {"stock": "coruna-torre-hercules-aerea_673646.mp4", "desde": 9, "dur": 6, "x": 45},
+    {"stock": "mujer-madura-papeles-cocina_9703918.mp4", "desde": 2, "x": 50}
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 14,
+   "subrayar": [
+    "considera abusiva en este caso concreto, el inicio del cómputo",
+    "de la prescripción de la acción restitutoria no puede",
+    "retrotraerse a un momento anterior, al no haberse acreditado",
+    "que el consumidor tenía «conocimiento de la abusividad de la"
+   ],
+   "margen": [60, 60],
+   "cita": "«…*el inicio del cómputo de la prescripción de la acción restitutoria no puede retrotraerse a un momento anterior, al no haberse acreditado que el consumidor tenía “conocimiento de la abusividad*…»",
+   "subtitulos": [
+    "¿Y el plazo para reclamar?",
+    "Según el Supremo, empieza a contar cuando un juez anula la cláusula,",
+    "salvo que el banco demuestre que la clienta ya sabía que era abusiva.",
+    "El BBVA no lo demostró."
+   ],
+   "locucion": "¿Y el plazo para reclamar? Según el Supremo, empieza a contar cuando un juez anula la cláusula, salvo que el banco demuestre que la clienta ya sabía que era abusiva. El BBVA no lo demostró.",
+   "voz": "../../../../voz-sentencias/DH1/4.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "juez-mazo-vertical_5712192.mp4",
+   "planos": [
+    {"stock": "juez-mazo-vertical_5712192.mp4", "desde": 6, "dur": 5, "x": 50},
+    {"stock": "coruna-torre-hercules-aerea_673646.mp4", "desde": 17, "x": 45}
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 19,
+   "columna": [95, 1400],
+   "subrayar": [
+    "Deben ser las entidades bancarias las que tomen la iniciativa,",
+    "su caso, se comprometan a la rápida devolución de lo cobrado",
+    "por la cláusula que se anula. En otro supuesto, la imposición",
+    "de costas es obligada."
+   ],
+   "margen": [60, 60],
+   "cita": "«*Deben ser las entidades bancarias las que tomen la iniciativa* […] *y, en su caso, se comprometan a la rápida devolución de lo cobrado* […] *En otro supuesto, la imposición de costas es obligada*.»",
+   "subtitulos": [
+    "Y la Audiencia le recuerda al banco",
+    "que es él quien debe tomar la iniciativa y devolver lo que cobró.",
+    "Si no lo hace, las costas las paga el banco."
+   ],
+   "locucion": "Y la Audiencia le recuerda al banco que es él quien debe tomar la iniciativa y devolver lo que cobró. Si no lo hace, las costas las paga el banco.",
+   "voz": "../../../../voz-sentencias/DH1/5.mp3",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "billetes-euro-contando_7244231.mp4",
+   "planos": [
+    {"stock": "billetes-euro-contando_7244231.mp4", "desde": 0, "dur": 5, "x": 50},
+    {"stock": "firma-escritura-llaves_5669668.mp4", "desde": 2, "x": 50}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: seiscientos veintiséis euros con treinta por los gastos de su hipoteca, los intereses desde cada pago, y las costas de las dos instancias.",
+   "voz": "../../../../voz-sentencias/DH1/6.mp3",
+   "cabecera": "Lo que el BBVA tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "626,30 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {"t": "626,30 €", "d": "por los gastos de su hipoteca", "palabra": "seiscientos"},
+    {"t": "Los intereses", "d": "desde cada pago", "palabra": "intereses"},
+    {"t": "Las costas", "d": "de las dos instancias", "palabra": "costas"}
+   ],
+   "stock": "billetes-euro-contando_7244231.mp4",
+   "desde": 8,
+   "x": 50
+  },
+  {
+   "tipo": "consejo",
+   "subtitulos": [
+    "¿Firmaste tu hipoteca antes de junio de 2019",
+    "y pagaste tú los gastos?",
+    "Aunque sea de hace 30 años, puedes reclamarlos."
+   ],
+   "locucion": "¿Firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste tú los gastos? Aunque sea de hace treinta años, puedes reclamarlos.",
+   "voz": "../../../../voz-sentencias/DH1/7.mp3",
+   "grande": "¿Hipoteca de antes de junio de 2019?|*Aunque sea antigua, puedes reclamar*",
+   "pequeno": "El plazo cuenta desde que un juez anula la cláusula, salvo que el banco pruebe que ya lo sabías.",
+   "norma": "STS 857/2024, de 14 de junio · Directiva 93/13/CEE, art. 10",
+   "stock": "pareja-mayor-papeles-casa_9833084.mp4",
+   "desde": 2,
+   "tam": 70
+  }
+ ]
+}
