@@ -498,7 +498,7 @@ def video(spec, out, nav):
                     if it.get("palabra") and va and loc.find(it["palabra"]) >= 0:
                         it["en"] = round(max(0, va * loc.find(it["palabra"]) / len(loc) - 0.2), 2)
                 doc = esc.lista(_zdoc, _cat(spec), t, PRE) if E else a_lista(spec, t, PRE) if A else z_lista(spec, t, PRE) if Z else capa_lista(spec, t, PRE)
-            else: doc = esc.titular(_zdoc, html.escape(t.get("num") or spec.get("categoria", "")), e_tit(t["grande"]), t.get("tam", 88), t.get("pequeno", "")) if E else a_consejo(spec, t) if A else z_consejo(spec, t) if Z else capa_consejo(spec, t)
+            else: doc = esc.titular(_zdoc, html.escape(t["pill"] if "pill" in t else (t.get("num") or spec.get("categoria", ""))), e_tit(t["grande"]), t.get("tam", 88), t.get("pequeno", "")) if E else a_consejo(spec, t) if A else z_consejo(spec, t) if Z else capa_consejo(spec, t)
             fr = tmp / f"fr{n:02d}"; fotogramas(nav, doc, D, fr)
             ins = ["-i", bg, "-framerate", 30, "-i", fr / "%04d.png"]; fl = ["[0:v][1:v]overlay=0:0:format=auto[c0]"]; cur = "[c0]"
             if t["tipo"] == "gancho":     # portada del vídeo (miniatura): un fotograma del fondo con el titular
@@ -557,7 +557,7 @@ def voz(spec, out):
         if q: print("voz", n, "ruiditos quitados en", q)
         run("ffmpeg", "-v", "error", "-y", "-i", limpio, "-af",
             "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
-            "silenceremove=stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB:stop_silence=0.22,aresample=48000,rubberband=tempo=1.08:pitchq=quality:window=standard:formant=preserved", "-ac", "1", f"{out}/voz/{n:02d}.wav")
+            "silenceremove=stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB:stop_silence=0.22,atempo=1.08,aresample=48000", "-ac", "1", f"{out}/voz/{n:02d}.wav")
 
 if __name__ == "__main__":
     cmd = sys.argv[1]

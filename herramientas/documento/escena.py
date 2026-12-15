@@ -41,7 +41,7 @@ def juntos(t):
     return re.sub(r"(\d) (?=(€|h\b|horas?\b|días?\b|años?\b|minutos?\b|semanas?\b|noches?\b|pasajer))", "\\1\u00a0", t)
 
 def cab(pill, tit, tam=88, peq="", lim=660):
-    return f"""<div class="e cab" style="top:{TOP}px" data-max="{lim}"><span class="ep">{pill}</span>
+    return f"""<div class="e cab" style="top:{TOP}px" data-max="{lim}">{f'<span class="ep">{pill}</span>' if pill else ''}
 <div class="et" style="font-size:{tam}px;margin-top:9px" data-bot>{juntos(tit).replace("|", "<br>")}</div>{f'<div data-bot style="margin-top:12px;font:600 40px/1.25 Poppins;text-shadow:0 2px 10px rgba({OSC},.8);text-wrap:balance">{html.escape(peq)}</div>' if peq else ''}</div>{BOTONES}"""
 
 def titular(doc, pill, tit, tam, peq="", extra=""): return doc(f'<div class="velo"></div>{cab(pill, tit, tam, peq)}{extra}', CSS)

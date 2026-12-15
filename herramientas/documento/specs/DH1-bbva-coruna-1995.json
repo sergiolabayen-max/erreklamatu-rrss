@@ -1,6 +1,6 @@
 {
  "id": "DH1-bbva-coruna-1995",
- "nota": "Primer vídeo de sentencias de gastos de hipoteca (modelo, 14/12/2026). AP A Coruña, Secc. 3.ª, S 298/2026, de 15/05/2026 (rollo 777/2025), confirma la del JPI 1 de Ferrol de 19/06/2025. BBVA. Hipoteca de 11/10/1995. 626,30 € + intereses + costas de las dos instancias. Abogado: Óscar Sánchez Setién. Sin nombres de clientes en este archivo (repositorio público). v2 (14/12/2026, correcciones de Sergio): voz ElevenLabs v3 (la v4 sonaba metálica), «bebeuvea» en la locución, se dice que es caso de Erreklamatu, sin frases abiertas («Ha perdido») e imágenes más variadas (menos mazo y costa).",
+ "nota": "Primer vídeo de sentencias de gastos de hipoteca (modelo, 14/12/2026). AP A Coruña, Secc. 3.ª, S 298/2026, de 15/05/2026 (rollo 777/2025), confirma la del JPI 1 de Ferrol de 19/06/2025. BBVA. Hipoteca de 11/10/1995. 626,30 € + intereses + costas de las dos instancias. Abogado: Óscar Sánchez Setién. Sin nombres de clientes en este archivo (repositorio público). v2 (14/12/2026, correcciones de Sergio): voz ElevenLabs v3 (la v4 sonaba metálica), «bebeuvea» en la locución, se dice que es caso de Erreklamatu, sin frases abiertas («Ha perdido») e imágenes más variadas (menos mazo y costa). v3 (15/12/2026): voz ElevenLabs v4 como los vídeos de YouTube que Sergio dio por buenos, con «BBVA» en mitad de frase y «Erreklámatu»; voz acelerada otra vez con atempo (el rubberband del 14/12 sonaba metálico); consejo con etiqueta «TU HIPOTECA» y titular del mismo tamaño que la lista.",
  "diseno": "escena",
  "categoria": "UN CASO DE ERREKLAMATU",
  "pdf": "sentencia-DH1.pdf",
@@ -35,11 +35,11 @@
   {
    "tipo": "gancho",
    "subtitulos": [
-    "El BBVA le dijo a una clienta de Erreklamatu",
+    "A una clienta de Erreklamatu le dijeron en el BBVA",
     "que su hipoteca de 1995 era demasiado antigua para reclamar los gastos.",
     "Pero la Audiencia de A Coruña le ha dado la razón a la clienta."
    ],
-   "locucion": "El bebeuvea le dijo a una clienta de Erreklamatu que su hipoteca de mil novecientos noventa y cinco era demasiado antigua para reclamar los gastos. Pero la Audiencia de A Coruña le ha dado la razón a la clienta.",
+   "locucion": "A una clienta de Erreklámatu le dijeron en el BBVA que su hipoteca de mil novecientos noventa y cinco era demasiado antigua para reclamar los gastos. Pero la Audiencia de A Coruña le ha dado la razón a la clienta.",
    "voz": "../../../../voz-sentencias/DH1/1.mp3",
    "stock": "mujer-mayor-telefono-papeles_9700334.mp4",
    "planos": [
@@ -75,7 +75,7 @@
     "Alegó que la ley no se aplica a las hipotecas anteriores a 1998,",
     "y que ya era tarde para reclamar."
    ],
-   "locucion": "Nuestra clienta ganó el juicio en Ferrol, y el bebeuvea recurrió. Alegó que la ley no se aplica a las hipotecas anteriores a mil novecientos noventa y ocho, y que ya era tarde para reclamar.",
+   "locucion": "Nuestra clienta ganó el juicio en Ferrol, y el BBVA recurrió. Alegó que la ley no se aplica a las hipotecas anteriores a mil novecientos noventa y ocho, y que ya era tarde para reclamar.",
    "voz": "../../../../voz-sentencias/DH1/2.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
@@ -151,9 +151,9 @@
     "¿Y el plazo para reclamar?",
     "Según el Supremo, empieza a contar cuando un juez anula la cláusula,",
     "salvo que el banco demuestre que la clienta ya sabía que era abusiva.",
-    "El BBVA no lo demostró."
+    "Y el banco no lo demostró."
    ],
-   "locucion": "¿Y el plazo para reclamar? Según el Supremo, empieza a contar cuando un juez anula la cláusula, salvo que el banco demuestre que la clienta ya sabía que era abusiva. El bebeuvea no lo demostró.",
+   "locucion": "¿Y el plazo para reclamar? Según el Supremo, empieza a contar cuando un juez anula la cláusula, salvo que el banco demuestre que la clienta ya sabía que era abusiva. Y el banco no lo demostró.",
    "voz": "../../../../voz-sentencias/DH1/4.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
@@ -217,7 +217,7 @@
   {
    "tipo": "lista",
    "subtitulos": [],
-   "locucion": "Esto es lo que el bebeuvea tendrá que pagarle: seiscientos veintiséis euros con treinta por los gastos de su hipoteca, los intereses desde cada pago, y las costas de las dos instancias.",
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: seiscientos veintiséis euros con treinta por los gastos de su hipoteca, los intereses desde cada pago, y las costas de las dos instancias.",
    "voz": "../../../../voz-sentencias/DH1/6.mp3",
    "cabecera": "Lo que el BBVA tendrá que pagarle",
    "total": [
@@ -253,14 +253,14 @@
     "y pagaste tú los gastos? Aunque sea de hace 30 años, puedes reclamarlos.",
     "En Erreklamatu revisamos tu caso gratis."
    ],
-   "locucion": "¿Firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste tú los gastos? Aunque sea de hace treinta años, puedes reclamarlos. En Erreklamatu revisamos tu caso gratis.",
+   "locucion": "¿Firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste tú los gastos? Aunque sea de hace treinta años, puedes reclamarlos. En Erreklámatu revisamos tu caso gratis.",
    "voz": "../../../../voz-sentencias/DH1/7.mp3",
-   "grande": "¿Hipoteca de antes de junio de 2019?|*Aunque sea antigua, puedes reclamar*",
-   "pequeno": "El plazo cuenta desde que un juez anula la cláusula, salvo que el banco pruebe que ya lo sabías.",
+   "grande": "¿La firmaste antes de junio de 2019?|*Puedes reclamar los gastos*",
    "norma": "STS 857/2024, de 14 de junio · Directiva 93/13/CEE, art. 10",
    "stock": "pareja-mayor-papeles-casa_9833084.mp4",
    "desde": 2,
-   "tam": 70
+   "tam": 74,
+   "pill": "TU HIPOTECA"
   }
  ]
 }
