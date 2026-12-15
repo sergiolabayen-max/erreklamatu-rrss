@@ -1,0 +1,212 @@
+{
+ "id": "DH3-caixabank-agoitz-2009",
+ "nota": "Lote 1 de vídeos de sentencias de gastos de hipoteca (15/12/2026), mismo modelo que DH1 (aprobado por Sergio) más un bloque de qué hacer y otro del servicio (MSG-011, MSG-035, MSG-039, MSG-040). Voz ElevenLabs v4 (Ana Beltrán) con atempo. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Agoitz, plaza 1, S 80/2026, de 09/02/2026. CaixaBank. Compraventa con subrogación y novación de 06/02/2009. Reclamación extrajudicial de 15/10/2024. 406,19 € + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH3.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Agoitz · 9 de febrero de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "CaixaBank anuló la cláusula, pero *se negó a devolver los gastos*",
+  "Un juez de Agoitz habla de *mala fe*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "406,19 €",
+  "hipoteca de 2009"
+ ],
+ "portada_stock": "abuelo-calcula-facturas-portatil_6338677.mp4",
+ "portada_desde": 3,
+ "portada_x": 45,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un cliente de Erreklamatu reclamó a CaixaBank",
+    "los gastos de su hipoteca de 2009.",
+    "El banco solo aceptó anular la cláusula, y para no devolver el dinero alegó que era tarde.",
+    "Un juez de Agoitz le ha dado la razón al cliente."
+   ],
+   "locucion": "Un cliente de Erreklámatu reclamó a Caishabank los gastos de su hipoteca de dos mil nueve. El banco solo aceptó anular la cláusula, y para no devolver el dinero alegó que era tarde. Un juez de Agóitz le ha dado la razón al cliente.",
+   "stock": "abuelo-calcula-facturas-portatil_6338677.mp4",
+   "planos": [
+    {
+     "stock": "abuelo-calcula-facturas-portatil_6338677.mp4",
+     "desde": 0,
+     "dur": 5.5,
+     "x": 45
+    },
+    {
+     "stock": "hombre-mayor-portatil-telefono_9706165.mp4",
+     "desde": 0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH3/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "la entidad demandada únicamente se avino a estimar la pretensión",
+    "nulidad de la clausula, esgrimió como argumento reiterativo que la",
+    "acción de restitución estaba prescrita en contra de lo reiterado tanto",
+    "por el TS como el TJUE, no acreditando de manera particular como",
+    "exige la jurisprudencia que la demandante conocía la nulidad por el",
+    "carácter abusivo de la cláusula."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la entidad demandada *únicamente se avino a estimar la pretensión nulidad de la clausula*, esgrimió como argumento reiterativo que la acción de restitución estaba prescrita […] *no acreditando* […] que la demandante conocía la nulidad…»",
+   "subtitulos": [
+    "El juez lo resume así: el banco repitió una y otra vez que el plazo había pasado,",
+    "pero no demostró que el cliente supiera",
+    "que la cláusula era abusiva."
+   ],
+   "locucion": "El juez lo resume así: el banco repitió una y otra vez que el plazo había pasado, pero no demostró que el cliente supiera que la cláusula era abusiva.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-maduro-portatil-cocina_9684979.mp4",
+   "planos": [
+    {
+     "stock": "hombre-maduro-portatil-cocina_9684979.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 50
+    },
+    {
+     "stock": "abuelo-calcula-facturas-portatil_6338677.mp4",
+     "desde": 10,
+     "x": 45
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH3/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "prestamista no tomó la iniciativa de reparar el daño patrimonial causado al",
+    "existiendo una jurisprudencia consolidada y reiterada sobre este tipo de",
+    "prestatario como consecuencia de la aplicación de la cláusula abusiva,",
+    "la 262/2022 de 29 de marzo de 2022 (Rec.2972/2019)), puede entenderse",
+    "esa actitud como una actuación de mala fe."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…como la entidad prestamista *no tomó la iniciativa de reparar el daño patrimonial* […] existiendo una jurisprudencia consolidada y reiterada […] *puede entenderse esa actitud como una actuación de mala fe*.»",
+   "subtitulos": [
+    "Y va más allá: con una jurisprudencia tan clara desde 2020,",
+    "que el banco no tomara la iniciativa de devolver el dinero",
+    "puede entenderse como una actuación de mala fe."
+   ],
+   "locucion": "Y va más allá: con una jurisprudencia tan clara desde dos mil veinte, que el banco no tomara la iniciativa de devolver el dinero puede entenderse como una actuación de mala fe.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-mayor-portatil-telefono_9706165.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mayor-portatil-telefono_9706165.mp4",
+     "desde": 5,
+     "dur": 4.5,
+     "x": 55
+    },
+    {
+     "stock": "hombre-mayor-trabaja-casa_3569702.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH3/3.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Caishabank tendrá que pagarle: cuatrocientos seis euros con diecinueve por los gastos de su hipoteca, los intereses desde cada pago, y las costas del juicio.",
+   "cabecera": "Lo que CaixaBank tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "406,19 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "406,19 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "abuelo-calcula-facturas-portatil_6338677.mp4",
+   "desde": 15,
+   "x": 50,
+   "voz": "../../../../voz-sentencias/DH3/4.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TUS DERECHOS",
+   "grande": "¿Anulan la cláusula pero no te pagan?|*Puedes exigir el dinero*",
+   "tam": 74,
+   "subtitulos": [
+    "Si el banco reconoce que la cláusula es abusiva",
+    "pero no te devuelve lo que pagaste, puedes reclamarlo.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "Si el banco reconoce que la cláusula es abusiva pero no te devuelve lo que pagaste, puedes reclamarlo. Solo necesitas la escritura y las facturas.",
+   "stock": "hombre-maduro-portatil-cocina_9684979.mp4",
+   "desde": 1,
+   "voz": "../../../../voz-sentencias/DH3/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "reunion-clientes-mayores_2416697.mp4",
+   "desde": 0,
+   "x": 62,
+   "voz": "../../../../voz-sentencias/servicio.mp3"
+  }
+ ]
+}

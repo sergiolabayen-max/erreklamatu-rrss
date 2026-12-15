@@ -1,0 +1,234 @@
+{
+ "id": "DH6-kutxabank-iruna-2019",
+ "nota": "Lote 1 de vídeos de sentencias de gastos de hipoteca (15/12/2026), mismo modelo que DH1 (aprobado por Sergio) más un bloque de qué hacer y otro del servicio (MSG-011, MSG-035, MSG-039, MSG-040). Voz ElevenLabs v4 (Ana Beltrán) con atempo. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Iruñea, plaza 4, S 84/2026, de 03/03/2026. Kutxabank. Hipoteca de 15/02/2019. Se reclamaron gestoría y tasación: 732,05 € + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH6.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Iruñea · 3 de marzo de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Kutxabank dijo que los gastos *se habían negociado*",
+  "Un juez de Iruñea le obliga a *devolverlos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "732,05 €",
+  "hipoteca de 2019"
+ ],
+ "portada_stock": "mujer-llaves-casa-nueva_2507622.mp4",
+ "portada_desde": 1,
+ "portada_x": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu firmó su hipoteca con Kutxabank en febrero de 2019.",
+    "Cuando reclamó los gastos, el banco dijo que se habían negociado en la sucursal.",
+    "Un juez de Iruñea le ha dado la razón a la clienta."
+   ],
+   "locucion": "Una clienta de Erreklámatu firmó su hipoteca con Cuchabank en febrero de dos mil diecinueve. Cuando reclamó los gastos, el banco dijo que se habían negociado en la sucursal. Un juez de Iruñea le ha dado la razón a la clienta.",
+   "stock": "mujer-llaves-casa-nueva_2507622.mp4",
+   "planos": [
+    {
+     "stock": "mujer-llaves-casa-nueva_2507622.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 50
+    },
+    {
+     "stock": "mujer-joven-firma-prestamo_3291810.mp4",
+     "desde": 2,
+     "x": 45
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH6/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "fueron negociadas entre las partes en la sucursal de la entidad, y una vez",
+    "acordadas se incorporaron a una Ficha de Información Personal (en",
+    "adelante, FIPER) que se entregó a la cliente junto con una minuta-borrador"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…las condiciones financieras del contrato –y entre ellas también los gastos de formalización- *fueron negociadas entre las partes en la sucursal de la entidad*…»",
+   "subtitulos": [
+    "Kutxabank alegó que los gastos se pactaron en la oficina,",
+    "que le entregó la ficha con las condiciones",
+    "y que el reparto era equilibrado."
+   ],
+   "locucion": "Cuchabank alegó que los gastos se pactaron en la oficina, que le entregó la ficha con las condiciones y que el reparto era equilibrado.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pareja-firma-hipoteca-agente_2463731.mp4",
+   "planos": [
+    {
+     "stock": "pareja-firma-hipoteca-agente_2463731.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 50
+    },
+    {
+     "stock": "mujer-joven-firma-prestamo_3291810.mp4",
+     "desde": 9,
+     "x": 45
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH6/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "sentido económico real, es un reparto formal mínimo que intenta justificar",
+    "que no es una cláusula omnicomprensiva. El abuso es consecuencia del"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«No es un reparto equilibrado en sentido económico real, *es un reparto formal mínimo que intenta justificar que no es una cláusula omnicomprensiva*.»",
+   "subtitulos": [
+    "El juez responde que eso no es un reparto equilibrado:",
+    "es un reparto formal mínimo",
+    "para que parezca que la cláusula no lo carga todo al cliente."
+   ],
+   "locucion": "El juez responde que eso no es un reparto equilibrado: es un reparto formal mínimo para que parezca que la cláusula no lo carga todo al cliente.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pareja-firma-hipoteca-agente_2463731.mp4",
+   "planos": [
+    {
+     "stock": "pareja-firma-hipoteca-agente_2463731.mp4",
+     "desde": 12,
+     "x": 50
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH6/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "indiferente, a efectos de la abusividad, que la cláusula fuera informada, que",
+    "antes de su otorgamiento se entregara a los prestatarios la Ficha de",
+    "Información Personalizada de la operación, circunstancias que tienen que",
+    "ver con la transparencia, pero no con el abuso."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…es *indiferente, a efectos de la abusividad*, que la cláusula fuera informada, que antes de su otorgamiento se entregara a los prestatarios la Ficha de Información Personalizada […] *tienen que ver con la transparencia, pero no con el abuso*.»",
+   "subtitulos": [
+    "Y que da igual que le dieran la ficha antes de firmar:",
+    "eso tiene que ver con la transparencia,",
+    "no con el abuso."
+   ],
+   "locucion": "Y que da igual que le dieran la ficha antes de firmar: eso tiene que ver con la transparencia, no con el abuso.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-joven-firma-prestamo_3291810.mp4",
+   "planos": [
+    {
+     "stock": "mujer-joven-firma-prestamo_3291810.mp4",
+     "desde": 13,
+     "x": 45
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH6/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Cuchabank tendrá que pagarle: setecientos treinta y dos euros con cinco céntimos por la gestoría y la tasación, los intereses desde cada pago, y las costas del juicio.",
+   "cabecera": "Lo que Kutxabank tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "732,05 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "732,05 €",
+     "d": "por la gestoría y la tasación",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "mujer-feliz-casa-nueva-llaves_1835406.mp4",
+   "desde": 2,
+   "x": 50,
+   "voz": "../../../../voz-sentencias/DH6/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Te dicen que se negoció?|*Puedes reclamar igual*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Firmaste tu hipoteca antes de junio de 2019 y pagaste la gestoría o la tasación?",
+    "Aunque te digan que se negoció, puedes tener derecho a recuperarlos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "¿Firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste la gestoría o la tasación? Aunque te digan que se negoció, puedes tener derecho a recuperarlos. Solo necesitas la escritura y las facturas.",
+   "stock": "mujer-llaves-casa-nueva_2507622.mp4",
+   "desde": 2,
+   "voz": "../../../../voz-sentencias/DH6/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "mujer-feliz-casa-nueva-llaves_1835406.mp4",
+   "desde": 8,
+   "voz": "../../../../voz-sentencias/servicio.mp3"
+  }
+ ]
+}

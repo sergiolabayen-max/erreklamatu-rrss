@@ -205,3 +205,28 @@ Rotación (Sergio, 30/10/2026): no repetir el mismo vídeo de archivo en piezas 
 | `abogada-clienta-mayor-papeles_1368899.mp4` | https://www.magnific.com/premium-video/we-need-go-through-this-together_1368899 (Yuri Arcurs) | 14/12/2026 | Real (filtro «Exclude AI»), 4K, 9 s | DH1 / PUB-0723 v2 |
 | `firma-asesora-banco-cliente_474258.mp4` | https://www.magnific.com/free-video/adult-daughter-mature-father-signing-agreement-with-female-advisor_474258 | 14/12/2026 | Real (filtro «Exclude AI»), 4K, 11 s | DH1 / PUB-0723 v2 |
 | `oficina-pasillo-ejecutivos_1883293.mp4` | https://www.magnific.com/premium-video/business-people-walking-corridor-office-4k_1883293 (Wavebreak) | 14/12/2026 | Real (filtro «Exclude AI»), 4K, 12 s | DH1 / PUB-0723 v2 |
+| hombre-mayor-pensativo-leyendo-documento_7785973.mp4 | https://www.magnific.com/premium-video/thoughtful-elderly-man-reading-document-while-sitting-home_7785973 | PUB-0725 |
+| hombre-mayor-preocupado-documento_7785991.mp4 | https://www.magnific.com/premium-video/elderly-man-reading-document-with-concerned-expression_7785991 | PUB-0725 |
+| hombre-mayor-abre-sobre_2776930.mp4 | https://www.magnific.com/free-video/senior-man-slitting-envelope-with-stationery-knife-classic-cabinet_2776930 | PUB-0725 |
+| pamplona-aerea-san-saturnino_948093.mp4 (1080p) | https://www.magnific.com/premium-video/city-aerial-descends-church-san-saturnino-pamplona-spain_948093 | PUB-0725 |
+| hombre-mayor-reunion-despacho_3554497.mp4 | https://www.magnific.com/premium-video/business-meeting-office_3554497 | PUB-0725 |
+| abuelo-calcula-facturas-portatil_6338677.mp4 | https://www.magnific.com/premium-video/grandfather-calculating-household-bills-bank-loan-online-domestic-expenditures-payment-laptop-app_6338677 | PUB-0726 |
+| hombre-maduro-portatil-cocina_9684979.mp4 | https://www.magnific.com/premium-video/mature-man-working-laptop-home-kitchen-table_9684979 | PUB-0726 |
+| hombre-mayor-portatil-telefono_9706165.mp4 | https://www.magnific.com/premium-video/senior-man-working-laptop-talking-phone-home_9706165 | PUB-0726 |
+| hombre-mayor-trabaja-casa_3569702.mp4 | https://www.magnific.com/premium-video/older-man-working-from-home_3569702 | PUB-0726 |
+| reunion-clientes-mayores_2416697.mp4 | https://www.magnific.com/premium-video/client-meeting-business-senior-people_2416697 | PUB-0726 |
+| pontevedra-aerea_2321448.mp4 | https://www.magnific.com/premium-video/pontevedra-city-galicia-spain-aerial-view_2321448 | PUB-0727 |
+| mujer-mayor-confusa-documentos-portatil_2965245.mp4 | https://www.magnific.com/premium-video/senior-woman-confused-documents-laptop_2965245 | PUB-0727 |
+| mujer-mayor-documentos-smartphone-vertical_9673930.mp4 | https://www.magnific.com/premium-video/senior-woman-reviewing-documents-while-talking-smartphone_9673930 | PUB-0727 |
+| mujer-mayor-telefono-cocina_6297339.mp4 | https://www.magnific.com/premium-video/senior-woman-talking-phone-kitchen-table_6297339 | PUB-0727 |
+| mujer-mayor-reunion-oficina-joven_2764076.mp4 | https://www.magnific.com/premium-video/senior-professional-woman-meeting-office-with-young-woman_2764076 | PUB-0727 |
+| jaen-catedral-aerea_420767.mp4 | https://www.magnific.com/premium-video/spain-jaen-cathedral-catedral-de-jaen-flying-shoots-this-old-church-with-drone-4k-24fps-using-nd-filter-also-it-can-be-seen-old-town-jaen_420767 | PUB-0728 |
+| hombre-mayor-factura-confuso_1436355.mp4 | https://www.magnific.com/premium-video/confused-old-man-looking-overpriced-bill_1436355 | PUB-0728 |
+| hombre-mayor-telefono-enfadado_1436398.mp4 | https://www.magnific.com/premium-video/old-man-talking-phone-gets-angry_1436398 | PUB-0728 |
+| hombre-mira-documentos-pensativo_1432008.mp4 | https://www.magnific.com/premium-video/man-looking-documents-is-thoughtful_1432008 | PUB-0728 |
+| hombre-mayor-portatil-despacho_6855885.mp4 | https://www.magnific.com/premium-video/senior-man-working-laptop-home-office_6855885 | PUB-0728 |
+| hombre-mayor-reunion-mujer-oficina_1237824.mp4 | https://www.magnific.com/premium-video/interview-recruitment-meeting-office_1237824 | PUB-0728 |
+| mujer-llaves-casa-nueva_2507622.mp4 | https://www.magnific.com/premium-video/woman-holding-up-keys-while-standing-her-new_2507622 | PUB-0729 |
+| mujer-joven-firma-prestamo_3291810.mp4 | https://www.magnific.com/premium-video/young-woman-signs-loan-agreement_3291810 | PUB-0729 |
+| pareja-firma-hipoteca-agente_2463731.mp4 | https://www.magnific.com/premium-video/happy-couple-meeting-real-estate-agent-buying-house-new-home-owners-signing-mortgage-lease-agreement-purchasing-property-shaking-hands-with-realtor-enjoying-investment_2463731 | PUB-0729 |
+| mujer-feliz-casa-nueva-llaves_1835406.mp4 | https://www.magnific.com/premium-video/portrait-happy-woman-standing-outside-new-home-with-keys_1835406 | PUB-0729 |

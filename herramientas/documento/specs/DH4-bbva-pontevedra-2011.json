@@ -1,0 +1,236 @@
+{
+ "id": "DH4-bbva-pontevedra-2011",
+ "nota": "Lote 1 de vídeos de sentencias de gastos de hipoteca (15/12/2026), mismo modelo que DH1 (aprobado por Sergio) más un bloque de qué hacer y otro del servicio (MSG-011, MSG-035, MSG-039, MSG-040). Voz ElevenLabs v4 (Ana Beltrán) con atempo. Sin nombres de clientes en este archivo (repositorio público). AP Pontevedra, Secc. 1.ª, S 464/2026, de 16/09/2026 (rollo 707/2025), confirma la del JPI 4 de Pontevedra de 16/05/2025. BBVA. Hipoteca de 12/07/2011. 1.080,73 € + intereses + costas de las dos instancias.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH4.pdf",
+ "rotulo": "Sentencia de la Audiencia Provincial de Pontevedra · 16 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El BBVA culpó a su clienta de *no reclamar antes*",
+  "La Audiencia de Pontevedra le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.080,73 €",
+  "hipoteca de 2011"
+ ],
+ "portada_stock": "pontevedra-aerea_2321448.mp4",
+ "portada_desde": 2,
+ "portada_x": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "El BBVA le dijo a una clienta de Erreklamatu",
+    "que ya era tarde para reclamar los gastos de su hipoteca,",
+    "y que la culpa era suya por no haberlo hecho antes.",
+    "La Audiencia de Pontevedra le ha dado la razón a la clienta."
+   ],
+   "locucion": "El BBVA le dijo a una clienta de Erreklámatu que ya era tarde para reclamar los gastos de su hipoteca, y que la culpa era suya por no haberlo hecho antes. La Audiencia de Pontevedra le ha dado la razón a la clienta.",
+   "stock": "mujer-mayor-telefono-cocina_6297339.mp4",
+   "planos": [
+    {
+     "stock": "mujer-mayor-telefono-cocina_6297339.mp4",
+     "desde": 0,
+     "dur": 6,
+     "x": 55
+    },
+    {
+     "stock": "pontevedra-aerea_2321448.mp4",
+     "desde": 4,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH4/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "cualquier consumidor conoció o pudo razonablemente conocer que tenía",
+    "derecho a reclamar la devolución de sus gastos a lo largo de 2016 y, como",
+    "demandante no conoció que tenía derecho a reclamar en 2017 fue por su",
+    "completa pasividad;"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*cualquier consumidor conoció o pudo razonablemente conocer que tenía derecho a reclamar* la devolución de sus gastos a lo largo de 2016 […] *fue por su completa pasividad*…»",
+   "subtitulos": [
+    "Nuestra clienta ganó en el juzgado, y el BBVA recurrió.",
+    "Alegó que, tras una sentencia del Supremo de 2015, cualquier cliente sabía que podía reclamar,",
+    "y que si ella no lo hizo fue por su completa pasividad."
+   ],
+   "locucion": "Nuestra clienta ganó en el juzgado, y el BBVA recurrió. Alegó que, tras una sentencia del Supremo de dos mil quince, cualquier cliente sabía que podía reclamar, y que si ella no lo hizo fue por su completa pasividad.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-mayor-confusa-documentos-portatil_2965245.mp4",
+   "planos": [
+    {
+     "stock": "mujer-mayor-confusa-documentos-portatil_2965245.mp4",
+     "desde": 0,
+     "dur": 5.5,
+     "x": 50
+    },
+    {
+     "stock": "mujer-mayor-documentos-smartphone-vertical_9673930.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH4/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "banco demandado, más allá de la alegada notoriedad o publicidad de",
+    "determinados hechos, no ha demostrado que esta concreta consumidora",
+    "conociese el carácter abusivo de la cláusula en cuestión y que, una vez",
+    "conocida, hubiese dejado transcurrir cinco años sin ejercitar su acción."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el banco demandado, más allá de la alegada notoriedad o publicidad de determinados hechos, *no ha demostrado que esta concreta consumidora conociese el carácter abusivo de la cláusula*…»",
+   "subtitulos": [
+    "La Audiencia lo rechaza: que el asunto saliera en las noticias no basta.",
+    "El banco tenía que demostrar que esta clienta sabía que la cláusula era abusiva.",
+    "Y no lo demostró."
+   ],
+   "locucion": "La Audiencia lo rechaza: que el asunto saliera en las noticias no basta. El banco tenía que demostrar que esta clienta sabía que la cláusula era abusiva. Y no lo demostró.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pontevedra-aerea_2321448.mp4",
+   "planos": [
+    {
+     "stock": "pontevedra-aerea_2321448.mp4",
+     "desde": 10,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "mujer-mayor-reunion-oficina-joven_2764076.mp4",
+     "desde": 0,
+     "x": 60
+    }
+   ],
+   "columna": [
+    110,
+    1530
+   ],
+   "voz": "../../../../voz-sentencias/DH4/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 12,
+   "subrayar": [
+    "15.- Por último, no puede el Banco apelante invocar la supuesta pasividad de",
+    "la demandante cuando él mismo no ha tomado la iniciativa de reparar el daño",
+    "patrimonial causado a consecuencia de la aplicación de la cláusula abusiva."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*no puede el Banco apelante invocar la supuesta pasividad de la demandante cuando él mismo no ha tomado la iniciativa de reparar el daño* patrimonial causado…»",
+   "subtitulos": [
+    "Y añade: el banco no puede culparla de pasividad",
+    "cuando él mismo no hizo nada",
+    "por devolverle el dinero."
+   ],
+   "locucion": "Y añade: el banco no puede culparla de pasividad cuando él mismo no hizo nada por devolverle el dinero.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "mujer-mayor-telefono-cocina_6297339.mp4",
+   "planos": [
+    {
+     "stock": "mujer-mayor-telefono-cocina_6297339.mp4",
+     "desde": 4,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH4/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: mil ochenta euros con setenta y tres por los gastos de su hipoteca, los intereses desde cada pago, y las costas de las dos instancias.",
+   "cabecera": "Lo que el BBVA tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "1.080,73 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.080,73 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "mil"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "de las dos instancias",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "mujer-mayor-confusa-documentos-portatil_2965245.mp4",
+   "desde": 2,
+   "x": 50,
+   "voz": "../../../../voz-sentencias/DH4/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TUS DERECHOS",
+   "grande": "¿El banco dice que es tarde?|*Tiene que demostrarlo*",
+   "tam": 74,
+   "subtitulos": [
+    "Si firmaste tu hipoteca antes de junio de 2019 y pagaste los gastos,",
+    "no basta con que el banco diga que es tarde:",
+    "tiene que demostrar que tú sabías que la cláusula era abusiva."
+   ],
+   "locucion": "Si firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste los gastos, no basta con que el banco diga que es tarde: tiene que demostrar que tú sabías que la cláusula era abusiva.",
+   "stock": "mujer-mayor-documentos-smartphone-vertical_9673930.mp4",
+   "desde": 2,
+   "voz": "../../../../voz-sentencias/DH4/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "mujer-mayor-reunion-oficina-joven_2764076.mp4",
+   "desde": 8,
+   "x": 60,
+   "voz": "../../../../voz-sentencias/servicio.mp3"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "id": "DH5-bbva-jaen-2009",
+ "nota": "Lote 1 de vídeos de sentencias de gastos de hipoteca (15/12/2026), mismo modelo que DH1 (aprobado por Sergio) más un bloque de qué hacer y otro del servicio (MSG-011, MSG-035, MSG-039, MSG-040). Voz ElevenLabs v4 (Ana Beltrán) con atempo. Sin nombres de clientes en este archivo (repositorio público). AP Jaén, Secc. 1.ª, S 1410/2026, de 06/10/2026 (rollo 906/2025), confirma la del JPI 1 de Jaén de 23/05/2025. BBVA. Escritura de ampliación y novación de 21/05/2009. 1.247,32 € + intereses + costas de las dos instancias. No citar la fecha de la STJUE que da la sentencia («25 de enero de 2024»): está mal en el original.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH5.pdf",
+ "rotulo": "Sentencia de la Audiencia Provincial de Jaén · 6 de octubre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El BBVA dijo que su cliente *debía saberlo desde 2016*",
+  "La Audiencia de Jaén le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.247,32 €",
+  "hipoteca ampliada en 2009"
+ ],
+ "portada_stock": "jaen-catedral-aerea_420767.mp4",
+ "portada_desde": 2,
+ "portada_x": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "El BBVA sostenía que un cliente de Erreklamatu",
+    "debía saber desde 2016 que podía reclamar los gastos de su hipoteca,",
+    "y que ya era tarde.",
+    "La Audiencia de Jaén le ha dado la razón al cliente."
+   ],
+   "locucion": "El BBVA sostenía que un cliente de Erreklámatu debía saber desde dos mil dieciséis que podía reclamar los gastos de su hipoteca, y que ya era tarde. La Audiencia de Jaén le ha dado la razón al cliente.",
+   "stock": "hombre-mayor-factura-confuso_1436355.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mayor-factura-confuso_1436355.mp4",
+     "desde": 0,
+     "dur": 5.5,
+     "x": 50
+    },
+    {
+     "stock": "jaen-catedral-aerea_420767.mp4",
+     "desde": 4,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH5/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "la fecha de publicación de la sentencia judicial que declara la nulidad de la cláusula",
+    "de gastos del BBVA S.A con efecto colectivo y ultra partes, el 21 de enero de 2016 y",
+    "el consumidor ha actuado con total pasividad y la improcedente imposición de las"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el dies a quo del plazo de prescripción ha de establecerse desde *la fecha de publicación de la sentencia judicial que declara la nulidad de la cláusula de gastos del BBVA* […] *el 21 de enero de 2016* […] *el consumidor ha actuado con total pasividad*…»",
+   "subtitulos": [
+    "Nuestro cliente ganó en el juzgado, y el BBVA recurrió.",
+    "Dijo que el plazo empezó a contar en enero de 2016, con una sentencia contra el banco,",
+    "y que el cliente había actuado con total pasividad."
+   ],
+   "locucion": "Nuestro cliente ganó en el juzgado, y el BBVA recurrió. Dijo que el plazo empezó a contar en enero de dos mil dieciséis, con una sentencia contra el banco, y que el cliente había actuado con total pasividad.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-mayor-telefono-enfadado_1436398.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mayor-telefono-enfadado_1436398.mp4",
+     "desde": 3,
+     "dur": 5,
+     "x": 50
+    },
+    {
+     "stock": "hombre-mira-documentos-pensativo_1432008.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "columna": [
+    312,
+    1600
+   ],
+   "voz": "../../../../voz-sentencias/DH5/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "se puede presumir que la información de que dispone el consumidor, más escasa",
+    "que la del profesional, incluya el conocimiento de la jurisprudencia nacional en",
+    "materia de derechos de los consumidores, a pesar de que dicha jurisprudencia esté"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*no se puede presumir que la información de que dispone el consumidor, más escasa que la del profesional, incluya el conocimiento de la jurisprudencia nacional* en materia de derechos de los consumidores…»",
+   "subtitulos": [
+    "La Audiencia lo rechaza: no se puede dar por hecho",
+    "que el cliente, que tiene menos información que el banco,",
+    "conozca la jurisprudencia."
+   ],
+   "locucion": "La Audiencia lo rechaza: no se puede dar por hecho que el cliente, que tiene menos información que el banco, conozca la jurisprudencia.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "jaen-catedral-aerea_420767.mp4",
+   "planos": [
+    {
+     "stock": "jaen-catedral-aerea_420767.mp4",
+     "desde": 10,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "hombre-mayor-portatil-despacho_6855885.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "columna": [
+    312,
+    1600
+   ],
+   "voz": "../../../../voz-sentencias/DH5/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 10,
+   "subrayar": [
+    "prescripción puede comenzar a contar una vez evaluada la cláusula de gastos y",
+    "declarada su nulidad por sentencia judicial. Es a partir de ese momento cuando el",
+    "consumidor conoce que su cláusula es abusiva, así como sus efectos."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el plazo de prescripción puede comenzar a contar una vez evaluada la cláusula de gastos y *declarada su nulidad por sentencia judicial. Es a partir de ese momento cuando el consumidor conoce que su cláusula es abusiva*…»",
+   "subtitulos": [
+    "¿Y el plazo para reclamar?",
+    "Empieza cuando un juez anula la cláusula:",
+    "es entonces cuando el cliente sabe que es abusiva."
+   ],
+   "locucion": "¿Y el plazo para reclamar? Empieza cuando un juez anula la cláusula: es entonces cuando el cliente sabe que es abusiva.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-mira-documentos-pensativo_1432008.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mira-documentos-pensativo_1432008.mp4",
+     "desde": 8,
+     "x": 50
+    }
+   ],
+   "columna": [
+    312,
+    1600
+   ],
+   "voz": "../../../../voz-sentencias/DH5/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: mil doscientos cuarenta y siete euros con treinta y dos por los gastos de su hipoteca, los intereses desde cada pago, y las costas de las dos instancias.",
+   "cabecera": "Lo que el BBVA tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "1.247,32 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.247,32 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "mil"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "de las dos instancias",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "hombre-mayor-factura-confuso_1436355.mp4",
+   "desde": 12,
+   "x": 50,
+   "voz": "../../../../voz-sentencias/DH5/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿La firmaste o ampliaste antes de junio de 2019?|*Puedes reclamar*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Firmaste tu hipoteca, o una ampliación, antes de junio de 2019",
+    "y pagaste tú los gastos? Puedes tener derecho a recuperarlos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "¿Firmaste tu hipoteca, o una ampliación, antes de junio de dos mil diecinueve y pagaste tú los gastos? Puedes tener derecho a recuperarlos. Solo necesitas la escritura y las facturas.",
+   "stock": "hombre-mayor-portatil-despacho_6855885.mp4",
+   "desde": 3,
+   "voz": "../../../../voz-sentencias/DH5/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "hombre-mayor-reunion-mujer-oficina_1237824.mp4",
+   "desde": 0,
+   "x": 55,
+   "voz": "../../../../voz-sentencias/servicio.mp3"
+  }
+ ]
+}

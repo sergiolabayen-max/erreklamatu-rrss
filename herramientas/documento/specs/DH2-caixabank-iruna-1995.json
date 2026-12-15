@@ -1,0 +1,242 @@
+{
+ "id": "DH2-caixabank-iruna-1995",
+ "nota": "Lote 1 de vídeos de sentencias de gastos de hipoteca (15/12/2026), mismo modelo que DH1 (aprobado por Sergio) más un bloque de qué hacer y otro del servicio (MSG-011, MSG-035, MSG-039, MSG-040). Voz ElevenLabs v4 (Ana Beltrán) con atempo. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Iruñea, plaza 7, S 111/2026, de 06/03/2026. CaixaBank (antes CAN). Subrogación de 27/11/1995, préstamo cancelado en 2015. 263,01 € + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH2.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Iruñea · 6 de marzo de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "CaixaBank anuló la cláusula, pero *no devolvía los gastos*",
+  "Un juez de Iruñea le obliga a *pagarlos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "263,01 €",
+  "hipoteca de 1995"
+ ],
+ "portada_stock": "pamplona-aerea-san-saturnino_948093.mp4",
+ "portada_desde": 2,
+ "portada_x": 50,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un cliente de Erreklamatu pidió a CaixaBank",
+    "los gastos de su hipoteca de 1995.",
+    "El banco anuló la cláusula, pero se negó a devolverle el dinero.",
+    "Un juez de Iruñea le ha dado la razón al cliente."
+   ],
+   "locucion": "Un cliente de Erreklámatu pidió a Caishabank los gastos de su hipoteca de mil novecientos noventa y cinco. El banco anuló la cláusula, pero se negó a devolverle el dinero. Un juez de Iruñea le ha dado la razón al cliente.",
+   "stock": "hombre-mayor-pensativo-leyendo-documento_7785973.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mayor-pensativo-leyendo-documento_7785973.mp4",
+     "desde": 0,
+     "dur": 5.5,
+     "x": 50
+    },
+    {
+     "stock": "pamplona-aerea-san-saturnino_948093.mp4",
+     "desde": 3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH2/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "restitutorios, rehusó devolverlos alegando que la acción de reclamación de",
+    "cantidad había prescrito por haber transcurrido más de 5 años desde la",
+    "fecha de cancelación del préstamo hipotecario (27.11.15)"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*rehusó devolverlos alegando que la acción de reclamación de cantidad había prescrito* por haber transcurrido más de 5 años desde la fecha de cancelación del préstamo hipotecario…»",
+   "subtitulos": [
+    "CaixaBank alegó que era tarde:",
+    "habían pasado más de cinco años desde que el cliente terminó de pagar la hipoteca.",
+    "Pero, ya en el juicio, aceptó devolver el dinero."
+   ],
+   "locucion": "Caishabank alegó que era tarde: habían pasado más de cinco años desde que el cliente terminó de pagar la hipoteca. Pero, ya en el juicio, aceptó devolver el dinero.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-mayor-abre-sobre_2776930.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mayor-abre-sobre_2776930.mp4",
+     "desde": 2,
+     "dur": 5,
+     "x": 50
+    },
+    {
+     "stock": "hombre-mayor-preocupado-documento_7785991.mp4",
+     "desde": 0,
+     "x": 55
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH2/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "reconocer la nulidad de la cláusula es incompleta, o, dicho de otro modo,",
+    "no pasa de ser una hueca o semi/hueca declaración formal. La nulidad de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la manifestación de la entidad en el sentido de reconocer la nulidad de la cláusula es incompleta, o, dicho de otro modo, *no pasa de ser una hueca o semi/hueca declaración formal*.»",
+   "subtitulos": [
+    "Aun así, el banco no quería que se declarara nula la cláusula.",
+    "El juez es claro: reconocerla como abusiva sin devolver el dinero",
+    "no pasa de ser una declaración hueca."
+   ],
+   "locucion": "Aun así, el banco no quería que se declarara nula la cláusula. El juez es claro: reconocerla como abusiva sin devolver el dinero no pasa de ser una declaración hueca.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "pamplona-aerea-san-saturnino_948093.mp4",
+   "planos": [
+    {
+     "stock": "pamplona-aerea-san-saturnino_948093.mp4",
+     "desde": 7,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "hombre-mayor-abre-sobre_2776930.mp4",
+     "desde": 12,
+     "x": 50
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH2/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "deben imponerse a los bancos o cajas aun en los casos de allanamiento",
+    "total sin reclamación extrajudicial previa si, conocedores como son de los",
+    "criterios jurisprudenciales sobre gastos desde las SSTS 23.01.19, no",
+    "adoptaron ningún tipo de conducta proactiva (de reembolso, ofrecimiento,"
+   ],
+   "margen": [
+    60,
+    20
+   ],
+   "cita": "«…las costas *deben imponerse a los bancos o cajas* […] si, conocedores como son de los criterios jurisprudenciales sobre gastos desde las SSTS 23.01.19, *no adoptaron ningún tipo de conducta proactiva*…»",
+   "subtitulos": [
+    "Y como el banco conocía la jurisprudencia desde 2019",
+    "y no hizo nada por devolver el dinero antes del juicio,",
+    "también tendrá que pagar las costas."
+   ],
+   "locucion": "Y como el banco conocía la jurisprudencia desde dos mil diecinueve y no hizo nada por devolver el dinero antes del juicio, también tendrá que pagar las costas.",
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "stock": "hombre-mayor-pensativo-leyendo-documento_7785973.mp4",
+   "planos": [
+    {
+     "stock": "hombre-mayor-pensativo-leyendo-documento_7785973.mp4",
+     "desde": 4,
+     "x": 50
+    }
+   ],
+   "columna": [
+    230,
+    1420
+   ],
+   "voz": "../../../../voz-sentencias/DH2/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "locucion": "Esto es lo que Caishabank tendrá que pagarle: doscientos sesenta y tres euros con un céntimo por la notaría, el registro y la tasación, los intereses desde cada pago, y las costas del juicio.",
+   "cabecera": "Lo que CaixaBank tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "263,01 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "263,01 €",
+     "d": "por notaría, registro y tasación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "stock": "hombre-mayor-abre-sobre_2776930.mp4",
+   "desde": 6,
+   "x": 50,
+   "voz": "../../../../voz-sentencias/DH2/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Ya terminaste de pagarla?|*Aún puedes reclamar*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Firmaste tu hipoteca antes de junio de 2019 y pagaste tú los gastos?",
+    "Aunque ya esté cancelada, puedes tener derecho a recuperarlos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "¿Firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste tú los gastos? Aunque ya esté cancelada, puedes tener derecho a recuperarlos. Solo necesitas la escritura y las facturas.",
+   "stock": "hombre-mayor-pensativo-leyendo-documento_7785973.mp4",
+   "desde": 1,
+   "voz": "../../../../voz-sentencias/DH2/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "hombre-mayor-reunion-despacho_3554497.mp4",
+   "desde": 0,
+   "x": 35,
+   "voz": "../../../../voz-sentencias/servicio.mp3"
+  }
+ ]
+}
