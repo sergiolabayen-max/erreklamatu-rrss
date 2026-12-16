@@ -71,7 +71,7 @@ def recortes(spec, out):
     hechos = 0
     for n, t in enumerate(spec["tramos"], 1):
         if t["tipo"] == "doc" and t.get("subrayar"):
-            sub = dict(spec); sub.update({k: t[k] for k in ("pagina_num", "subrayar", "margen", "columna", "ocultar") if k in t}); sub.pop("pagina", None)
+            sub = dict(spec); sub.update({k: t[k] for k in ("pagina_num", "subrayar", "margen", "columna", "ocultar", "pdf") if k in t}); sub.pop("pagina", None)
             recorte(sub, out, f"-{n:02d}"); hechos += 1
     if not hechos and spec.get("pdf"): recorte(spec, out)   # sin sentencia (p. ej. alertas): no hay recorte
 
@@ -491,7 +491,7 @@ def video(spec, out, nav):
             elif t["tipo"] == "doc":
                 frag, meta = frag_de(n); t0d = PRE + float(t.get("doc_entra", 0)); t1d = t0d + float(t.get("papel", max(2.4, min(3.4, D * .34))))
                 cita = comic.marcado(t.get("cita") or spec.get("cita", "")).replace("<b>", '<b style="background:rgba(0,232,135,.5);font-weight:600">')
-                doc = esc.documento(_zdoc, _cat(spec), spec.get("rotulo") or f"Sentencia del {spec.get('juzgado','')} · {spec.get('fecha','')}", frag, meta["marcas"], meta["size"], t0d, t1d, cita, spec.get("cita_etiqueta", "Texto literal de la sentencia")) if E else (z_doc if Z else capa_doc)(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
+                doc = esc.documento(_zdoc, _cat(spec), t.get("rotulo") or spec.get("rotulo") or f"Sentencia del {spec.get('juzgado','')} · {spec.get('fecha','')}", frag, meta["marcas"], meta["size"], t0d, t1d, cita, spec.get("cita_etiqueta", "Texto literal de la sentencia")) if E else (z_doc if Z else capa_doc)(spec, frag, meta["marcas"], meta["size"], PRE + float(t.get("doc_entra", 0)), t.get("cita"))
             elif t["tipo"] == "lista":
                 loc = t.get("locucion", "")
                 for it in t["items"]:      # «palabra»: la partida entra cuando la voz la nombra (reparto por caracteres)

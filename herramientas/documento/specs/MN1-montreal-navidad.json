@@ -1,0 +1,272 @@
+{
+ "id": "MN1-montreal-navidad",
+ "diseno": "escena",
+ "categoria": "VUELOS DESDE FUERA DE EUROPA",
+ "portada_pie": "Casos reales de ERREKLAMATU · 2026",
+ "titulo": [
+  "¿Vuelves con escala|en *Estambul o Doha*?",
+  "51 pasajeros con retraso logran *más de 30.000 €*"
+ ],
+ "titulo_tam": 78,
+ "portada_dato": [
+  "30.868,53 €",
+  "para 51 pasajeros en 2026"
+ ],
+ "portada_stock": "estambul-aeropuerto-4k.mp4",
+ "portada_desde": 2,
+ "rotulo": "Sentencia de la Sección de lo Mercantil del Tribunal de Instancia de Bilbo · 9 de julio de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "voz": "../../../../voces/montreal-navidad/M1.mp3",
+   "locucion": "¿Vuelves por Navidad de Asia, África o América, con escala en Estambul o en Doha? Si llegas con muchas horas de retraso, puedes reclamar, aunque no se aplique el reglamento europeo.",
+   "subtitulos": [
+    "~¿Vuelves por Navidad de Asia, África o América,",
+    "con escala en Estambul o en Doha?",
+    "Si llegas con muchas horas de retraso, puedes reclamar,",
+    "aunque no se aplique el reglamento europeo."
+   ],
+   "stock": "estambul-aeropuerto-4k.mp4",
+   "planos": [
+    {
+     "stock": "estambul-aeropuerto-4k.mp4",
+     "desde": 0,
+     "dur": 3.6,
+     "x": 50
+    },
+    {
+     "stock": "doha-skyline-4k.mp4",
+     "desde": 2,
+     "dur": 2.8,
+     "x": 30
+    },
+    {
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 1,
+     "x": 40
+    }
+   ]
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../../voces/montreal-navidad/M2.mp3",
+   "locucion": "Si vuelves desde fuera de la Unión Europea con una aerolínea que no es europea, el reglamento no se aplica. Pero el Convenio de Montreal obliga a la aerolínea a responder por los retrasos.",
+   "num": "LA NORMA",
+   "grande": "El *Convenio de Montreal* también te protege",
+   "pequeno": "Vuelos desde fuera de la UE con aerolínea no europea",
+   "subtitulos": [
+    "Si vuelves desde fuera de la Unión Europea",
+    "con una aerolínea que no es europea,",
+    "el reglamento no se aplica.",
+    "Pero el Convenio de Montreal obliga a la aerolínea",
+    "a responder por los retrasos."
+   ],
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "planos": [
+    {
+     "stock": "avion-pista-atardecer_3119300.mp4",
+     "desde": 0,
+     "dur": 5.5,
+     "x": 45
+    },
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 1,
+     "x": 50
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pdf": "sentencia-D19.pdf",
+   "rotulo": "Sentencia de la Sección de lo Mercantil del Tribunal de Instancia de Bilbo · 9 de julio de 2026",
+   "pagina_num": 2,
+   "subrayar": [
+    "aunque no resulta de aplicación el RE, sí que el retraso",
+    "es indemnizable en este caso"
+   ],
+   "margen": [
+    120,
+    60
+   ],
+   "cita": "«… *aunque no resulta de aplicación el RE, sí que el retraso es indemnizable en este caso*…»",
+   "voz": "../../../../voces/montreal-navidad/M3.mp3",
+   "locucion": "Veintiséis viajeros volvían de Uzbekistán a Bilbo con Turkish. Perdieron la conexión en Estambul y llegaron con más de veinte horas de retraso. Para el juez, aunque no se aplique el reglamento, ese retraso se paga: seiscientos euros a cada uno.",
+   "subtitulos": [
+    "26 viajeros volvían de Uzbekistán a Bilbo con Turkish.",
+    "Perdieron la conexión en Estambul",
+    "y llegaron con más de 20 horas de retraso.",
+    "Para el juez, aunque no se aplique el reglamento,",
+    "ese retraso se paga: 600 € a cada uno."
+   ],
+   "doc_entra": 5.5,
+   "extra": 0.6,
+   "stock": "estambul-aeropuerto-4k.mp4",
+   "planos": [
+    {
+     "stock": "estambul-aeropuerto-4k.mp4",
+     "desde": 4,
+     "dur": 3.5,
+     "x": 60
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 3,
+     "x": 55
+    }
+   ]
+  },
+  {
+   "tipo": "doc",
+   "pdf": "sentencia-D72.pdf",
+   "rotulo": "Sentencia del Tribunal de Instancia de Bilbo (Mercantil), plaza n.º 1 · 30 de noviembre de 2026",
+   "pagina_num": 3,
+   "subrayar": [
+    "La circusntancia que alega la",
+    "transportista (avería), no puede considerarse, por falta de prueba de su carácter",
+    "excepcional, una causa extraordinaria eximente"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«… *La circusntancia que alega la transportista (avería), no puede considerarse, por falta de prueba de su carácter excepcional, una causa extraordinaria eximente*…»",
+   "voz": "../../../../voces/montreal-navidad/M4.mp3",
+   "locucion": "Cuatro pasajeros de Saudia llegaron treinta y cuatro horas tarde. La aerolínea alegó una avería, pero no probó que fuera algo excepcional. Seiscientos euros a cada uno.",
+   "subtitulos": [
+    "Cuatro pasajeros de Saudia llegaron 34 horas tarde.",
+    "La aerolínea alegó una avería,",
+    "pero no probó que fuera algo excepcional.",
+    "600 € a cada uno."
+   ],
+   "doc_entra": 3.0,
+   "extra": 0.6,
+   "stock": "pasajeros-preocupados-panel_7578374.mp4",
+   "planos": [
+    {
+     "stock": "pasajeros-preocupados-panel_7578374.mp4",
+     "desde": 2,
+     "x": 55
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "../../../../voces/montreal-navidad/M5.mp3",
+   "locucion": "Este año, cincuenta y un pasajeros defendidos por Erreklámatu han conseguido más de treinta mil euros. Turkish, treinta y nueve pasajeros. Qatar, cinco. Saudia, cinco. E Iunáited, dos.",
+   "cabecera": "Lo que han conseguido en 2026",
+   "items": [
+    {
+     "t": "Turkish · 23.400 €",
+     "d": "39 pasajeros, desde Uzbekistán y Bangkok",
+     "palabra": "Turkish"
+    },
+    {
+     "t": "Qatar Airways · 3.000 €",
+     "d": "5 pasajeros, 14 horas tarde",
+     "palabra": "Qatar"
+    },
+    {
+     "t": "Saudia · 3.000 €",
+     "d": "5 pasajeros, en dos sentencias",
+     "palabra": "Saudia, cinco"
+    },
+    {
+     "t": "United · 1.468,53 €",
+     "d": "2 pasajeros, con hotel y comida",
+     "palabra": "Iunáited"
+    }
+   ],
+   "total": [
+    "En total, 51 pasajeros:",
+    "30.868,53 €"
+   ],
+   "subtitulos": [],
+   "extra": 1.4,
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "desde": 6,
+   "x": 60
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../../voces/montreal-navidad/M6.mp3",
+   "locucion": "Ojo: aquí no hay una cantidad fija. El juez valora el daño, aunque muchos toman como referencia los seiscientos euros del reglamento. Y solo tienes dos años para reclamar.",
+   "num": "NO ES AUTOMÁTICO",
+   "grande": "Tienes *2 años* para reclamar",
+   "pequeno": "Sin cantidad fija: el juez valora el daño",
+   "norma": "Convenio de Montreal, arts. 19 y 35",
+   "subtitulos": [
+    "Ojo: aquí no hay una cantidad fija.",
+    "El juez valora el daño, aunque muchos toman",
+    "como referencia los 600 € del reglamento.",
+    "Y solo tienes dos años para reclamar."
+   ],
+   "stock": "juez-mazo-vertical_5712192.mp4",
+   "planos": [
+    {
+     "stock": "juez-mazo-vertical_5712192.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ]
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../../voces/montreal-navidad/M7.mp3",
+   "locucion": "Guarda las tarjetas de embarque de todos los vuelos y de cada viajero. Y apunta lo que te ha supuesto el retraso: días de trabajo, planes perdidos o noches sin dormir.",
+   "num": "QUÉ GUARDAR",
+   "grande": "Las *tarjetas de embarque* de todos",
+   "pequeno": "Y apunta lo que te ha supuesto el retraso",
+   "subtitulos": [
+    "Guarda las tarjetas de embarque",
+    "de todos los vuelos y de cada viajero.",
+    "Y apunta lo que te ha supuesto el retraso:",
+    "días de trabajo, planes perdidos o noches sin dormir."
+   ],
+   "stock": "tarjeta-embarque-pasaporte-4k.mp4",
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-pasaporte-4k.mp4",
+     "desde": 0,
+     "dur": 4.2,
+     "x": 55
+    },
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 1,
+     "x": 60
+    }
+   ]
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../../voces/montreal-navidad/M8.mp3",
+   "locucion": "En Erreklámatu estudiamos tu caso gratis. Si hay algo que reclamar, nos ocupamos de todo, y solo cobramos si ganamos.",
+   "num": "ERREKLAMATU",
+   "grande": "Consulta *gratis*. Solo cobramos *si ganamos*",
+   "pequeno": "Nos ocupamos de todo",
+   "subtitulos": [
+    "En Erreklamatu estudiamos tu caso gratis.",
+    "Si hay algo que reclamar, nos ocupamos de todo,",
+    "y solo cobramos si ganamos."
+   ],
+   "stock": "abogada-clienta-mayor-papeles_1368899.mp4",
+   "desde": 1,
+   "x": 45
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Has vuelto con retraso?",
+  "texto": "Te decimos qué puedes reclamar.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19 y 35; Reglamento (CE) 261/2004 como referencia. Casos de ERREKLAMATU resueltos en 2026. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "sub_tope": 41
+}
