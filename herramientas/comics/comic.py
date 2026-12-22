@@ -282,11 +282,15 @@ def mezclar_y_cerrar(spec, out, tmp, segs):
     final = f"{out}/{spec['id']}-video.mp4"
     run("ffmpeg", "-v", "error", "-y", "-i", tmp / "solo_video.mp4", "-i", audio, "-f", "lavfi", "-i", f"color=c=0x00e887:s={VW}x12:r=30:d={total:.3f}",
         "-filter_complex", f"[0:v][2:v]overlay=x='-W+W*t/{total:.3f}':y={VH - 12}:shortest=1,format=yuv420p[v]",
-        "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", 21, "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final)
+        "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", 21, "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", final)
     shutil.copy(tmp / "portada.png", f"{out}/{spec['id']}-portada.png")
     # copia ligera para Meta (< 10 MiB)
     if os.path.getsize(final) > 9.5 * 2**20:
-        run("ffmpeg", "-v", "error", "-y", "-i", final, "-c:v", "libx264", "-preset", "veryfast", "-crf", 27, "-c:a", "copy", "-movflags", "+faststart", f"{out}/{spec['id']}-video-meta.mp4")
+        ligera = f"{out}/{spec['id']}-video-meta.mp4"
+        # 22/12/2026: a tamaño justo en dos pasadas; con crf fijo, los de más de 70 s se pasaban de 10 MiB (el sonido acaba a 192 kb/s)
+        br = int((9.4 * 2**23) / total - 200_000)
+        for ps in (["-pass", 1, "-an", "-f", "null", "/dev/null"], ["-pass", 2, "-c:a", "copy", "-movflags", "+faststart", ligera]):
+            run("ffmpeg", "-v", "error", "-y", "-i", final, "-c:v", "libx264", "-preset", "medium", "-b:v", br, "-passlogfile", tmp / "pase", *ps)
     print("vídeo:", final, f"{total:.1f}s", f"{os.path.getsize(final) / 2**20:.1f} MiB")
 
 def cargar(f):

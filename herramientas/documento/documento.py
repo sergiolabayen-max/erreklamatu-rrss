@@ -477,7 +477,8 @@ def video(spec, out, nav):
             sp = tmp / f"sub-{n}-{j}.png"
             if f.startswith("~"): continue   # «~frase»: cuenta el tiempo pero no se pinta (ya la dice el titular)
             nav.png(esc.subtitulo(f) if E else a_subtitulo(f) if A else z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
-            subs.append((sp, PRE + lim[j], PRE + lim[j + 1]))
+            # 22/12/2026: el primero entra con el plano y el último aguanta hasta el siguiente, sin huecos entre planos
+            subs.append((sp, 0 if j == 0 else PRE + lim[j], D + 1 if j == len(frases) - 1 else PRE + lim[j + 1]))
         if t["tipo"] == "cierre" and E:
             ult = [x for x in spec["tramos"] if x.get("stock")][-1]; ult = {**ult, **(ult["planos"][-1] if ult.get("planos") else {}), "planos": None, "modo": "velado"}
             bg = tmp / "bgc.mp4"; fondo(ult, D, bg); p = tmp / "cierre.png"; nav.png(esc.cierre(_zdoc, spec["cierre"], logo_caja(84)), p, VW, VH, transparente=True)
@@ -557,7 +558,7 @@ def voz(spec, out):
         if q: print("voz", n, "ruiditos quitados en", q)
         run("ffmpeg", "-v", "error", "-y", "-i", limpio, "-af",
             "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.02,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
-            "silenceremove=stop_periods=-1:stop_duration=0.22:stop_threshold=-42dB:stop_silence=0.22,atempo=1.08,aresample=48000", "-ac", "1", f"{out}/voz/{n:02d}.wav")
+            "silenceremove=stop_periods=-1:stop_duration=0.42:stop_threshold=-42dB:stop_silence=0.42,aresample=48000", "-ac", "1", f"{out}/voz/{n:02d}.wav")
 
 if __name__ == "__main__":
     cmd = sys.argv[1]
