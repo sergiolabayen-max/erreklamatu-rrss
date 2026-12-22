@@ -475,7 +475,9 @@ def video(spec, out, nav):
         subs = []
         for j, f in enumerate(frases):
             sp = tmp / f"sub-{n}-{j}.png"
-            if f.startswith("~"): continue   # «~frase»: cuenta el tiempo pero no se pinta (ya la dice el titular)
+            # «~frase»: no se pinta si abre el plano (ya la dice el titular). A mitad de plano sí se pinta: si no, el subtítulo desaparece unos segundos (22/12/2026)
+            if all(x.startswith("~") for x in frases[:j + 1]): continue
+            f = f.lstrip("~")
             nav.png(esc.subtitulo(f) if E else a_subtitulo(f) if A else z_subtitulo(f) if Z else subtitulo_html(f), sp, VW, 300, transparente=True)
             # 22/12/2026: el primero entra con el plano y el último aguanta hasta el siguiente, sin huecos entre planos
             subs.append((sp, 0 if j == 0 else PRE + lim[j], D + 1 if j == len(frases) - 1 else PRE + lim[j + 1]))
