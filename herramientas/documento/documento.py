@@ -105,9 +105,15 @@ def recorte(spec, out, suf=""):
     ocultar = [norm(x) for x in spec.get("ocultar", [])]
     loc = os.path.join(os.environ.get("SENTENCIAS", "/mnt/user-data/uploads/Magnific/sentencias"), spec.get("pdf", "x").replace(".pdf", ".ocultar.txt"))
     if os.path.exists(loc): ocultar += [norm(x) for x in open(loc, encoding="utf8").read().split()]   # nombres de clientes: solo en el Mac, nunca en el repositorio
-    for w in words:
+    # partículas de un apellido compuesto («De La») entre dos palabras tapadas: también se tapan (solo con mayúscula, para no tocar «de» en las fechas)
+    tap = [w["n"] in ocultar or any(re.search(p, w["t"]) for p in SENSIBLE) for w in words]
+    for i, w in enumerate(words):
+        j = i
+        while j < len(words) and words[j]["t"] in ("De", "Del", "La", "Las", "Los"): j += 1
+        if j > i and i and tap[i - 1] and j < len(words) and tap[j]: tap[i:j] = [True] * (j - i)
+    for w, tw in zip(words, tap):
         if not (top <= w["y"] <= bot): continue
-        if w["n"] in ocultar or any(re.search(p, w["t"]) for p in SENSIBLE):
+        if tw:
             d.rectangle([w["x"] - 4, w["y"] - 4, w["x"] + w["w"] + 4, w["y"] + w["h"] + 4], fill=(20, 20, 20)); tapadas.append(w["t"])
     frag = im.crop((X0, top, X1, bot))
     frag.save(f"{out}/fragmento{suf}.png")
