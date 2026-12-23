@@ -39,10 +39,10 @@
    ],
    "locucion": "Wizz Air dijo que había avisado del cambio de vuelo con tiempo. Pero mandó el aviso a un correo que no era el de la reserva.",
    "voz": "../../../../voz-sentencias/D59/1.mp3",
-   "stock": "mujer-portatil-correo-casa_1468692.mp4",
+   "stock": "manos-tecleando-portatil_7457582.mp4",
    "planos": [
     {
-     "stock": "mujer-portatil-correo-casa_1468692.mp4",
+     "stock": "manos-tecleando-portatil_7457582.mp4",
      "desde": 0,
      "dur": 5,
      "x": 70
@@ -120,10 +120,10 @@
    "voz": "../../../../voz-sentencias/D59/3.mp3",
    "doc_entra": 0.0,
    "extra": 0.6,
-   "stock": "mujer-portatil-correo-casa_1468692.mp4",
+   "stock": "manos-tecleando-portatil_7457582.mp4",
    "planos": [
     {
-     "stock": "mujer-portatil-correo-casa_1468692.mp4",
+     "stock": "manos-tecleando-portatil_7457582.mp4",
      "desde": 4,
      "dur": 4,
      "x": 70

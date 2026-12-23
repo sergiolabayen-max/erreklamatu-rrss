@@ -1,0 +1,273 @@
+{
+ "id": "DH13-bbva-alacant-2007",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Alacant, plaza 5 bis, S 791/2026, de 27/02/2026 (JV 1533/2025). BBVA. Hipoteca de 05/06/2007. La reclamación previa por cláusula suelo que aportó el banco no prueba que conociera la nulidad de la de gastos. 632,33 € (261,10 notaría, 150,83 registro, 220,40 gestoría) + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH13.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Alacant · 27 de febrero de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El BBVA usó la cláusula suelo *para no devolver los gastos*",
+  "Una jueza de Alacant le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "632,33 €",
+  "hipoteca de 2007"
+ ],
+ "portada_stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+ "portada_desde": 2,
+ "portada_x": 57,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un cliente de Erreklamatu reclamó los gastos de su hipoteca de 2007.",
+    "El BBVA le dijo que era tarde, y sacó una reclamación anterior por la cláusula suelo.",
+    "Una jueza de Alacant le ha dado la razón al cliente."
+   ],
+   "locucion": "Un cliente de Erreklámatu reclamó los gastos de su hipoteca de dos mil siete. El BBVA le dijo que era tarde, y sacó una reclamación anterior por la cláusula suelo. Una jueza de Alacant le ha dado la razón al cliente.",
+   "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+   "desde": 0,
+   "x": 57,
+   "planos": [
+    {
+     "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+     "desde": 0,
+     "dur": 8,
+     "x": 57
+    },
+    {
+     "stock": "alicante-postiguet-aerea_7629746.mp4",
+     "desde": 2,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH13/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "La parte demandada se ha allanado a la declaración de nulidad de la cláusula de",
+    "gastos y se ha opuesto a la acción restitutoria alegando prescripción."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«La parte demandada *se ha allanado a la declaración de nulidad* de la cláusula de gastos y *se ha opuesto a la acción restitutoria* alegando prescripción.»",
+   "subtitulos": [
+    "En el juicio, el BBVA aceptó que la cláusula de gastos era nula.",
+    "Pero se negó a devolver el dinero, porque según el banco el plazo había pasado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "En el juicio, el BBVA aceptó que la cláusula de gastos era nula. Pero se negó a devolver el dinero, porque según el banco el plazo había pasado.",
+   "stock": "hombre-mayor-documentos-sofa-b_6104108.mp4",
+   "desde": 0,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "hombre-mayor-documentos-sofa-b_6104108.mp4",
+     "desde": 0,
+     "dur": 6.5,
+     "x": 53
+    },
+    {
+     "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+     "desde": 3,
+     "x": 57
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH13/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "La reclamación extrajudicial que aporta la parte demandada se refiere a la cláusula",
+    "suelo, lo que no acredita que la parte actora tuviera conocimiento de la nulidad de la",
+    "cláusula de gastos impugnada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«La reclamación extrajudicial que aporta la parte demandada *se refiere a la cláusula suelo, lo que no acredita que la parte actora tuviera conocimiento de la nulidad de la cláusula de gastos*…»",
+   "subtitulos": [
+    "La jueza responde que son dos cláusulas distintas.",
+    "Reclamar por la cláusula suelo no demuestra que supiera que la de gastos también era abusiva."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza responde que son dos cláusulas distintas. Reclamar por la cláusula suelo no demuestra que supiera que la de gastos también era abusiva.",
+   "stock": "alicante-postiguet-aerea_7629746.mp4",
+   "desde": 8,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "alicante-postiguet-aerea_7629746.mp4",
+     "desde": 8,
+     "dur": 3.6,
+     "x": 50
+    },
+    {
+     "stock": "hombre-mayor-documentos-sofa-b_6104108.mp4",
+     "desde": 0,
+     "x": 53
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH13/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "De este modo, dado que no ha quedado acreditado el momento a partir del cual el",
+    "concreto consumidor (parte actora) tuvo conocimiento o pudo conocer que la",
+    "concreta cláusula de gastos contenida en la escritura objeto de autos era abusiva y"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…dado que *no ha quedado acreditado el momento a partir del cual el concreto consumidor* […] *tuvo conocimiento o pudo conocer* que la concreta cláusula de gastos […] era abusiva…»",
+   "subtitulos": [
+    "Y como el banco no probó cuándo lo supo este cliente,",
+    "no puede decir que el plazo haya pasado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y como el banco no probó cuándo lo supo este cliente, no puede decir que el plazo haya pasado.",
+   "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+   "desde": 0,
+   "x": 57,
+   "planos": [
+    {
+     "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+     "desde": 0,
+     "x": 57
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH13/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que el BBVA tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "632,33 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "632,33 €",
+     "d": "por la notaría, el registro y la gestoría",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: seiscientos treinta y dos euros con treinta y tres por la notaría, el registro y la gestoría, los intereses desde cada pago, y las costas del juicio.",
+   "stock": "hombre-mayor-documentos-sofa-b_6104108.mp4",
+   "desde": 0,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "hombre-mayor-documentos-sofa-b_6104108.mp4",
+     "desde": 0,
+     "dur": 6.8,
+     "x": 53
+    },
+    {
+     "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+     "desde": 0,
+     "x": 57
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH13/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Ya reclamaste la cláusula suelo?|*Los gastos son otra reclamación*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Ya reclamaste la cláusula suelo?",
+    "Los gastos de la hipoteca son otra reclamación.",
+    "Si la firmaste antes de junio de 2019 y los pagaste, puedes tener derecho a recuperarlos."
+   ],
+   "locucion": "¿Ya reclamaste la cláusula suelo? Los gastos de la hipoteca son otra reclamación. Si la firmaste antes de junio de dos mil diecinueve y los pagaste, puedes tener derecho a recuperarlos.",
+   "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+   "desde": 0,
+   "x": 57,
+   "planos": [
+    {
+     "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+     "desde": 0,
+     "dur": 7.5,
+     "x": 57
+    },
+    {
+     "stock": "hombre-mayor-documentos-sofa-b_6104108.mp4",
+     "desde": 0,
+     "x": 53
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH13/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "reunion-clientes-mayores_2416697.mp4",
+   "desde": 0,
+   "x": 55,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "reunion-clientes-mayores_2416697.mp4",
+     "desde": 0,
+     "dur": 6.8,
+     "x": 55
+    },
+    {
+     "stock": "hombre-mayor-documentos-sofa_6104124.mp4",
+     "desde": 4,
+     "x": 57
+    }
+   ]
+  }
+ ]
+}

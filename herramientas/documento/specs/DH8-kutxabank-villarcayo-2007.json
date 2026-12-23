@@ -1,0 +1,259 @@
+{
+ "id": "DH8-kutxabank-villarcayo-2007",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Villarcayo, plaza 2, S 85/2026, de 05/10/2026 (JV 454/2025). Kutxabank. Hipoteca de 29/03/2007. Reclamación previa de 30/10/2024. 635,98 € + intereses + costas (aprecia también mala fe).",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH8.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Villarcayo · 5 de octubre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Kutxabank admitió que la cláusula era nula, pero *no devolvió los gastos*",
+  "Un juez de Villarcayo aprecia *mala fe*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "635,98 €",
+  "hipoteca de 2007"
+ ],
+ "portada_stock": "mujer-madura-facturas-cocina_4253979.mp4",
+ "portada_desde": 3,
+ "portada_x": 53,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu le pidió a Kutxabank los gastos de su hipoteca de 2007.",
+    "El banco no se los devolvió y ella tuvo que ir a los tribunales.",
+    "Un juez de Villarcayo le ha dado la razón a la clienta."
+   ],
+   "locucion": "Una clienta de Erreklámatu le pidió a Cuchabank los gastos de su hipoteca de dos mil siete. El banco no se los devolvió y ella tuvo que ir a los tribunales. Un juez de Villarcayo le ha dado la razón a la clienta.",
+   "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+   "desde": 0,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+     "desde": 0,
+     "dur": 8.5,
+     "x": 53
+    },
+    {
+     "stock": "mujer-madura-facturas-cocina-b_4254291.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH8/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "allana la demandada respecto de la nulidad de la cláusula de",
+    "imputación de gastos al prestatario. Sin embargo, opone como",
+    "excepciones la indebida cuantía y la prescripción de la acción",
+    "de restitución de cantidades."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«Se allana la demandada respecto de la nulidad de la cláusula […] *Sin embargo, opone* […] *la prescripción de la acción de restitución de cantidades.*»",
+   "subtitulos": [
+    "Ya en el juicio, Kutxabank aceptó que la cláusula era nula.",
+    "Pero siguió sin devolver el dinero: alegó que el plazo para reclamarlo había pasado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Ya en el juicio, Cuchabank aceptó que la cláusula era nula. Pero siguió sin devolver el dinero: alegó que el plazo para reclamarlo había pasado.",
+   "stock": "oficina-pasillo-ejecutivos_1883293.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "oficina-pasillo-ejecutivos_1883293.mp4",
+     "desde": 0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "mujer-madura-facturas-cocina-b_4254291.mp4",
+     "desde": 5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH8/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "que se dictara una primera sentencia del TS respecto de un",
+    "contrato con el BBVA en el año 2015, publicada en el 2016, no",
+    "puede constituir prueba suficiente para considerar que la",
+    "actora conoció o pudo conocer"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…que se dictara una primera sentencia del TS respecto de un contrato con el BBVA en el año 2015 […] *no puede constituir prueba suficiente para considerar que la actora conoció o pudo conocer*…»",
+   "subtitulos": [
+    "El juez lo rechaza: que el Supremo anulara en 2015 una cláusula de otro banco",
+    "no prueba que esta clienta supiera que la suya era abusiva."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "El juez lo rechaza: que el Supremo anulara en dos mil quince una cláusula de otro banco no prueba que esta clienta supiera que la suya era abusiva.",
+   "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+   "desde": 8,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+     "desde": 8,
+     "x": 53
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH8/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "a pesar de existir ya una jurisprudencia tanto del Tribunal",
+    "Supremo como del Tribunal de Justicia de la Unión Europea",
+    "indicando que la acción de restitución no está prescrita, la",
+    "demandada ha vuelto a oponer este motivo."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«También existe *mala fe* porque a pesar de existir ya una jurisprudencia […] indicando que la acción de restitución no está prescrita, *la demandada ha vuelto a oponer este motivo.*»",
+   "subtitulos": [
+    "Y ve mala fe: el Supremo y el Tribunal Europeo ya lo habían aclarado,",
+    "y aun así el banco volvió a decir que era tarde."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y ve mala fe: el Supremo y el Tribunal Europeo ya lo habían aclarado, y aun así el banco volvió a decir que era tarde.",
+   "stock": "mujer-madura-facturas-cocina-b_4254291.mp4",
+   "desde": 3,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-madura-facturas-cocina-b_4254291.mp4",
+     "desde": 3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH8/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Kutxabank tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "635,98 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "635,98 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que Cuchabank tendrá que pagarle: seiscientos treinta y cinco euros con noventa y ocho por los gastos de su hipoteca, los intereses desde cada pago, y las costas del juicio.",
+   "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+   "desde": 2,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+     "desde": 2,
+     "x": 53
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH8/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TUS DERECHOS",
+   "grande": "¿Te anulan la cláusula|pero no te pagan?|*Puedes reclamar el dinero*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Tu banco acepta que la cláusula es nula, pero no te devuelve el dinero?",
+    "Si firmaste tu hipoteca antes de junio de 2019 y pagaste los gastos, puedes reclamarlo.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "¿Tu banco acepta que la cláusula es nula, pero no te devuelve el dinero? Si firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste los gastos, puedes reclamarlo. Solo necesitas la escritura y las facturas.",
+   "stock": "mujer-madura-facturas-cocina-b_4254291.mp4",
+   "desde": 1,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-madura-facturas-cocina-b_4254291.mp4",
+     "desde": 1,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH8/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "abogada-clienta-contrato_1277905.mp4",
+   "desde": 0,
+   "x": 40,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "abogada-clienta-contrato_1277905.mp4",
+     "desde": 0,
+     "dur": 7.5,
+     "x": 40
+    },
+    {
+     "stock": "mujer-madura-facturas-cocina_4253979.mp4",
+     "desde": 10,
+     "x": 53
+    }
+   ]
+  }
+ ]
+}

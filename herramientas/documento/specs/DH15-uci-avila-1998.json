@@ -1,0 +1,250 @@
+{
+ "id": "DH15-uci-avila-1998",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Ávila, plaza 5, S 174/2026, de 29/09/2026 (JV 73/2025). Unión de Créditos Inmobiliarios (UCI). Hipoteca de 08/07/1998. Reconoció 728,74 € con carácter subsidiario; prescripción desestimada. + intereses + costas (estimación sustancial).",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH15.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Ávila · 29 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Hipoteca de 1998: la financiera dijo que *era tarde*",
+  "Una jueza de Ávila le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "728,74 €",
+  "hipoteca de 1998"
+ ],
+ "portada_stock": "mujer-mayor-lila-pensativa_2677806.mp4",
+ "portada_desde": 6,
+ "portada_x": 57,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu firmó su hipoteca en 1998 con la financiera Unión de Créditos Inmobiliarios.",
+    "Cuando reclamó los gastos, le dijeron que era tarde.",
+    "Una jueza de Ávila le ha dado la razón a la clienta."
+   ],
+   "locucion": "Una clienta de Erreklámatu firmó su hipoteca en mil novecientos noventa y ocho con la financiera Unión de Créditos Inmobiliarios. Cuando reclamó los gastos, le dijeron que era tarde. Una jueza de Ávila le ha dado la razón a la clienta.",
+   "stock": "mujer-mayor-lila-pensativa_2677806.mp4",
+   "desde": 0,
+   "x": 57,
+   "planos": [
+    {
+     "stock": "mujer-mayor-lila-pensativa_2677806.mp4",
+     "desde": 0,
+     "dur": 8.5,
+     "x": 57
+    },
+    {
+     "stock": "avila-murallas-aerea.mp4",
+     "desde": 2,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH15/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "Debe señalarse que la propia demandada, con carácter subsidiario a la excepción",
+    "de prescripción formulada, reconoció como procedente la devolución de la suma de",
+    "728,74 euros, para el supuesto de que dicha excepción fuera desestimada, por lo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la propia demandada* […] *reconoció como procedente la devolución de la suma de 728,74 euros*, para el supuesto de que dicha excepción fuera desestimada…»",
+   "subtitulos": [
+    "La financiera aceptó que la cláusula era nula, y no discutía la cantidad.",
+    "Solo alegaba que el plazo para reclamar había pasado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La financiera aceptó que la cláusula era nula, y no discutía la cantidad. Solo alegaba que el plazo para reclamar había pasado.",
+   "stock": "mujer-mayor-lila-cocina_2174159.mp4",
+   "desde": 0,
+   "x": 20,
+   "planos": [
+    {
+     "stock": "mujer-mayor-lila-cocina_2174159.mp4",
+     "desde": 0,
+     "x": 20
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH15/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "la existencia de comunicación alguna previa, ni de actuación desarrollada en el",
+    "marco de la relación contractual mantenida con la actora, de la que pueda inferirse",
+    "que ésta conocía con anterioridad la abusividad de la cláusula de gastos y los",
+    "derechos restitutorios derivados de su nulidad."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la demandada no ha acreditado la existencia de comunicación alguna previa* […] de la que pueda inferirse que ésta conocía con anterioridad la abusividad de la cláusula de gastos…»",
+   "subtitulos": [
+    "La jueza lo rechaza: la financiera no demostró que hubiera avisado a la clienta,",
+    "ni que ella supiera que la cláusula era abusiva."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza lo rechaza: la financiera no demostró que hubiera avisado a la clienta, ni que ella supiera que la cláusula era abusiva.",
+   "stock": "avila-murallas-aerea.mp4",
+   "desde": 9,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "avila-murallas-aerea.mp4",
+     "desde": 9,
+     "dur": 3.6,
+     "x": 50
+    },
+    {
+     "stock": "mujer-mayor-lila-pensativa_2677806.mp4",
+     "desde": 9,
+     "x": 57
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH15/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "cual es la prescripción de la acción restitutoria, obligando a la parte actora a acudir al",
+    "proceso para obtener el íntegro reconocimiento de su derecho."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*obligando a la parte actora a acudir al proceso* para obtener el íntegro reconocimiento de su derecho.»",
+   "subtitulos": [
+    "Y como la obligó a ir a juicio para recuperar su dinero,",
+    "la financiera también tendrá que pagar las costas."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y como la obligó a ir a juicio para recuperar su dinero, la financiera también tendrá que pagar las costas.",
+   "stock": "clienta-mayor-asesora_2323654.mp4",
+   "desde": 0,
+   "x": 65,
+   "planos": [
+    {
+     "stock": "clienta-mayor-asesora_2323654.mp4",
+     "desde": 0,
+     "x": 65
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH15/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que la financiera tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "728,74 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "728,74 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que la financiera tendrá que pagarle: setecientos veintiocho euros con setenta y cuatro por los gastos de su hipoteca, los intereses desde cada pago, y las costas del juicio.",
+   "stock": "mujer-mayor-lila-cocina_2174159.mp4",
+   "desde": 3,
+   "x": 20,
+   "planos": [
+    {
+     "stock": "mujer-mayor-lila-cocina_2174159.mp4",
+     "desde": 3,
+     "x": 20
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH15/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Tu hipoteca es de una financiera?|*También puedes reclamar*",
+   "tam": 74,
+   "subtitulos": [
+    "No solo se puede reclamar a los bancos: también a las financieras.",
+    "Y aunque tu hipoteca sea de finales de los 90, puedes tener derecho a recuperar los gastos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "No solo se puede reclamar a los bancos: también a las financieras. Y aunque tu hipoteca sea de finales de los noventa, puedes tener derecho a recuperar los gastos. Solo necesitas la escritura y las facturas.",
+   "stock": "mujer-mayor-lila-pensativa_2677806.mp4",
+   "desde": 4,
+   "x": 57,
+   "planos": [
+    {
+     "stock": "mujer-mayor-lila-pensativa_2677806.mp4",
+     "desde": 4,
+     "x": 57
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH15/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "clienta-mayor-asesora_2323654.mp4",
+   "desde": 8,
+   "x": 65,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "clienta-mayor-asesora_2323654.mp4",
+     "desde": 8,
+     "x": 65
+    }
+   ]
+  }
+ ]
+}

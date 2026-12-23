@@ -1,0 +1,261 @@
+{
+ "id": "DH11-santander-valencia-2005",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de València, plaza 25, S 919/2026, de 05/08/2026 (JV 218/2025). Banco Santander. Hipoteca de 02/11/2005. Allanamiento total; no consta respuesta estimatoria a la reclamación previa; costas (art. 395 LEC y STS 25/04/2024). 1.096,54 € + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH11.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de València · 5 de agosto de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Reclamó los gastos de su hipoteca y *tuvo que demandar al Santander*",
+  "Un juez de València impone *las costas al banco*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.096,54 €",
+  "hipoteca de 2005"
+ ],
+ "portada_stock": "hombre-camisa-blanca-telefono_9414885.mp4",
+ "portada_desde": 8,
+ "portada_x": 13,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; arts. 394 y 395 LEC. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un cliente de Erreklamatu le pidió al Santander que anulara la cláusula de gastos de su hipoteca de 2005.",
+    "El banco no atendió su petición, y tuvo que demandarlo.",
+    "Un juez de València obliga al banco a pagar."
+   ],
+   "locucion": "Un cliente de Erreklámatu le pidió al Santander que anulara la cláusula de gastos de su hipoteca de dos mil cinco. El banco no atendió su petición, y tuvo que demandarlo. Un juez de València obliga al banco a pagar.",
+   "stock": "hombre-camisa-blanca-telefono_9414885.mp4",
+   "desde": 0,
+   "x": 13,
+   "planos": [
+    {
+     "stock": "hombre-camisa-blanca-telefono_9414885.mp4",
+     "desde": 0,
+     "dur": 8.5,
+     "x": 13
+    },
+    {
+     "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+     "desde": 2,
+     "x": 70
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH11/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "se ha presentado por la parte demandada escrito allanándose a la totalidad",
+    "de las pretensiones de la actora."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…se ha presentado por la parte demandada escrito *allanándose a la totalidad de las pretensiones* de la actora.»",
+   "subtitulos": [
+    "Cuando le llegó la demanda, el Santander no discutió nada:",
+    "aceptó todo lo que pedía el cliente."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Cuando le llegó la demanda, el Santander no discutió nada: aceptó todo lo que pedía el cliente.",
+   "stock": "ejecutivo-entregando-documentos_2552355.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "ejecutivo-entregando-documentos_2552355.mp4",
+     "desde": 0,
+     "dur": 3.5,
+     "x": 50
+    },
+    {
+     "stock": "hombre-camisa-blanca-telefono-b_9414907.mp4",
+     "desde": 0,
+     "x": 12
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH11/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "indicada cláusula. No consta que siga contestación alguna en sentido",
+    "estimativo de la hoy demandada, no concurriendo de esa forma circunstancia",
+    "alguna que pueda suponer la voluntad de la parte requerida de atender la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*No consta que siga contestación alguna en sentido estimativo* de la hoy demandada, no concurriendo […] circunstancia alguna que pueda suponer *la voluntad de la parte requerida de atender la petición*…»",
+   "subtitulos": [
+    "Pero el cliente ya se lo había reclamado antes.",
+    "El juez no ve ninguna señal de que el banco quisiera atenderle sin ir a juicio."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero el cliente ya se lo había reclamado antes. El juez no ve ninguna señal de que el banco quisiera atenderle sin ir a juicio.",
+   "stock": "hombre-camisa-blanca-telefono-b_9414907.mp4",
+   "desde": 8,
+   "x": 12,
+   "planos": [
+    {
+     "stock": "hombre-camisa-blanca-telefono-b_9414907.mp4",
+     "desde": 8,
+     "x": 12
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH11/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "entidad demandada es de menor relevancia para poder eximirla de las costas,",
+    "una vez que no tomó la iniciativa de dirigirse al consumidor para reparar las",
+    "consecuencias de su conducta abusiva."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la conducta procesal de la entidad demandada es de menor relevancia para poder eximirla de las costas, *una vez que no tomó la iniciativa de dirigirse al consumidor para reparar las consecuencias de su conducta abusiva.*»",
+   "subtitulos": [
+    "Y recuerda lo que dice el Supremo: con una jurisprudencia tan clara,",
+    "es el banco quien debía buscar al cliente y reparar el daño."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y recuerda lo que dice el Supremo: con una jurisprudencia tan clara, es el banco quien debía buscar al cliente y reparar el daño.",
+   "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+   "desde": 5,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+     "desde": 5,
+     "dur": 4,
+     "x": 70
+    },
+    {
+     "stock": "hombre-camisa-blanca-telefono_9414885.mp4",
+     "desde": 10,
+     "x": 13
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH11/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que el Santander tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "1.096,54 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.096,54 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "mil"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde que los pagó",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que el Santander tendrá que pagarle: mil noventa y seis euros con cincuenta y cuatro por los gastos de su hipoteca, los intereses desde que los pagó, y las costas del juicio.",
+   "stock": "hombre-camisa-blanca-telefono-b_9414907.mp4",
+   "desde": 3,
+   "x": 12,
+   "planos": [
+    {
+     "stock": "hombre-camisa-blanca-telefono-b_9414907.mp4",
+     "desde": 3,
+     "x": 12
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH11/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Tu banco no te ha dicho nada?|*Puedes reclamar tú*",
+   "tam": 74,
+   "subtitulos": [
+    "No esperes a que el banco te llame para devolverte el dinero.",
+    "Si firmaste tu hipoteca antes de junio de 2019 y pagaste los gastos, puedes reclamarlos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "No esperes a que el banco te llame para devolverte el dinero. Si firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste los gastos, puedes reclamarlos. Solo necesitas la escritura y las facturas.",
+   "stock": "hombre-camisa-blanca-telefono_9414885.mp4",
+   "desde": 6,
+   "x": 13,
+   "planos": [
+    {
+     "stock": "hombre-camisa-blanca-telefono_9414885.mp4",
+     "desde": 6,
+     "x": 13
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH11/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "abogada-lee-documento_9715446.mp4",
+   "desde": 0,
+   "x": 28,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "abogada-lee-documento_9715446.mp4",
+     "desde": 0,
+     "dur": 4.6,
+     "x": 28
+    },
+    {
+     "stock": "hombre-camisa-blanca-telefono-b_9414907.mp4",
+     "desde": 18,
+     "x": 12
+    }
+   ]
+  }
+ ]
+}

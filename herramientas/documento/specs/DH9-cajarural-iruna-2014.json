@@ -1,0 +1,274 @@
+{
+ "id": "DH9-cajarural-iruna-2014",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Iruñea, plaza 1, S 327/2026, de 01/09/2026 (JV 1518/2025). Caja Rural de Navarra. Compraventa con subrogación y novación de 01/10/2014. Fuero Nuevo: plazo de 30 años, 5 desde la Ley 21/2019; con esa cuenta acababa el 06/01/2025 y la reclamación fue posterior; se aplica TJUE y STS 857/2024. 727,95 € (25 % notaría, mitad de registro y gestoría) + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH9.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Iruñea · 1 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Caja Rural de Navarra dijo que era *tarde para reclamar los gastos*",
+  "Una jueza de Iruñea le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "727,95 €",
+  "hipoteca de 2014"
+ ],
+ "portada_stock": "pareja-firma-documentos-casa_1841153.mp4",
+ "portada_desde": 3,
+ "portada_x": 80,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu compró su casa en 2014 y se quedó con la hipoteca que ya tenía.",
+    "Reclamó los gastos, y Caja Rural de Navarra le dijo que era tarde.",
+    "Una jueza de Iruñea le ha dado la razón a la clienta."
+   ],
+   "locucion": "Una clienta de Erreklámatu compró su casa en dos mil catorce y se quedó con la hipoteca que ya tenía. Reclamó los gastos, y Caja Rural de Navarra le dijo que era tarde. Una jueza de Iruñea le ha dado la razón a la clienta.",
+   "stock": "pareja-firma-documentos-casa_1841153.mp4",
+   "desde": 0,
+   "x": 80,
+   "planos": [
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 0,
+     "dur": 8.5,
+     "x": 80
+    },
+    {
+     "stock": "pamplona-aerea-san-saturnino_948093.mp4",
+     "desde": 2,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH9/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "considerando que la cláusula puede ser reputada nula, si bien en cuanto a",
+    "los gastos procede estimar la prescripcion de la accion restitutoria"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…considerando que la cláusula puede ser reputada nula, *si bien en cuanto a los gastos procede estimar la prescripcion* de la accion restitutoria…»",
+   "subtitulos": [
+    "El banco aceptó que la cláusula era nula,",
+    "pero alegó que el plazo para recuperar el dinero ya había terminado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "El banco aceptó que la cláusula era nula, pero alegó que el plazo para recuperar el dinero ya había terminado.",
+   "stock": "firma-escritura-llaves_5669668.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "firma-escritura-llaves_5669668.mp4",
+     "desde": 0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 9,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH9/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "octubre. Siendo ello así, en principio el plazo de prescripcion finalizaría el 6",
+    "de enero de 2025, siendo cierto que la reclamacion extrajudicial consta",
+    "realizada con posterioridad."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*en principio el plazo de prescripcion finalizaría el 6 de enero de 2025*, siendo cierto que la reclamacion extrajudicial consta realizada con posterioridad.»",
+   "subtitulos": [
+    "En Navarra el plazo era de 30 años, y una ley de 2019 lo bajó a 5.",
+    "Con esa cuenta, habría terminado en enero de 2025, antes de que la clienta reclamara."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "En Navarra el plazo era de treinta años, y una ley de dos mil diecinueve lo bajó a cinco. Con esa cuenta, habría terminado en enero de dos mil veinticinco, antes de que la clienta reclamara.",
+   "stock": "pamplona-aerea-san-saturnino_948093.mp4",
+   "desde": 9,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "pamplona-aerea-san-saturnino_948093.mp4",
+     "desde": 9,
+     "dur": 5,
+     "x": 50
+    },
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 14,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH9/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "principio el plazo prescrito ha de iniciarse en la fecha de firmeza de la",
+    "sentencia que declara la nulidad de la cláusula, salvo que la parte",
+    "prestamista demuestre en el ámbito de sus relaciones contractuales y en"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*el plazo prescrito ha de iniciarse en la fecha de firmeza de la sentencia que declara la nulidad de la cláusula*, salvo que la parte prestamista demuestre…»",
+   "subtitulos": [
+    "Pero la jueza aplica la doctrina del Tribunal Europeo y del Supremo:",
+    "el plazo empieza cuando es firme la sentencia que anula la cláusula,",
+    "salvo que el banco demuestre que la clienta ya lo sabía."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero la jueza aplica la doctrina del Tribunal Europeo y del Supremo: el plazo empieza cuando es firme la sentencia que anula la cláusula, salvo que el banco demuestre que la clienta ya lo sabía.",
+   "stock": "mujer-firma-contrato-casa_10138913.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-firma-contrato-casa_10138913.mp4",
+     "desde": 0,
+     "dur": 4.6,
+     "x": 50
+    },
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 19,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH9/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Caja Rural de Navarra tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "727,95 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "727,95 €",
+     "d": "por la notaría, el registro y la gestoría",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde que los pagó",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que Caja Rural de Navarra tendrá que pagarle: setecientos veintisiete euros con noventa y cinco por la notaría, el registro y la gestoría, los intereses desde que los pagó, y las costas del juicio.",
+   "stock": "pareja-firma-documentos-casa_1841153.mp4",
+   "desde": 4,
+   "x": 80,
+   "planos": [
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 4,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH9/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Te quedaste con una hipoteca que ya existía?|*También puedes reclamar*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Compraste tu casa antes de junio de 2019 y te quedaste con la hipoteca que ya tenía?",
+    "Si pagaste gastos, puedes tener derecho a recuperarlos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "¿Compraste tu casa antes de junio de dos mil diecinueve y te quedaste con la hipoteca que ya tenía? Si pagaste gastos, puedes tener derecho a recuperarlos. Solo necesitas la escritura y las facturas.",
+   "stock": "firma-escritura-llaves_5669668.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "firma-escritura-llaves_5669668.mp4",
+     "desde": 0,
+     "dur": 4.8,
+     "x": 50
+    },
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 10,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH9/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "asesora-clienta-firma_2397673.mp4",
+   "desde": 0,
+   "x": 80,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "asesora-clienta-firma_2397673.mp4",
+     "desde": 0,
+     "dur": 4.6,
+     "x": 80
+    },
+    {
+     "stock": "pareja-firma-documentos-casa_1841153.mp4",
+     "desde": 20,
+     "x": 80
+    }
+   ]
+  }
+ ]
+}

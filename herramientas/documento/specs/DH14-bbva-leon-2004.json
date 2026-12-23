@@ -1,0 +1,258 @@
+{
+ "id": "DH14-bbva-leon-2004",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de León, plaza 1, S 129/2026, de 17/02/2026 (JV 58/2025). BBVA. Hipoteca de 28/06/2004. Ni la difusión en medios ni la publicidad de despachos prueban el conocimiento. Costas y mala fe. 311,01 € (140,30 notaría, 48,91 registro, 121,80 gestoría) + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH14.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de León · 17 de febrero de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Ni las noticias ni los anuncios de abogados *le valen al BBVA*",
+  "Una jueza de León le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "311,01 €",
+  "hipoteca de 2004"
+ ],
+ "portada_stock": "mujer-revisando-papeles-casa_1416434.mp4",
+ "portada_desde": 2,
+ "portada_x": 80,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu reclamó los gastos de su hipoteca de 2004.",
+    "El BBVA alegó que ya era tarde para devolverle el dinero.",
+    "Una jueza de León le ha dado la razón a la clienta."
+   ],
+   "locucion": "Una clienta de Erreklámatu reclamó los gastos de su hipoteca de dos mil cuatro. El BBVA alegó que ya era tarde para devolverle el dinero. Una jueza de León le ha dado la razón a la clienta.",
+   "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+   "desde": 0,
+   "x": 80,
+   "planos": [
+    {
+     "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+     "desde": 0,
+     "dur": 8,
+     "x": 80
+    },
+    {
+     "stock": "manos-tecleando-portatil_7457582.mp4",
+     "desde": 0,
+     "x": 45
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH14/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "circunstancia de la existencia de sentencias reiteradas sobre la nulidad por",
+    "abusividad de determinadas cláusulas en préstamos hipotecarios celebrados con",
+    "consumidores no es suficiente por si sola para considerar que una concreta persona",
+    "tuviera conocimiento de que la cláusula de atribución de gastos incorporada al"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la existencia de sentencias reiteradas […] *no es suficiente por si sola para considerar que una concreta persona tuviera conocimiento*…»",
+   "subtitulos": [
+    "Para saber si el plazo ha pasado, hay que mirar qué sabía esta clienta.",
+    "Y que haya muchas sentencias sobre el tema no demuestra que ella lo supiera."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Para saber si el plazo ha pasado, hay que mirar qué sabía esta clienta. Y que haya muchas sentencias sobre el tema no demuestra que ella lo supiera.",
+   "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-leyendo-documento-firmar_5086529.mp4",
+     "desde": 0,
+     "dur": 5.5,
+     "x": 50
+    },
+    {
+     "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+     "desde": 9,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH14/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "abusiva la difusión que han tenido a través de los medios de comunicación las",
+    "sentencias recaídas sobre la materia o la publicidad que en relación con el ejercicio",
+    "de acciones al respecto ha venido realizando despachos de abogados",
+    "especializados en tal clase de reclamaciones."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«Sin que sea suficiente tampoco […] *la difusión que han tenido a través de los medios de comunicación* las sentencias […] *o la publicidad que* […] *ha venido realizando despachos de abogados*…»",
+   "subtitulos": [
+    "Tampoco basta con que saliera en los medios de comunicación,",
+    "ni con que los despachos de abogados se anunciaran."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Tampoco basta con que saliera en los medios de comunicación, ni con que los despachos de abogados se anunciaran.",
+   "stock": "periodicos-rotativa_106167.mp4",
+   "desde": 1,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "periodicos-rotativa_106167.mp4",
+     "desde": 1,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH14/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "la demandada reclamación extrajudicial en relación con la cláusula que se ha",
+    "impugnado en la demanda origen de las presentes actuaciones, reclamación que no",
+    "fue atendida en toda su extensión, lo que avocó a la consumidora a la interposición"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…reclamación que *no fue atendida en toda su extensión, lo que avocó a la consumidora a la interposición de la demanda*…»",
+   "subtitulos": [
+    "Además, la jueza ve mala fe: la clienta reclamó primero al banco,",
+    "el banco no atendió todo lo que pedía, y por eso tuvo que ir a juicio."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Además, la jueza ve mala fe: la clienta reclamó primero al banco, el banco no atendió todo lo que pedía, y por eso tuvo que ir a juicio.",
+   "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+   "desde": 15,
+   "x": 80,
+   "planos": [
+    {
+     "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+     "desde": 15,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH14/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que el BBVA tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "311,01 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "311,01 €",
+     "d": "por la notaría, el registro y la gestoría",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: trescientos once euros con un céntimo por la notaría, el registro y la gestoría, los intereses desde cada pago, y las costas del juicio.",
+   "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+   "desde": 3,
+   "x": 80,
+   "planos": [
+    {
+     "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+     "desde": 3,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH14/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TUS DERECHOS",
+   "grande": "¿Te parece poco dinero?|*Las costas las paga el banco*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Crees que no merece la pena reclamar por poco dinero?",
+    "En este caso eran 311 euros, y las costas del juicio las paga el banco.",
+    "Si firmaste antes de junio de 2019, consúltanos."
+   ],
+   "locucion": "¿Crees que no merece la pena reclamar por poco dinero? En este caso eran trescientos once euros, y las costas del juicio las paga el banco. Si firmaste antes de junio de dos mil diecinueve, consúltanos.",
+   "stock": "manos-tecleando-portatil_7457582.mp4",
+   "desde": 1,
+   "x": 45,
+   "planos": [
+    {
+     "stock": "manos-tecleando-portatil_7457582.mp4",
+     "desde": 1,
+     "dur": 5,
+     "x": 45
+    },
+    {
+     "stock": "mujer-revisando-papeles-casa_1416434.mp4",
+     "desde": 8,
+     "x": 80
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH14/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "abogados-papeles-apreton-manos_6737914.mp4",
+   "desde": 2,
+   "x": 11,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "abogados-papeles-apreton-manos_6737914.mp4",
+     "desde": 2,
+     "x": 11
+    }
+   ]
+  }
+ ]
+}

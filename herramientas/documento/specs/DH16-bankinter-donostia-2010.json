@@ -1,0 +1,228 @@
+{
+ "id": "DH16-bankinter-donostia-2010",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Juzgado de Primera Instancia n.º 8 de Donostia, S 2757/2025, de 21/11/2025 (PO 4003/2024). Bankinter. Hipoteca de 28/01/2010. Allanamiento tras la demanda. 100 % de registro, gestoría y tasación y 50 % de notaría + intereses + costas. El fallo no fija la cifra.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH16.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Donostia · 21 de noviembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Bankinter tendrá que devolver *casi todos los gastos de una hipoteca*",
+  "Una jueza de Donostia detalla *qué parte de cada factura*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "100 %",
+  "registro, gestoría y tasación"
+ ],
+ "portada_stock": "mujer-madura-movil-cocina_10926700.mp4",
+ "portada_desde": 12,
+ "portada_x": 58,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; arts. 394 y 395 LEC. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu demandó a Bankinter por los gastos de su hipoteca de 2010.",
+    "Con la demanda ya presentada, el banco cedió.",
+    "Una jueza de Donostia le obliga a devolver casi todos los gastos, y a pagar las costas."
+   ],
+   "locucion": "Una clienta de Erreklámatu demandó a Bankínter por los gastos de su hipoteca de dos mil diez. Con la demanda ya presentada, el banco cedió. Una jueza de Donostia le obliga a devolver casi todos los gastos, y a pagar las costas.",
+   "stock": "mujer-madura-movil-cocina_10926700.mp4",
+   "desde": 0,
+   "x": 58,
+   "planos": [
+    {
+     "stock": "mujer-madura-movil-cocina_10926700.mp4",
+     "desde": 0,
+     "dur": 8,
+     "x": 58
+    },
+    {
+     "stock": "donostia-urumea_673505.mp4",
+     "desde": 3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH16/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "demandada ha dado lugar a la tramitación del presente procedimiento",
+    "generando gastos innecesarios a la parte actora y al juzgado, por lo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la demandada ha dado lugar a la tramitación del presente procedimiento *generando gastos innecesarios a la parte actora y al juzgado*…»",
+   "subtitulos": [
+    "La jurisprudencia sobre los gastos ya era clara desde hacía años.",
+    "Para la jueza, el banco generó gastos innecesarios a la clienta y al juzgado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jurisprudencia sobre los gastos ya era clara desde hacía años. Para la jueza, el banco generó gastos innecesarios a la clienta y al juzgado.",
+   "stock": "donostia-urumea_673505.mp4",
+   "desde": 14,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "donostia-urumea_673505.mp4",
+     "desde": 14,
+     "dur": 4,
+     "x": 50
+    },
+    {
+     "stock": "mujer-madura-movil-cocina_10926700.mp4",
+     "desde": 8,
+     "x": 58
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH16/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "100% de los gastos registrales, de gestoría y de tasación y el",
+    "50% de los gastos notariales, más los intereses legales de esas"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el *100% de los gastos registrales, de gestoría y de tasación* y el *50% de los gastos notariales*, más los intereses legales…»",
+   "subtitulos": [
+    "¿Y qué tiene que devolver?",
+    "El registro, la gestoría y la tasación, enteros. Y la notaría, la mitad."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "¿Y qué tiene que devolver? El registro, la gestoría y la tasación, enteros. Y la notaría, la mitad.",
+   "stock": "firma-escritura-llaves_5669668.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "firma-escritura-llaves_5669668.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH16/3.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Bankinter tendrá que pagarle",
+   "total": [
+    "Y además:",
+    "Las costas del juicio"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "El 100 %",
+     "d": "del registro, la gestoría y la tasación",
+     "palabra": "registro"
+    },
+    {
+     "t": "El 50 %",
+     "d": "de la notaría",
+     "palabra": "mitad"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde que lo pagó",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Bankínter tendrá que pagarle: el registro, la gestoría y la tasación enteros, la mitad de la notaría, y los intereses. Y también las costas del juicio.",
+   "stock": "mujer-madura-movil-cocina_10926700.mp4",
+   "desde": 1,
+   "x": 58,
+   "planos": [
+    {
+     "stock": "mujer-madura-movil-cocina_10926700.mp4",
+     "desde": 1,
+     "x": 58
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH16/4.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "Busca estas cuatro facturas|*Notaría, registro, gestoría y tasación*",
+   "tam": 74,
+   "subtitulos": [
+    "Si firmaste tu hipoteca antes de junio de 2019, busca la escritura y estas cuatro facturas:",
+    "notaría, registro, gestoría y tasación.",
+    "Si las pagaste tú, puedes tener derecho a recuperar ese dinero."
+   ],
+   "locucion": "Si firmaste tu hipoteca antes de junio de dos mil diecinueve, busca la escritura y estas cuatro facturas: notaría, registro, gestoría y tasación. Si las pagaste tú, puedes tener derecho a recuperar ese dinero.",
+   "stock": "manos-firman-hipoteca_2424796.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manos-firman-hipoteca_2424796.mp4",
+     "desde": 0,
+     "dur": 4.6,
+     "x": 50
+    },
+    {
+     "stock": "mujer-madura-movil-cocina_10926700.mp4",
+     "desde": 5,
+     "x": 58
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH16/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "abogada-madura-reunion_9695389.mp4",
+   "desde": 0,
+   "x": 68,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "abogada-madura-reunion_9695389.mp4",
+     "desde": 0,
+     "dur": 5.6,
+     "x": 68
+    },
+    {
+     "stock": "mujer-madura-movil-cocina_10926700.mp4",
+     "desde": 9,
+     "x": 58
+    }
+   ]
+  }
+ ]
+}

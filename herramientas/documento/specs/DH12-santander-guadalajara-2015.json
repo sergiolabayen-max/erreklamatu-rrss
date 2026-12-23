@@ -1,0 +1,256 @@
+{
+ "id": "DH12-santander-guadalajara-2015",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Guadalajara, plaza 4, S 373/2026, de 08/07/2026 (JV 272/2025). Banco Santander. Novación de 15/07/2015. Allanamiento; reclamación previa; costas por mala fe. 832,70 € (377,33 notaría, 87,87 registro, 367,50 gestoría) + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH12.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Guadalajara · 8 de julio de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Cambió su hipoteca y *le cargaron todos los gastos*",
+  "El Santander tendrá que *devolvérselos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "832,70 €",
+  "cambio de hipoteca de 2015"
+ ],
+ "portada_stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+ "portada_desde": 8,
+ "portada_x": 60,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; arts. 394 y 395 LEC. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu cambió las condiciones de su hipoteca en 2015,",
+    "y la escritura le cargaba a ella todos los gastos.",
+    "Una jueza de Guadalajara obliga al Santander a devolvérselos."
+   ],
+   "locucion": "Una clienta de Erreklámatu cambió las condiciones de su hipoteca en dos mil quince, y la escritura le cargaba a ella todos los gastos. Una jueza de Guadalajara obliga al Santander a devolvérselos.",
+   "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+   "desde": 0,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+     "desde": 0,
+     "dur": 7.5,
+     "x": 60
+    },
+    {
+     "stock": "manos-firman-hipoteca_2424796.mp4",
+     "desde": 0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH12/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "La parte actora solicita la nulidad de la cláusula de gastos de la escritura de novación de",
+    "préstamo hipotecario de 15 de julio de 2015 en lo referente a la imputación al prestatario del",
+    "total de los gastos."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la nulidad de la cláusula de gastos de la *escritura de novación* de préstamo hipotecario […] en lo referente a *la imputación al prestatario del total de los gastos.*»",
+   "subtitulos": [
+    "No era la primera hipoteca, sino una novación:",
+    "la escritura con la que se cambian las condiciones del préstamo.",
+    "Esos gastos también se pueden reclamar."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "No era la primera hipoteca, sino una novación: la escritura con la que se cambian las condiciones del préstamo. Esos gastos también se pueden reclamar.",
+   "stock": "firma-escritura-llaves_5669668.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "firma-escritura-llaves_5669668.mp4",
+     "desde": 0,
+     "dur": 4.8,
+     "x": 50
+    },
+    {
+     "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+     "desde": 8,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH12/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "En el presente caso, la parte demandante acredita, junto con los documentos presentados a",
+    "la demanda, documento 3, que realizó reclamación extrajudicial a la entidad demandada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la parte demandante acredita […] que *realizó reclamación extrajudicial a la entidad demandada.*»",
+   "subtitulos": [
+    "La clienta reclamó primero al banco.",
+    "Y el Santander solo lo aceptó cuando ya había una demanda."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La clienta reclamó primero al banco. Y el Santander solo lo aceptó cuando ya había una demanda.",
+   "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+   "desde": 2,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+     "desde": 2,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH12/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "En consecuencia, existe correlación esencial entre la reclamación extrajudicial y la demanda",
+    "posterior, razón por la cual se aprecia la existencia de mala fe, y procede la imposición de",
+    "costas a la entidad demandada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…existe correlación esencial entre la reclamación extrajudicial y la demanda posterior, *razón por la cual se aprecia la existencia de mala fe, y procede la imposición de costas*…»",
+   "subtitulos": [
+    "La jueza ve mala fe: en la demanda pedía, en esencia, lo mismo que ya le había reclamado.",
+    "Por eso el banco paga también las costas."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza ve mala fe: en la demanda pedía, en esencia, lo mismo que ya le había reclamado. Por eso el banco paga también las costas.",
+   "stock": "asesora-clienta-despacho_5648042.mp4",
+   "desde": 0,
+   "x": 58,
+   "planos": [
+    {
+     "stock": "asesora-clienta-despacho_5648042.mp4",
+     "desde": 0,
+     "x": 58
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH12/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que el Santander tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "832,70 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "832,70 €",
+     "d": "por la notaría, el registro y la gestoría",
+     "palabra": "ochocientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde cada pago",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que el Santander tendrá que pagarle: ochocientos treinta y dos euros con setenta por la notaría, el registro y la gestoría, los intereses desde cada pago, y las costas del juicio.",
+   "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+   "desde": 1,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+     "desde": 1,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH12/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TU HIPOTECA",
+   "grande": "¿Cambiaste o ampliaste tu hipoteca?|*Esos gastos también cuentan*",
+   "tam": 74,
+   "subtitulos": [
+    "¿Cambiaste o ampliaste tu hipoteca antes de junio de 2019 y pagaste los gastos?",
+    "Puedes tener derecho a recuperarlos.",
+    "Solo necesitas la escritura y las facturas."
+   ],
+   "locucion": "¿Cambiaste o ampliaste tu hipoteca antes de junio de dos mil diecinueve y pagaste los gastos? Puedes tener derecho a recuperarlos. Solo necesitas la escritura y las facturas.",
+   "stock": "manos-firman-hipoteca_2424796.mp4",
+   "desde": 0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manos-firman-hipoteca_2424796.mp4",
+     "desde": 0,
+     "dur": 4.6,
+     "x": 50
+    },
+    {
+     "stock": "mujer-sofa-telefono-papeles_1224471.mp4",
+     "desde": 7,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH12/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "asesora-clienta-despacho_5648042.mp4",
+   "desde": 10,
+   "x": 58,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "asesora-clienta-despacho_5648042.mp4",
+     "desde": 10,
+     "x": 58
+    }
+   ]
+  }
+ ]
+}

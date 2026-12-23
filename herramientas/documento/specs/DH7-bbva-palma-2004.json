@@ -1,0 +1,256 @@
+{
+ "id": "DH7-bbva-palma-2004",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). AP Illes Balears (Palma), Secc. 3.ª, S 234/2026, de 30/03/2026 (rollo 940/2025), confirma la del JPI 6 de Palma de 12/06/2025. BBVA. Hipoteca de 05/11/2004. 747,98 € + intereses + costas de las dos instancias.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH7.pdf",
+ "rotulo": "Sentencia de la Audiencia Provincial de Illes Balears · 30 de marzo de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El BBVA no devolvía los gastos porque *el tema salió en la tele*",
+  "La Audiencia de Illes Balears le obliga a *devolver los gastos*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "747,98 €",
+  "hipoteca de 2004"
+ ],
+ "portada_stock": "hombre-camisa-azul-papeles_1944395.mp4",
+ "portada_desde": 8,
+ "portada_x": 60,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; STS 857/2024, de 14 de junio. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un cliente de Erreklamatu reclamó los gastos de su hipoteca de 2004.",
+    "El BBVA le dijo que era tarde: el tema había salido en televisión y tenía que saberlo.",
+    "La Audiencia de Illes Balears le ha dado la razón al cliente."
+   ],
+   "locucion": "Un cliente de Erreklámatu reclamó los gastos de su hipoteca de dos mil cuatro. El BBVA le dijo que era tarde: el tema había salido en televisión y tenía que saberlo. La Audiencia de Illes Balears le ha dado la razón al cliente.",
+   "stock": "hombre-camisa-azul-papeles_1944395.mp4",
+   "desde": 0,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "hombre-camisa-azul-papeles_1944395.mp4",
+     "desde": 0,
+     "dur": 8,
+     "x": 60
+    },
+    {
+     "stock": "palma-catedral-aerea.mp4",
+     "desde": 2,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH7/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "Así, menciona que la abusividad de la cláusula gastos de BBVA ocupó",
+    "secciones en magacines televisivos, se explicó en telediarios, llenó páginas de",
+    "periódicos y fue objeto de una extraordinaria repercusión social y mediática tras la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la abusividad de la cláusula gastos de BBVA *ocupó secciones en magacines televisivos, se explicó en telediarios, llenó páginas de periódicos*…»",
+   "subtitulos": [
+    "Nuestro cliente ganó en el juzgado, y el BBVA recurrió.",
+    "Alegó que su propia cláusula abusiva había salido en magacines, telediarios y periódicos,",
+    "y que por eso cualquier cliente sabía que podía reclamar."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Nuestro cliente ganó en el juzgado, y el BBVA recurrió. Alegó que su propia cláusula abusiva había salido en magacines, telediarios y periódicos, y que por eso cualquier cliente sabía que podía reclamar.",
+   "stock": "hombre-camisa-azul-papeles-b_1944396.mp4",
+   "desde": 0,
+   "x": 47,
+   "planos": [
+    {
+     "stock": "hombre-camisa-azul-papeles-b_1944396.mp4",
+     "desde": 0,
+     "dur": 5,
+     "x": 47
+    },
+    {
+     "stock": "periodicos-cinta_105174.mp4",
+     "desde": 1,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH7/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "programas sin que se haya ni tan siquiera intentado acreditar que la parte actora",
+    "fuera espectadora de tales emisiones, o cuando menos asidua seguidora de esos"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*sin que se haya ni tan siquiera intentado acreditar que la parte actora fuera espectadora de tales emisiones*, o cuando menos asidua seguidora de esos programas…»",
+   "subtitulos": [
+    "La Audiencia responde que el banco ni siquiera intentó demostrar",
+    "que este cliente viera esos programas."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La Audiencia responde que el banco ni siquiera intentó demostrar que este cliente viera esos programas.",
+   "stock": "palma-catedral-aerea.mp4",
+   "desde": 10,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "palma-catedral-aerea.mp4",
+     "desde": 10,
+     "dur": 3.6,
+     "x": 50
+    },
+    {
+     "stock": "hombre-camisa-azul-papeles_1944395.mp4",
+     "desde": 9,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH7/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "contractuales, ese concreto consumidor pudo conocer en una fecha anterior que la",
+    "cláusula de gastos era abusiva, el día inicial del plazo de prescripción de la acción de",
+    "restitución de gastos hipotecarios indebidamente pagados por un consumidor será el",
+    "de las firmeza de la sentencia que declara la nulidad de la cláusula que obligaba a"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…salvo […] que la entidad prestamista pruebe que […] ese concreto consumidor pudo conocer […] que la cláusula de gastos era abusiva, *el día inicial del plazo* […] *será el de las firmeza de la sentencia que declara la nulidad*…»",
+   "subtitulos": [
+    "¿Y el plazo para reclamar? Según el Supremo, empieza cuando es firme la sentencia que anula la cláusula,",
+    "salvo que el banco pruebe que ese cliente ya lo sabía."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "¿Y el plazo para reclamar? Según el Supremo, empieza cuando es firme la sentencia que anula la cláusula, salvo que el banco pruebe que ese cliente ya lo sabía.",
+   "stock": "abogada-cliente-contrato_6218402.mp4",
+   "desde": 0,
+   "x": 72,
+   "planos": [
+    {
+     "stock": "abogada-cliente-contrato_6218402.mp4",
+     "desde": 0,
+     "x": 72
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH7/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que el BBVA tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "747,98 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "747,98 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde que los pagó",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "de las dos instancias",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que el BBVA tendrá que pagarle: setecientos cuarenta y siete euros con noventa y ocho por los gastos de su hipoteca, los intereses desde que los pagó, y las costas de las dos instancias.",
+   "stock": "hombre-camisa-azul-papeles-b_1944396.mp4",
+   "desde": 3,
+   "x": 47,
+   "planos": [
+    {
+     "stock": "hombre-camisa-azul-papeles-b_1944396.mp4",
+     "desde": 3,
+     "x": 47
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH7/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TUS DERECHOS",
+   "grande": "¿Lo viste en las noticias?|*No basta para negarte el dinero*",
+   "tam": 74,
+   "subtitulos": [
+    "Que un tema salga en las noticias no significa que tú supieras que tu cláusula era abusiva.",
+    "Si firmaste tu hipoteca antes de junio de 2019 y pagaste los gastos, puedes tener derecho a recuperarlos."
+   ],
+   "locucion": "Que un tema salga en las noticias no significa que tú supieras que tu cláusula era abusiva. Si firmaste tu hipoteca antes de junio de dos mil diecinueve y pagaste los gastos, puedes tener derecho a recuperarlos.",
+   "stock": "hombre-camisa-azul-papeles_1944395.mp4",
+   "desde": 3,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "hombre-camisa-azul-papeles_1944395.mp4",
+     "desde": 3,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH7/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "abogada-cliente-contrato_6218402.mp4",
+   "desde": 8,
+   "x": 72,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "abogada-cliente-contrato_6218402.mp4",
+     "desde": 8,
+     "x": 72
+    }
+   ]
+  }
+ ]
+}

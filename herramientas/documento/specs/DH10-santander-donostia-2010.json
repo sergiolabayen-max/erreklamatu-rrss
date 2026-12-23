@@ -1,0 +1,245 @@
+{
+ "id": "DH10-santander-donostia-2010",
+ "nota": "Lote 2 y 3 de vídeos de sentencias de gastos de hipoteca (23/12/2026), mismo modelo que DH1 (aprobado por Sergio) y DH2-DH6. Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público). Tribunal de Instancia de Donostia, plaza 8, S 1452/2026, de 04/09/2026 (PO 4387/2024). Banco Santander. Hipoteca de 05/01/2010. Allanamiento tras la demanda pidiendo no pagar costas; requerimiento previo no atendido. 1.224,31 € + intereses + costas.",
+ "diseno": "escena",
+ "categoria": "UN CASO DE ERREKLAMATU",
+ "pdf": "sentencia-DH10.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Donostia · 4 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "El Santander no aceptó devolver los gastos *hasta que hubo demanda*",
+  "Una jueza de Donostia le impone también *las costas*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.224,31 €",
+  "hipoteca de 2010"
+ ],
+ "portada_stock": "mujer-telefono-cocina_6666389.mp4",
+ "portada_desde": 10,
+ "portada_x": 62,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar los gastos de tu hipoteca.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Directiva 93/13/CEE; arts. 394 y 395 LEC. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una clienta de Erreklamatu le reclamó al Santander los gastos de su hipoteca de 2010.",
+    "El banco no aceptó devolverlos hasta que ella presentó la demanda.",
+    "Una jueza de Donostia le obliga a pagar también las costas."
+   ],
+   "locucion": "Una clienta de Erreklámatu le reclamó al Santander los gastos de su hipoteca de dos mil diez. El banco no aceptó devolverlos hasta que ella presentó la demanda. Una jueza de Donostia le obliga a pagar también las costas.",
+   "stock": "mujer-telefono-cocina_6666389.mp4",
+   "desde": 0,
+   "x": 62,
+   "planos": [
+    {
+     "stock": "mujer-telefono-cocina_6666389.mp4",
+     "desde": 0,
+     "dur": 8.5,
+     "x": 62
+    },
+    {
+     "stock": "donostia-concha-dron_9592862.mp4",
+     "desde": 3,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH10/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "septiembre de 2024 por el que manifestaba su voluntad de allanarse a la demanda,",
+    "solicitando la no imposición de costas."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…manifestaba su voluntad de allanarse a la demanda, *solicitando la no imposición de costas.*»",
+   "subtitulos": [
+    "Con la demanda ya presentada, el Santander aceptó todo lo que pedía la clienta.",
+    "Pero pidió una cosa: no pagar las costas del juicio."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Con la demanda ya presentada, el Santander aceptó todo lo que pedía la clienta. Pero pidió una cosa: no pagar las costas del juicio.",
+   "stock": "mujer-telefono-cocina-b_6666402.mp4",
+   "desde": 0,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "mujer-telefono-cocina-b_6666402.mp4",
+     "desde": 0,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH10/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "En el presente caso existe un requerimiento previo (documento 2 de la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«En el presente caso *existe un requerimiento previo* […] La entidad demandada *no ha atendido a dicho requerimiento hasta el momento posterior a la presentación de la demanda.*»",
+   "subtitulos": [
+    "La jueza lo rechaza: la clienta ya le había reclamado por escrito antes,",
+    "y el banco no le hizo caso hasta que hubo demanda."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza lo rechaza: la clienta ya le había reclamado por escrito antes, y el banco no le hizo caso hasta que hubo demanda.",
+   "stock": "mujer-telefono-cocina_6666389.mp4",
+   "desde": 9,
+   "x": 62,
+   "planos": [
+    {
+     "stock": "mujer-telefono-cocina_6666389.mp4",
+     "desde": 9,
+     "x": 62
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH10/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "Son estas las razones por las que procede imponer las costas al Banco,",
+    "debiendo haber aceptado antes del proceso lo que ha aceptado con este iniciado."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…procede imponer las costas al Banco, *debiendo haber aceptado antes del proceso lo que ha aceptado con este iniciado.*»",
+   "subtitulos": [
+    "Y lo dice muy claro: el banco tenía que haber aceptado antes del juicio",
+    "lo que aceptó cuando ya estaba en marcha."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y lo dice muy claro: el banco tenía que haber aceptado antes del juicio lo que aceptó cuando ya estaba en marcha.",
+   "stock": "donostia-concha-dron_9592862.mp4",
+   "desde": 10,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "donostia-concha-dron_9592862.mp4",
+     "desde": 10,
+     "dur": 3.6,
+     "x": 60
+    },
+    {
+     "stock": "mujer-telefono-cocina-b_6666402.mp4",
+     "desde": 9,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH10/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que el Santander tendrá que pagarle",
+   "total": [
+    "Gastos devueltos:",
+    "1.224,31 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.224,31 €",
+     "d": "por los gastos de su hipoteca",
+     "palabra": "mil"
+    },
+    {
+     "t": "Los intereses",
+     "d": "desde que los pagó",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que el Santander tendrá que pagarle: mil doscientos veinticuatro euros con treinta y uno por los gastos de su hipoteca, los intereses desde que los pagó, y las costas del juicio.",
+   "stock": "mujer-telefono-cocina-b_6666402.mp4",
+   "desde": 12,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "mujer-telefono-cocina-b_6666402.mp4",
+     "desde": 12,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH10/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "TUS DERECHOS",
+   "grande": "Reclama primero por escrito|*Puede ahorrarte las costas*",
+   "tam": 74,
+   "subtitulos": [
+    "Antes de demandar, reclama por escrito y guarda la copia.",
+    "Si el banco no te hace caso y solo cede con la demanda, lo normal es que también pague las costas."
+   ],
+   "locucion": "Antes de demandar, reclama por escrito y guarda la copia. Si el banco no te hace caso y solo cede con la demanda, lo normal es que también pague las costas.",
+   "stock": "mujer-telefono-cocina_6666389.mp4",
+   "desde": 4,
+   "x": 62,
+   "planos": [
+    {
+     "stock": "mujer-telefono-cocina_6666389.mp4",
+     "desde": 4,
+     "x": 62
+    }
+   ],
+   "voz": "../../../../voz-sentencias/DH10/6.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "pill": "ERREKLAMATU",
+   "grande": "Consulta gratis|*Nosotros nos encargamos de todo*",
+   "tam": 74,
+   "norma": "",
+   "subtitulos": [
+    "En Erreklamatu revisamos tu caso gratis.",
+    "Tú nos das los papeles y nosotros nos encargamos de todo.",
+    "Y solo cobramos si ganamos."
+   ],
+   "locucion": "En Erreklámatu revisamos tu caso gratis. Tú nos das los papeles y nosotros nos encargamos de todo. Y solo cobramos si ganamos.",
+   "stock": "abogada-gafas-cliente_5445096.mp4",
+   "desde": 4,
+   "x": 58,
+   "voz": "../../../../voz-sentencias/servicio.mp3",
+   "planos": [
+    {
+     "stock": "abogada-gafas-cliente_5445096.mp4",
+     "desde": 4,
+     "x": 58
+    }
+   ]
+  }
+ ]
+}
