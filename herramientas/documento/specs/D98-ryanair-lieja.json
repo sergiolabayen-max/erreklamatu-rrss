@@ -1,0 +1,246 @@
+{
+ "id": "D98-ryanair-lieja",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D98.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 4 de Barakaldo · 25 de octubre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iban a París y *Ryanair los dejó en Bélgica*",
+  "Pagará el tren, *el hotel perdido y 500 €*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "846,22 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "paris-amanecer-aerea_5765865.mp4",
+ "portada_desde": 1,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 7 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Compraron un vuelo de Santander a París.",
+    "Ryanair los dejó en Lieja, en Bélgica.",
+    "Y de allí, que se buscaran la vida."
+   ],
+   "locucion": "Compraron un vuelo de Santander a París. Ryanair los dejó en Lieja, en Bélgica. Y de allí, que se buscaran la vida.",
+   "stock": "paris-amanecer-aerea_5765865.mp4",
+   "desde": 0.0,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "paris-amanecer-aerea_5765865.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 53
+    },
+    {
+     "stock": "estacion-tren-arcos_6283207.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D98/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "despegando a las 20 40 horas, sin tiempo para poder llegar a Beauvais-Tillé",
+    "antes de la hora de cierre del aeropuerto, por lo que el vuelo tuvo que ser"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…sin tiempo para poder llegar a Beauvais-Tillé *antes de la hora de cierre del aeropuerto, por lo que el vuelo tuvo que ser desviado al aeropuerto de Lieja.*»",
+   "subtitulos": [
+    "Ryanair lo explicó así:",
+    "el viento retrasó el primer vuelo",
+    "que ese avión hacía aquel día,",
+    "y cuando llegaba a París",
+    "el aeropuerto ya estaba cerrado."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Ryanair lo explicó así: el viento retrasó el primer vuelo que ese avión hacía aquel día, y cuando llegaba a París el aeropuerto ya estaba cerrado.",
+   "stock": "paris-amanecer-aerea_5765865.mp4",
+   "desde": 4.0,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "paris-amanecer-aerea_5765865.mp4",
+     "desde": 4.0,
+     "x": 53
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D98/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "ejemplo asignado otra aeronave para la realización del vuelo a su hora,",
+    "alternativas que ni se adoptaron ni se intentaron, por lo que la compañía",
+    "demandada fue plenamente responsable del desvío que se produjo en el vuelo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*alternativas que ni se adoptaron ni se intentaron*, por lo que la compañía demandada *fue plenamente responsable del desvío*…»",
+   "subtitulos": [
+    "El juez no lo acepta.",
+    "Hubo tiempo de sobra para buscar otro avión,",
+    "y Ryanair ni lo intentó."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "El juez no lo acepta. Hubo tiempo de sobra para buscar otro avión, y Ryanair ni lo intentó.",
+   "stock": "torre-control-noche_3426414.mp4",
+   "desde": 0.0,
+   "x": 3,
+   "planos": [
+    {
+     "stock": "torre-control-noche_3426414.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 3
+    },
+    {
+     "stock": "paris-amanecer-aerea_5765865.mp4",
+     "desde": 16.0,
+     "x": 53
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D98/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "que acreditan los demandantes una reserva de 4 noches en París, por un total",
+    "de 377,69 €, siendo la primera de esas noches la del 25 de julio de 2023, que",
+    "sin embargo pasaron en Bruselas, no llegando a París hasta las 8 35 horas del"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…una reserva de 4 noches en París […] siendo la primera de esas noches la del 25 de julio de 2023, *que sin embargo pasaron en Bruselas, no llegando a París hasta las 8 35 horas del día 26 de julio*…»",
+   "subtitulos": [
+    "Los dos, clientes de Erreklamatu,",
+    "siguieron en tren",
+    "y pasaron la noche en Bruselas.",
+    "Llegaron a París a la mañana siguiente."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Los dos, clientes de Erreklámatu, siguieron en tren y pasaron la noche en Bruselas. Llegaron a París a la mañana siguiente.",
+   "stock": "tren-belgica-estacion_865441.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "tren-belgica-estacion_865441.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 70
+    },
+    {
+     "stock": "bruselas-grand-place-aerea_9198535.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D98/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Ryanair tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "846,22 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "500 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "251,80 €",
+     "d": "de los trenes hasta París",
+     "palabra": "trenes"
+    },
+    {
+     "t": "94,42 €",
+     "d": "de la noche de hotel perdida",
+     "palabra": "noventa"
+    }
+   ],
+   "locucion": "Esto es lo que Ryanair tendrá que pagarles: doscientos cincuenta euros a cada uno de compensación, doscientos cincuenta y uno de los trenes, y noventa y cuatro de la noche de hotel que perdieron. Además, los intereses y las costas.",
+   "stock": "estacion-tren-arcos_6283207.mp4",
+   "desde": 0.0,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "estacion-tren-arcos_6283207.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D98/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te desvían a otra ciudad?|*Tienen que llevarte a tu destino*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 7 y 8",
+   "tam": 74,
+   "subtitulos": [
+    "Si desvían tu vuelo,",
+    "la aerolínea tiene que llevarte hasta tu destino.",
+    "Si no lo hace,",
+    "guarda los billetes y las facturas.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si desvían tu vuelo, la aerolínea tiene que llevarte hasta tu destino. Si no lo hace, guarda los billetes y las facturas. Tienes cinco años para reclamar.",
+   "stock": "tren-belgica-estacion_865441.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "tren-belgica-estacion_865441.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 70
+    },
+    {
+     "stock": "estacion-tren-arcos_6283207.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D98/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 53
+}

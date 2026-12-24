@@ -1,0 +1,243 @@
+{
+ "id": "D85-volotea-taxi",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D85.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 11 de Bilbo · 14 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "De Barcelona a Bilbo *en taxi: 1.404,89 €*",
+  "Lo tendrá que pagar *Volotea*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.839,83 €",
+  "taxi, ferry y hotel"
+ ],
+ "portada_stock": "ferry-estela-mar_10374009.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 8 y 9. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Una madre y su hijo volvieron de Ibiza a Bilbo",
+    "en ferry y en taxi.",
+    "Solo el taxi costó 1.404 €.",
+    "Y los tendrá que pagar Volotea."
+   ],
+   "locucion": "Una madre y su hijo volvieron de Ibiza a Bilbo en ferry y en taxi. Solo el taxi costó mil cuatrocientos cuatro euros. Y los tendrá que pagar Volotea.",
+   "stock": "ferry-estela-mar_10374009.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "ferry-estela-mar_10374009.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "taxi-dia-ciudad_10834020.mp4",
+     "desde": 0.0,
+     "dur": 3.0,
+     "x": 50
+    },
+    {
+     "stock": "autopista-noche-trafico_834362.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D85/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Señalan que el mismo día del vuelo el mismo fue cancelado sin que la",
+    "demandada ofreciera alternativa alguna."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el mismo día del vuelo el mismo fue cancelado *sin que la demandada ofreciera alternativa alguna.*»",
+   "subtitulos": [
+    "Son clientes de Erreklamatu.",
+    "Volotea les canceló el vuelo el mismo día",
+    "y, según la demanda,",
+    "no les ofreció ninguna alternativa."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Son clientes de Erreklámatu. Volotea les canceló el vuelo el mismo día y, según la demanda, no les ofreció ninguna alternativa.",
+   "stock": "ibiza-cala-comte-aerea_9976361.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "ibiza-cala-comte-aerea_9976361.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 50
+    },
+    {
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 0.0,
+     "x": 87
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D85/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "derivar la cancelación del vuelo de un incidente que dio lugar al bloqueo de la pista",
+    "por causa ajena a la demandada y que no sólo afectó a la compañía demandada,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*un incidente que dio lugar al bloqueo de la pista por causa ajena a la demandada* y que no sólo afectó a la compañía demandada, sino a otras.»",
+   "subtitulos": [
+    "La pista de Ibiza se había quedado bloqueada",
+    "por un incidente ajeno a Volotea.",
+    "Por eso la jueza no concede la compensación."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La pista de Ibiza se había quedado bloqueada por un incidente ajeno a Volotea. Por eso la jueza no concede la compensación.",
+   "stock": "ibiza-cala-comte-aerea_9976361.mp4",
+   "desde": 6.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "ibiza-cala-comte-aerea_9976361.mp4",
+     "desde": 6.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D85/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "hotel y vuela (40,75 euros), hotel para la noche del 16/09/2023 (175 euros); ferry",
+    "para llegar a Barcelona (219,19 euros) y taxi Barcelona a Bilbao (1.404,89 euros),",
+    "en un total de 1.839,83 euros."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…hotel para la noche del 16/09/2023 (175 euros); *ferry para llegar a Barcelona (219,19 euros) y taxi Barcelona a Bilbao (1.404,89 euros)*…»",
+   "subtitulos": [
+    "Pero volver a casa sí se paga.",
+    "La propia Volotea acabó aceptando los gastos:",
+    "el hotel, el ferry y el taxi."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero volver a casa sí se paga. La propia Volotea acabó aceptando los gastos: el hotel, el ferry y el taxi.",
+   "stock": "ferry-estela-mar_10374009.mp4",
+   "desde": 4.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "ferry-estela-mar_10374009.mp4",
+     "desde": 4.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "taxi-dia-ciudad_10834020.mp4",
+     "desde": 3.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D85/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Volotea tendrá que pagarles",
+   "total": [
+    "En total:",
+    "1.839,83 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.404,89 €",
+     "d": "del taxi de Barcelona a Bilbo",
+     "palabra": "mil"
+    },
+    {
+     "t": "219,19 €",
+     "d": "del ferry a Barcelona",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "215,75 €",
+     "d": "del hotel y sus traslados",
+     "palabra": "hotel"
+    }
+   ],
+   "locucion": "Esto es lo que Volotea tendrá que pagarles: mil cuatrocientos cuatro euros del taxi de Barcelona a Bilbo, doscientos diecinueve del ferry, y el hotel con sus traslados. Además, los intereses.",
+   "stock": "autopista-noche-trafico_834362.mp4",
+   "desde": 4.7,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "autopista-noche-trafico_834362.mp4",
+     "desde": 4.7,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D85/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te dejan sin forma de volver?|*Guarda todas las facturas*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 8 y 9",
+   "tam": 74,
+   "subtitulos": [
+    "Si te cancelan el vuelo,",
+    "la aerolínea tiene que llevarte a tu destino.",
+    "Si no te ofrece nada y vuelves por tu cuenta,",
+    "guarda todas las facturas."
+   ],
+   "locucion": "Si te cancelan el vuelo, la aerolínea tiene que llevarte a tu destino. Si no te ofrece nada y vuelves por tu cuenta, guarda todas las facturas.",
+   "stock": "ibiza-cala-comte-aerea_9976361.mp4",
+   "desde": 16.1,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "ibiza-cala-comte-aerea_9976361.mp4",
+     "desde": 16.1,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D85/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

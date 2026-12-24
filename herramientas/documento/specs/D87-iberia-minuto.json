@@ -1,0 +1,232 @@
+{
+ "id": "D87-iberia-minuto",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D87.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 12 de Bilbo · 3 de septiembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Por *un solo minuto*, 300 € menos",
+  "Llegó 3 horas y 59 minutos tarde: *Iberia paga la mitad*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "326,92 €",
+  "en vez de 626,92 €"
+ ],
+ "portada_stock": "mano-reloj-macro_2362760.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, art. 7.2.c). Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "3 horas y 59 minutos.",
+    "Por un solo minuto,",
+    "este cliente de Erreklamatu",
+    "cobra 300 € en vez de 600."
+   ],
+   "locucion": "Tres horas y cincuenta y nueve minutos. Por un solo minuto, este cliente de Erreklámatu cobra trescientos euros en vez de seiscientos.",
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "bogota-aerea_5291567.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D87/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "aeropuertos de Bogotá-Madrid se retrasó una hora y 45 minutos, lo que determinó",
+    "la pérdida con el enlace destinado a cubrir el trayecto entre Madrid-Bilbao. Refiere"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el vuelo […] de Bogotá-Madrid *se retrasó una hora y 45 minutos, lo que determinó la pérdida con el enlace* destinado a cubrir el trayecto entre Madrid-Bilbao.»",
+   "subtitulos": [
+    "Volaba con Iberia de Bogotá a Bilbo.",
+    "El primer vuelo se retrasó,",
+    "perdió la conexión en Madrid",
+    "y lo recolocaron en otro."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Volaba con Iberia de Bogotá a Bilbo. El primer vuelo se retrasó, perdió la conexión en Madrid y lo recolocaron en otro.",
+   "stock": "bogota-aerea_5291567.mp4",
+   "desde": 5.9,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "bogota-aerea_5291567.mp4",
+     "desde": 5.9,
+     "dur": 5.0,
+     "x": 55
+    },
+    {
+     "stock": "madrid-barajas-noche_8292056.mp4",
+     "desde": 0.0,
+     "x": 16
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D87/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "refiere que la llegada a destino se produjo con un retraso de 3 horas y 59 minutos,",
+    "acompañando documentación justificativa al respecto."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la llegada a destino se produjo con un retraso de *3 horas y 59 minutos*, acompañando documentación justificativa al respecto.»",
+   "subtitulos": [
+    "Pidió 600 €.",
+    "Pero Iberia presentó un documento",
+    "con la hora de llegada:",
+    "3 horas y 59 minutos tarde."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pidió seiscientos euros. Pero Iberia presentó un documento con la hora de llegada: tres horas y cincuenta y nueve minutos tarde.",
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "desde": 4.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 4.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D87/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "determina la aplicación de la reducción del 50% del importe de indemnización (300",
+    "euros), según se colige de la simple lectura del artículo 7.2 del Reglamento"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*determina la aplicación de la reducción del 50% del importe de indemnización (300 euros)*, según se colige de la simple lectura del artículo 7.2 del Reglamento…»",
+   "subtitulos": [
+    "En los vuelos largos, si te recolocan",
+    "y llegas con menos de 4 horas de retraso,",
+    "la aerolínea puede pagar la mitad.",
+    "Y él no pudo rebatir la hora."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "En los vuelos largos, si te recolocan y llegas con menos de cuatro horas de retraso, la aerolínea puede pagar la mitad. Y él no pudo rebatir la hora.",
+   "stock": "hombre-gafas-movil-sala-espera_4874054.mp4",
+   "desde": 0.0,
+   "x": 67,
+   "planos": [
+    {
+     "stock": "hombre-gafas-movil-sala-espera_4874054.mp4",
+     "desde": 0.0,
+     "x": 67
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D87/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Iberia tendrá que pagarle",
+   "total": [
+    "En total:",
+    "326,92 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "300 €",
+     "d": "la mitad de la compensación",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "26,92 €",
+     "d": "de comida",
+     "palabra": "veintiséis"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Iberia tendrá que pagarle: trescientos euros de compensación, y veintiséis euros con noventa y dos de comida. Además, los intereses.",
+   "stock": "bogota-aerea_5291567.mp4",
+   "desde": 0.0,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "bogota-aerea_5291567.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D87/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Vuelo largo con retraso?|*Apunta la hora exacta de llegada*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, art. 7.2.c)",
+   "tam": 74,
+   "subtitulos": [
+    "En un vuelo de más de 3.500 kilómetros,",
+    "4 horas pueden marcar la diferencia",
+    "entre 300 y 600 €.",
+    "Haz una foto cuando se abra la puerta del avión."
+   ],
+   "locucion": "En un vuelo de más de tres mil quinientos kilómetros, cuatro horas pueden marcar la diferencia entre trescientos y seiscientos euros. Haz una foto cuando se abra la puerta del avión.",
+   "stock": "mano-reloj-macro_2362760.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mano-reloj-macro_2362760.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D87/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

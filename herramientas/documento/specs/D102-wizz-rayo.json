@@ -1,0 +1,234 @@
+{
+ "id": "D102-wizz-rayo",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D102.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Getxo, plaza n.º 3 · 18 de mayo de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Un rayo libró a Wizz Air *del primer vuelo*",
+  "Pero no del segundo: *1.600 € para la familia*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.757,19 €",
+  "para una familia de 4"
+ ],
+ "portada_stock": "rayos-noche-ciudad_7266860.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 7 y 9; TJUE, C-832/18. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un rayo alcanzó el avión",
+    "y Wizz Air no tenía que compensar a nadie.",
+    "Hasta que el vuelo alternativo",
+    "también llegó tarde."
+   ],
+   "locucion": "Un rayo alcanzó el avión y Wizz Air no tenía que compensar a nadie. Hasta que el vuelo alternativo también llegó tarde.",
+   "stock": "rayos-noche-ciudad_7266860.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "rayos-noche-ciudad_7266860.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "budapest-parlamento_9262704.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D102/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "por como consecuencia de fuerza mayor – impacto de un rayo- lo que por",
+    "aplicación de los preceptos indicados excluye la posibilidad de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*como consecuencia de fuerza mayor – impacto de un rayo- lo que por aplicación de los preceptos indicados excluye la posibilidad de indemnización*…»",
+   "subtitulos": [
+    "Una familia de cuatro, clienta de Erreklamatu,",
+    "volaba de Madrid a Budapest.",
+    "Les cancelaron el vuelo por el impacto de un rayo.",
+    "Eso es fuerza mayor,",
+    "y no da derecho a compensación."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Una familia de cuatro, clienta de Erreklámatu, volaba de Madrid a Budapest. Les cancelaron el vuelo por el impacto de un rayo. Eso es fuerza mayor, y no da derecho a compensación.",
+   "stock": "madre-hija-esperan-avion_4390403.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "madre-hija-esperan-avion_4390403.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 50
+    },
+    {
+     "stock": "rayos-noche-ciudad_7266860.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D102/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "ha aceptado el vuelo alternativo que se le ha propuesto puede solicitar un",
+    "compensación por el retraso del vuelo alternativo cuando dicho retraso",
+    "alcance un número de horas que genere un derecho a compensación y el"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…un pasajero aéreo que […] ha aceptado el vuelo alternativo que se le ha propuesto *puede solicitar un compensación por el retraso del vuelo alternativo*…»",
+   "subtitulos": [
+    "Pero el vuelo alternativo cuenta aparte.",
+    "Lo dice el Tribunal de Justicia",
+    "de la Unión Europea:",
+    "si también llega muy tarde,",
+    "puedes reclamar por él."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero el vuelo alternativo cuenta aparte. Lo dice el Tribunal de Justicia de la Unión Europea: si también llega muy tarde, puedes reclamar por él.",
+   "stock": "budapest-parlamento_9262704.mp4",
+   "desde": 3.9,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "budapest-parlamento_9262704.mp4",
+     "desde": 3.9,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D102/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "En relación con este segundo vuelo alternativo, no ha acreditado la",
+    "demandada que concurriera una causa de fuerza mayor que le exonerara",
+    "de su obligación de responder y, de otro, el retraso supera el umbral"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«En relación con este segundo vuelo alternativo, *no ha acreditado la demandada que concurriera una causa de fuerza mayor*…»",
+   "subtitulos": [
+    "Y del segundo retraso,",
+    "Wizz Air no probó ninguna causa."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y del segundo retraso, Wizz Air no probó ninguna causa.",
+   "stock": "panel-todo-cancelado-torre_7578452.mp4",
+   "desde": 0.0,
+   "x": 87,
+   "planos": [
+    {
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 0.0,
+     "x": 87
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D102/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Wizz Air tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "1.757,19 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.600 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "157,19 €",
+     "d": "de los gastos de la espera",
+     "palabra": "ciento"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Wizz Air tendrá que pagarles, según la sentencia: cuatrocientos euros a cada uno de los cuatro, y ciento cincuenta y siete euros de gastos. Además, los intereses.",
+   "stock": "budapest-parlamento_9262704.mp4",
+   "desde": 15.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "budapest-parlamento_9262704.mp4",
+     "desde": 15.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D102/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿El vuelo de repuesto también falla?|*Cuenta aparte*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7 · TJUE, C-832/18",
+   "tam": 74,
+   "subtitulos": [
+    "Si te cancelan un vuelo",
+    "y el alternativo también llega muy tarde,",
+    "puedes tener derecho a otra compensación.",
+    "Guarda las dos tarjetas de embarque."
+   ],
+   "locucion": "Si te cancelan un vuelo y el alternativo también llega muy tarde, puedes tener derecho a otra compensación. Guarda las dos tarjetas de embarque.",
+   "stock": "madre-hija-esperan-avion_4390403.mp4",
+   "desde": 6.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "madre-hija-esperan-avion_4390403.mp4",
+     "desde": 6.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D102/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

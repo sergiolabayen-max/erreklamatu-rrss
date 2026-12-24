@@ -1,0 +1,233 @@
+{
+ "id": "D93-vueling-operado",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D93.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 10 de Bilbo · 27 de febrero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Recién operado, *Vueling le canceló el vuelo*",
+  "Volvió en coche de alquiler: *lo pagará la aerolínea*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "747,36 €",
+  "para un pasajero"
+ ],
+ "portada_stock": "hombre-brazo-cabestrillo_3539032.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Lo acababan de operar",
+    "y quería volver a casa cuanto antes.",
+    "Vueling le canceló el vuelo",
+    "y le ofreció otro al día siguiente."
+   ],
+   "locucion": "Lo acababan de operar y quería volver a casa cuanto antes. Vueling le canceló el vuelo y le ofreció otro al día siguiente.",
+   "stock": "hombre-brazo-cabestrillo_3539032.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "hombre-brazo-cabestrillo_3539032.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 0.0,
+     "x": 36
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D93/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 1,
+   "subrayar": [
+    "transporte alternativo que le ofrecieron estaba programado para el día 26",
+    "de julio de 2024, siendo inviable para el actor que había sido intervenido y",
+    "necesitaba llegar a su lugar de residencia lo nates posible. El demandante"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«El transporte alternativo que le ofrecieron estaba programado para el día 26 de julio de 2024, *siendo inviable para el actor que había sido intervenido y necesitaba llegar a su lugar de residencia*…»",
+   "subtitulos": [
+    "Es cliente de Erreklamatu.",
+    "Tenía un vuelo de Valencia a Bilbo",
+    "y no podía esperar.",
+    "Así que alquiló un coche",
+    "y volvió por carretera."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Es cliente de Erreklámatu. Tenía un vuelo de Valencia a Bilbo y no podía esperar. Así que alquiló un coche y volvió por carretera.",
+   "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 70
+    },
+    {
+     "stock": "mano-volante-carretera_10723772.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D93/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "demandada, en situación de rebeldía procesal, no ha alegado ni probado",
+    "circunstancias extraordinarias que provocasen dicha cancelación."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la demandada, en situación de rebeldía procesal, no ha alegado ni probado circunstancias extraordinarias* que provocasen dicha cancelación.»",
+   "subtitulos": [
+    "Vueling ni siquiera contestó a la demanda.",
+    "Así que no explicó",
+    "por qué había cancelado el vuelo."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Vueling ni siquiera contestó a la demanda. Así que no explicó por qué había cancelado el vuelo.",
+   "stock": "mano-volante-carretera_10723772.mp4",
+   "desde": 6.7,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mano-volante-carretera_10723772.mp4",
+     "desde": 6.7,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D93/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "(documento nº 5) ha acreditado que para poder llegar hasta Bilbao el",
+    "demandante tuvo que alquilar un coche y abonar gasolina y peajes, con un",
+    "coste total de 497,36. Por lo que de acuerdo con el mencionado artículo 8,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*para poder llegar hasta Bilbao el demandante tuvo que alquilar un coche y abonar gasolina y peajes, con un coste total de 497,36* […] *también tiene derecho a ser indemnizado en esta cantidad.*»",
+   "subtitulos": [
+    "La jueza le reconoce",
+    "todos los gastos de la vuelta:",
+    "el coche, la gasolina y los peajes."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza le reconoce todos los gastos de la vuelta: el coche, la gasolina y los peajes.",
+   "stock": "autopista-valle-aerea_7322365.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "autopista-valle-aerea_7322365.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D93/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Vueling tendrá que pagarle",
+   "total": [
+    "En total:",
+    "747,36 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "250 €",
+     "d": "de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "497,36 €",
+     "d": "de coche, gasolina y peajes",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Vueling tendrá que pagarle: doscientos cincuenta euros de compensación, y cuatrocientos noventa y siete del coche, la gasolina y los peajes. Además, los intereses y las costas del juicio.",
+   "stock": "mano-volante-carretera_10723772.mp4",
+   "desde": 15.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mano-volante-carretera_10723772.mp4",
+     "desde": 15.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D93/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿La alternativa no te sirve?|*Explica por qué y guarda las facturas*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 7 y 8",
+   "tam": 74,
+   "subtitulos": [
+    "Si el vuelo que te ofrecen no te sirve,",
+    "dilo por escrito y explica por qué.",
+    "Si vuelves por tu cuenta, guarda las facturas.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si el vuelo que te ofrecen no te sirve, dilo por escrito y explica por qué. Si vuelves por tu cuenta, guarda las facturas. Tienes cinco años para reclamar.",
+   "stock": "autopista-valle-aerea_7322365.mp4",
+   "desde": 8.4,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "autopista-valle-aerea_7322365.mp4",
+     "desde": 8.4,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D93/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

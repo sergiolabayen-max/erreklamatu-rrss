@@ -1,0 +1,233 @@
+{
+ "id": "D103-vueling-dosnudos",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D103.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Bilbo · 9 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling alegó mal tiempo: *2 nudos de viento*",
+  "Su propia prueba *demostró lo contrario*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "250 €",
+  "con las costas del juicio"
+ ],
+ "portada_stock": "manga-viento-aeropuerto_693671.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 6 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling alegó mal tiempo en Barcelona",
+    "y aportó el parte del aeropuerto.",
+    "El viento que marcaba",
+    "era de 2 nudos."
+   ],
+   "locucion": "Vueling alegó mal tiempo en Barcelona y aportó el parte del aeropuerto. El viento que marcaba era de dos nudos.",
+   "stock": "manga-viento-aeropuerto_693671.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manga-viento-aeropuerto_693671.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "barcelona-ensanche-aerea_6823097.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D103/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "conexionar con el vuelo VY1434 Barcelona – Bilbao de salida a las 20’50 horas y",
+    "llegada a las 22’05 horas, que motivó su reubicación en un vuelo que partió de",
+    "Barceklona al día siguiente, llegando a destino con más de 12 horas de retraso,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*condujo a no poder conexionar con el vuelo VY1434 Barcelona – Bilbao* […] *llegando a destino con más de 12 horas de retraso*…»",
+   "subtitulos": [
+    "Una clienta de Erreklamatu volvía de Milán a Bilbo.",
+    "El primer vuelo se retrasó más de una hora,",
+    "perdió la conexión en Barcelona",
+    "y llegó más de 12 horas tarde."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Una clienta de Erreklámatu volvía de Milán a Bilbo. El primer vuelo se retrasó más de una hora, perdió la conexión en Barcelona y llegó más de doce horas tarde.",
+   "stock": "milan-plaza-duomo_1649796.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "milan-plaza-duomo_1649796.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "barcelona-ensanche-aerea_6823097.mp4",
+     "desde": 3.7,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D103/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "De él se advierte que el viento es de 2 nudos, (prácticamente",
+    "insignificante), la visibilidad es absoluta, con variación en la nubosidad desde la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«De él se advierte que *el viento es de 2 nudos, (prácticamente insignificante), la visibilidad es absoluta*…»",
+   "subtitulos": [
+    "El juez descifra el parte",
+    "a la hora del aterrizaje:",
+    "viento prácticamente insignificante",
+    "y visibilidad absoluta."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "El juez descifra el parte a la hora del aterrizaje: viento prácticamente insignificante y visibilidad absoluta.",
+   "stock": "manga-viento-aeropuerto_693671.mp4",
+   "desde": 5.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manga-viento-aeropuerto_693671.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D103/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "escasa a la dispersa, temperatura y presión atmosférica OK, sin cambios",
+    "significativos en las próximas horas."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*temperatura y presión atmosférica OK, sin cambios significativos en las próximas horas.*»",
+   "subtitulos": [
+    "Temperatura y presión, bien.",
+    "Y sin cambios en las horas siguientes.",
+    "La excusa se cae sola."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Temperatura y presión, bien. Y sin cambios en las horas siguientes. La excusa se cae sola.",
+   "stock": "manga-viento-cielo_1183207.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manga-viento-cielo_1183207.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D103/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Vueling tendrá que pagarle",
+   "total": [
+    "En total:",
+    "250 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "250 €",
+     "d": "de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que Vueling tendrá que pagarle: doscientos cincuenta euros de compensación. Además, los intereses y las costas del juicio.",
+   "stock": "barcelona-ensanche-aerea_6823097.mp4",
+   "desde": 12.7,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "barcelona-ensanche-aerea_6823097.mp4",
+     "desde": 12.7,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D103/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te dicen que fue el mal tiempo?|*Se puede comprobar*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "tam": 74,
+   "subtitulos": [
+    "Los aeropuertos guardan partes del tiempo",
+    "de todo el día.",
+    "Si te dicen que fue el mal tiempo,",
+    "se puede comprobar.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Los aeropuertos guardan partes del tiempo de todo el día. Si te dicen que fue el mal tiempo, se puede comprobar. Tienes cinco años para reclamar.",
+   "stock": "manga-viento-cielo_1183207.mp4",
+   "desde": 8.3,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manga-viento-cielo_1183207.mp4",
+     "desde": 8.3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D103/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

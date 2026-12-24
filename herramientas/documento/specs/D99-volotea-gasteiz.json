@@ -1,0 +1,244 @@
+{
+ "id": "D99-volotea-gasteiz",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D99.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, Sección Civil, plaza 9 · 5 de noviembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Volaban a Bilbo y *aterrizaron en Gasteiz*",
+  "La jueza: *250 € a cada uno*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "521,65 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "bilbao-ria-nervion_10202719.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 7 y 9; Directrices interpretativas de la Comisión Europea. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Tu vuelo es a Bilbo,",
+    "pero te dejan en Gasteiz",
+    "y te llevan por carretera.",
+    "¿Tienes derecho a compensación?",
+    "Esta sentencia dice que sí."
+   ],
+   "locucion": "Tu vuelo es a Bilbo, pero te dejan en Gasteiz y te llevan por carretera. ¿Tienes derecho a compensación? Esta sentencia dice que sí.",
+   "stock": "bilbao-ria-nervion_10202719.mp4",
+   "desde": 0.0,
+   "x": 35,
+   "planos": [
+    {
+     "stock": "bilbao-ria-nervion_10202719.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 35
+    },
+    {
+     "stock": "autobus-noche-pasajeros_6701318.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D99/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "actora que el vuelo contratado fue desviado al aeropuerto de Vitoria-",
+    "Gasteiz en lugar de aterrizar en Bilbao, destino final inicialmente previsto."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*el vuelo contratado fue desviado al aeropuerto de Vitoria- Gasteiz en lugar de aterrizar en Bilbao*, destino final inicialmente previsto.»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu",
+    "volaban con Volotea desde Málaga.",
+    "El avión no aterrizó en Bilbo,",
+    "sino en Gasteiz."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu volaban con Volotea desde Málaga. El avión no aterrizó en Bilbo, sino en Gasteiz.",
+   "stock": "malaga-costa-aerea_9939208.mp4",
+   "desde": 0.0,
+   "x": 30,
+   "planos": [
+    {
+     "stock": "malaga-costa-aerea_9939208.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 30
+    },
+    {
+     "stock": "avion-pista-atardecer_3119300.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D99/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Gasteiz hasta Bilbao, alcanzando finalmente su destino a las 03:45 horas",
+    "del día 18 de agosto de 2025, esto es, con más de cuatro horas y treinta",
+    "minutos de retraso respecto de la hora inicialmente prevista de llegada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*alcanzando finalmente su destino a las 03:45 horas* […] *con más de cuatro horas y treinta minutos de retraso*…»",
+   "subtitulos": [
+    "Los llevaron por carretera",
+    "y llegaron a las 03:45 de la madrugada,",
+    "con más de 4 horas y media de retraso."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Los llevaron por carretera y llegaron a las cuatro menos cuarto de la madrugada, con más de cuatro horas y media de retraso.",
+   "stock": "autobus-noche-pasajeros_6701318.mp4",
+   "desde": 5.9,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "autobus-noche-pasajeros_6701318.mp4",
+     "desde": 5.9,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D99/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "alguna, sino que ni siquiera ha comparecido en el procedimiento para",
+    "ofrecer explicación sobre las causas determinantes del desvío del vuelo."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«La demandada no solo no ha acreditado circunstancia extraordinaria alguna, sino que *ni siquiera ha comparecido en el procedimiento para ofrecer explicación*…»",
+   "subtitulos": [
+    "Volotea ni siquiera se presentó en el juzgado",
+    "para explicar por qué desvió el vuelo."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Volotea ni siquiera se presentó en el juzgado para explicar por qué desvió el vuelo.",
+   "stock": "abogada-lee-documento_9715446.mp4",
+   "desde": 0.0,
+   "x": 28,
+   "planos": [
+    {
+     "stock": "abogada-lee-documento_9715446.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 28
+    },
+    {
+     "stock": "malaga-costa-aerea_9939208.mp4",
+     "desde": 6.0,
+     "x": 30
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D99/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Volotea tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "521,65 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "500 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "21,65 €",
+     "d": "de comida",
+     "palabra": "veintiún"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Volotea tendrá que pagarles: doscientos cincuenta euros a cada uno de compensación, y veintiún euros con sesenta y cinco de comida. Además, los intereses y las costas del juicio.",
+   "stock": "malaga-costa-aerea_9939208.mp4",
+   "desde": 0.0,
+   "x": 30,
+   "planos": [
+    {
+     "stock": "malaga-costa-aerea_9939208.mp4",
+     "desde": 0.0,
+     "x": 30
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D99/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te desviaron a Gasteiz?|*Cuenta la hora a la que llegaste a Bilbo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "tam": 74,
+   "subtitulos": [
+    "Si desvían tu vuelo",
+    "y llegas a tu destino 3 horas tarde o más,",
+    "puedes tener derecho a compensación,",
+    "según la causa.",
+    "Guarda la tarjeta de embarque."
+   ],
+   "locucion": "Si desvían tu vuelo y llegas a tu destino tres horas tarde o más, puedes tener derecho a compensación, según la causa. Guarda la tarjeta de embarque.",
+   "stock": "bilbao-ria-nervion_10202719.mp4",
+   "desde": 4.0,
+   "x": 35,
+   "planos": [
+    {
+     "stock": "bilbao-ria-nervion_10202719.mp4",
+     "desde": 4.0,
+     "dur": 6.0,
+     "x": 35
+    },
+    {
+     "stock": "autobus-noche-pasajeros_6701318.mp4",
+     "desde": 14.9,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D99/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 35
+}

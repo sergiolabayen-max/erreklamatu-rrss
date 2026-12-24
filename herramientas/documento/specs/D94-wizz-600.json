@@ -1,0 +1,241 @@
+{
+ "id": "D94-wizz-600",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D94.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 12 de Bilbo · 18 de marzo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Wizz Air les canceló el vuelo y *les pidió 600 € más* por otro",
+  "La jueza: *1.048,35 € para madre e hija*"
+ ],
+ "titulo_tam": 80,
+ "portada_dato": [
+  "1.048,35 €",
+  "para madre e hija"
+ ],
+ "portada_stock": "madre-hija-tren_3036993.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7, 8 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Wizz Air les canceló el vuelo.",
+    "Y para llevarlas en otro,",
+    "les pedía 600 € más.",
+    "Esto es lo que le ha costado a la aerolínea."
+   ],
+   "locucion": "Wizz Air les canceló el vuelo. Y para llevarlas en otro, les pedía seiscientos euros más. Esto es lo que le ha costado a la aerolínea.",
+   "stock": "madre-hija-tren_3036993.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "madre-hija-tren_3036993.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "milan-duomo-aerea_849062.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D94/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "alternativa ofrecida por la compañía que implicaba la asunción de un coste",
+    "adicional de 600 euros, lo que no es negado por la demandada decidieron adquirir",
+    "billetes de tren y autobús."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*ante la alternativa ofrecida por la compañía que implicaba la asunción de un coste adicional de 600 euros*, lo que no es negado por la demandada *decidieron adquirir billetes de tren y autobús.*»",
+   "subtitulos": [
+    "Una madre y su hija, clientas de Erreklamatu,",
+    "volaban de Madrid a Cracovia,",
+    "con escala en Milán.",
+    "El segundo vuelo se canceló.",
+    "En vez de pagar los 600 €,",
+    "siguieron en tren y en autobús."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Una madre y su hija, clientas de Erreklámatu, volaban de Madrid a Cracovia, con escala en Milán. El segundo vuelo se canceló. En vez de pagar los seiscientos euros, siguieron en tren y en autobús.",
+   "stock": "milan-duomo-aerea_849062.mp4",
+   "desde": 5.4,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "milan-duomo-aerea_849062.mp4",
+     "desde": 5.4,
+     "dur": 7.0,
+     "x": 50
+    },
+    {
+     "stock": "madre-hija-tren_3036993.mp4",
+     "desde": 4.5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D94/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Alega la demandada que Wizz Air es una compañía low cost que ofrece vuelos de",
+    "punto a punto, por lo que no asumen los gastos que correspondan a daños"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*Wizz Air es una compañía low cost que ofrece vuelos de punto a punto, por lo que no asumen los gastos* que correspondan a daños indirectos…»",
+   "subtitulos": [
+    "Wizz Air se defendió diciendo",
+    "que es una compañía de bajo coste",
+    "y que no asume esos gastos."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Wizz Air se defendió diciendo que es una compañía de bajo coste y que no asume esos gastos.",
+   "stock": "manos-tarjeta-portatil_7457768.mp4",
+   "desde": 0.0,
+   "x": 77,
+   "planos": [
+    {
+     "stock": "manos-tarjeta-portatil_7457768.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 77
+    },
+    {
+     "stock": "madre-hija-tren_3036993.mp4",
+     "desde": 12.9,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D94/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "alternativo no llegaron a Cracovia hasta el día siguiente, resultandos conforme al",
+    "documento nº 5 que el coste de la noche de hotel no disfrutada ascendió a 69,78"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*con el transporte alternativo no llegaron a Cracovia hasta el día siguiente* […] *el coste de la noche de hotel no disfrutada ascendió a 69,78 euros*»",
+   "subtitulos": [
+    "La jueza lo rechaza.",
+    "La aerolínea paga los billetes,",
+    "y hasta la noche de hotel",
+    "que perdieron en Cracovia."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza lo rechaza. La aerolínea paga los billetes, y hasta la noche de hotel que perdieron en Cracovia.",
+   "stock": "cracovia-plaza-aerea_9990525.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "cracovia-plaza-aerea_9990525.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D94/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Wizz Air tendrá que pagarles",
+   "total": [
+    "En total, para las 2:",
+    "1.048,35 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "La compensación",
+     "d": "por la cancelación",
+     "palabra": "compensación"
+    },
+    {
+     "t": "El tren, el autobús y el hotel",
+     "d": "que tenían reservado",
+     "palabra": "tren"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Wizz Air tendrá que pagarles: la compensación por la cancelación, los billetes de tren y autobús, y la noche de hotel perdida. Además, los intereses y las costas del juicio.",
+   "stock": "cracovia-plaza-aerea_9990525.mp4",
+   "desde": 9.1,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "cracovia-plaza-aerea_9990525.mp4",
+     "desde": 9.1,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D94/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te piden dinero por otro vuelo?|*La alternativa es gratis*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 8",
+   "tam": 74,
+   "subtitulos": [
+    "Si te cancelan el vuelo,",
+    "la aerolínea tiene que llevarte a tu destino",
+    "sin cobrarte más.",
+    "Aunque sea de bajo coste.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo, la aerolínea tiene que llevarte a tu destino sin cobrarte más. Aunque sea de bajo coste. Tienes cinco años para reclamar.",
+   "stock": "madre-hija-tren_3036993.mp4",
+   "desde": 16.2,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "madre-hija-tren_3036993.mp4",
+     "desde": 16.2,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D94/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

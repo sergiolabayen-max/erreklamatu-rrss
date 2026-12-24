@@ -1,0 +1,222 @@
+{
+ "id": "D97-airfrance-madagascar",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D97.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, Sección Civil, plaza 2 · 1 de septiembre de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "36 minutos de retraso en Bilbo, *23 horas en Madagascar*",
+  "Air France pagará también *el día de viaje perdido*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.510 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "baobabs-madagascar_8926858.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 7 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "36 minutos de retraso en Bilbo",
+    "se convirtieron en 23 horas en Madagascar.",
+    "Y en un día menos de vacaciones."
+   ],
+   "locucion": "Treinta y seis minutos de retraso en Bilbo se convirtieron en veintitrés horas en Madagascar. Y en un día menos de vacaciones.",
+   "stock": "baobabs-madagascar_8926858.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "baobabs-madagascar_8926858.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "antananarivo-aerea_7529774.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D97/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "36minutos que provocó la pérdida de conexión en dicho aeropuerto",
+    "para llegar Antananarivo. El pasajero no pudo tomar el segundo de los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*36minutos que provocó la pérdida de conexión* en dicho aeropuerto para llegar Antananarivo.»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu",
+    "volaban con Air France a Antananarivo,",
+    "con escala en París.",
+    "Por esos minutos perdieron la conexión."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu volaban con Air France a Antananarivo, con escala en París. Por esos minutos perdieron la conexión.",
+   "stock": "paris-sena-aerea_4390771.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "paris-sena-aerea_4390771.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "antananarivo-aerea_7529774.mp4",
+     "desde": 3.9,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D97/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "únicamente se frustró la posibilidad de disfrutar de un día del circuito."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*se frustró la posibilidad de disfrutar de un día del circuito.*»",
+   "subtitulos": [
+    "Air France aceptó pagar la compensación,",
+    "pero no el circuito que tenían contratado.",
+    "La jueza ve claro que perdieron un día."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Air France aceptó pagar la compensación, pero no el circuito que tenían contratado. La jueza ve claro que perdieron un día.",
+   "stock": "baobabs-madagascar_8926858.mp4",
+   "desde": 5.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "baobabs-madagascar_8926858.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D97/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "perjuicio causado y la compañía aérea debe sufragar la totalidad de los",
+    "perjuicios generados por la pérdida del enlace y el retraso en la llegada"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la compañía aérea *debe sufragar la totalidad de los perjuicios generados por la pérdida del enlace y el retraso en la llegada a destino.*»",
+   "subtitulos": [
+    "Y ese día también se paga,",
+    "aparte de la compensación."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y ese día también se paga, aparte de la compensación.",
+   "stock": "baobabs-madagascar_8926858.mp4",
+   "desde": 15.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "baobabs-madagascar_8926858.mp4",
+     "desde": 15.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D97/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Air France tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "1.510 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.200 €",
+     "d": "600 € a cada uno de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "310 €",
+     "d": "155 € a cada uno por el día perdido",
+     "palabra": "ciento"
+    }
+   ],
+   "locucion": "Esto es lo que Air France tendrá que pagarles: seiscientos euros a cada uno de compensación, y ciento cincuenta y cinco más a cada uno por el día de circuito perdido.",
+   "stock": "antananarivo-aerea_7529774.mp4",
+   "desde": 9.9,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "antananarivo-aerea_7529774.mp4",
+     "desde": 9.9,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D97/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Perdiste un día de tu viaje?|*Guarda la factura del circuito*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 7 y 12",
+   "tam": 74,
+   "subtitulos": [
+    "Si por un retraso pierdes un día",
+    "de un viaje ya pagado,",
+    "puedes reclamarlo además de la compensación.",
+    "Pide a la agencia un documento que lo diga."
+   ],
+   "locucion": "Si por un retraso pierdes un día de un viaje ya pagado, puedes reclamarlo además de la compensación. Pide a la agencia un documento que lo diga.",
+   "stock": "paris-sena-aerea_4390771.mp4",
+   "desde": 5.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "paris-sena-aerea_4390771.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D97/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

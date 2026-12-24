@@ -1,0 +1,227 @@
+{
+ "id": "D105-united-huracan",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D105.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 13 de Bilbo · 4 de septiembre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Un huracán canceló su primer vuelo. *El segundo, no*",
+  "United pagará *300 € a cada uno*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "600 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "palmeras-huracan-playa_8442618.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, art. 19. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Un huracán dejó a dos pasajeros",
+    "sin vuelo en México.",
+    "Al día siguiente el aeropuerto ya funcionaba,",
+    "y United les canceló también el segundo."
+   ],
+   "locucion": "Un huracán dejó a dos pasajeros sin vuelo en México. Al día siguiente el aeropuerto ya funcionaba, y United les canceló también el segundo.",
+   "stock": "palmeras-huracan-playa_8442618.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "palmeras-huracan-playa_8442618.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "los-cabos-arco-aerea_7257573.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D105/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "extraordinaria porque a la vista del Flightstats del dia 21, todos los vuelos",
+    "fueron cancelados del aeropuerto de Los Cabos. Y de la informacion",
+    "periodistica aportada resulta claro que la causa fue por un huracan, de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*todos los vuelos fueron cancelados del aeropuerto de Los Cabos* […] resulta claro que *la causa fue por un huracan*…»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu volvían",
+    "de Los Cabos a Bilbo.",
+    "El primer vuelo se canceló por un huracán,",
+    "y por eso United no responde."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu volvían de Los Cabos a Bilbo. El primer vuelo se canceló por un huracán, y por eso United no responde.",
+   "stock": "los-cabos-arco-aerea_7257573.mp4",
+   "desde": 6.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "los-cabos-arco-aerea_7257573.mp4",
+     "desde": 6.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D105/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "se informó que era por problemas técnicos en la aeronave. Por ello en",
+    "esta segunda cancelacion y recolocacion al dia siguiente, 23, no se"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…ya estaba operativo el aeropuerto y se informó que era *por problemas técnicos en la aeronave*. Por ello en esta segunda cancelacion […] *no se aprecia causa eximente de responsabilidad*»",
+   "subtitulos": [
+    "El segundo se canceló",
+    "por problemas técnicos del avión.",
+    "El huracán ya no servía de excusa."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "El segundo se canceló por problemas técnicos del avión. El huracán ya no servía de excusa.",
+   "stock": "palmeras-tormenta_7407870.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "palmeras-tormenta_7407870.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "motor-avion-abierto_4374646.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D105/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Denver se produce cuando ya habian soportado otra previamente debida",
+    "al huracán, y aunque es el vuelo de vuelta, supuso 24 horas mas de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*ya habian soportado otra previamente debida al huracán, y aunque es el vuelo de vuelta, supuso 24 horas mas de espera*…»",
+   "subtitulos": [
+    "Fueron 24 horas más de espera,",
+    "después de todo lo anterior.",
+    "Para la jueza, eso es un daño moral."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Fueron veinticuatro horas más de espera, después de todo lo anterior. Para la jueza, eso es un daño moral.",
+   "stock": "pasajeros-agotados-terminal_7972937.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "pasajeros-agotados-terminal_7972937.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D105/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que United tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "300 € a cada uno de daño moral",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "El primer vuelo, no",
+     "d": "lo canceló el huracán",
+     "palabra": "huracán",
+     "no": true
+    }
+   ],
+   "locucion": "Esto es lo que United tendrá que pagarles: trescientos euros a cada uno de los dos, por el daño moral de la segunda cancelación. La primera, la del huracán, no se paga.",
+   "stock": "los-cabos-arco-aerea_7257573.mp4",
+   "desde": 16.6,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "los-cabos-arco-aerea_7257573.mp4",
+     "desde": 16.6,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D105/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Vuelas con una aerolínea de fuera?|*Tienes 2 años*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal de 1999, arts. 19 y 35",
+   "tam": 74,
+   "subtitulos": [
+    "Si vuelves a Europa desde otro continente",
+    "con una aerolínea que no es europea,",
+    "se aplica el Convenio de Montreal.",
+    "Tienes 2 años para reclamar."
+   ],
+   "locucion": "Si vuelves a Europa desde otro continente con una aerolínea que no es europea, se aplica el Convenio de Montreal. Tienes dos años para reclamar.",
+   "stock": "pasajeros-agotados-terminal_7972937.mp4",
+   "desde": 8.7,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "pasajeros-agotados-terminal_7972937.mp4",
+     "desde": 8.7,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D105/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

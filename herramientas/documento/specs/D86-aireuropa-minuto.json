@@ -1,0 +1,230 @@
+{
+ "id": "D86-aireuropa-minuto",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D86.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 20 de febrero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Tres horas *y un minuto* de retraso",
+  "Por ese minuto, Air Europa pagará *400 € a cada uno*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "800 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "reloj-segundero-macro_927371.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 6 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "3 horas y 1 minuto.",
+    "Por ese minuto de más,",
+    "dos clientes de Erreklamatu",
+    "cobrarán 800 € de Air Europa."
+   ],
+   "locucion": "Tres horas y un minuto. Por ese minuto de más, dos clientes de Erreklámatu cobrarán ochocientos euros de Air Europa.",
+   "stock": "reloj-segundero-macro_927371.mp4",
+   "desde": 0.0,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "reloj-segundero-macro_927371.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 55
+    },
+    {
+     "stock": "lanzarote-papagayo-aerea_798009.mp4",
+     "desde": 0.0,
+     "x": 45
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D86/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "superior a tres horas porque tenían prevista la llegada a las 16.50 horas",
+    "y aterrizaron a las 19.51 horas."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…tenían prevista la llegada *a las 16.50 horas y aterrizaron a las 19.51 horas.*»",
+   "subtitulos": [
+    "Volaban de Lanzarote a Bilbo.",
+    "Tenían que llegar a las 16:50",
+    "y aterrizaron a las 19:51.",
+    "La compensación por retraso",
+    "empieza a las 3 horas."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Volaban de Lanzarote a Bilbo. Tenían que llegar a las cuatro y cincuenta y aterrizaron a las siete y cincuenta y uno. La compensación por retraso empieza a las tres horas.",
+   "stock": "lanzarote-papagayo-aerea_798009.mp4",
+   "desde": 5.1,
+   "x": 45,
+   "planos": [
+    {
+     "stock": "lanzarote-papagayo-aerea_798009.mp4",
+     "desde": 5.1,
+     "dur": 7.0,
+     "x": 45
+    },
+    {
+     "stock": "reloj-segundero-macro_927371.mp4",
+     "desde": 4.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D86/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "aduciendo que el retraso fue inferior a tres horas. Cita para ello los",
+    "archivos de dos páginas webs y presenta “pantallazos” de las mismas."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*aduciendo que el retraso fue inferior a tres horas*. Cita para ello los archivos de dos páginas webs y presenta “pantallazos” de las mismas.»",
+   "subtitulos": [
+    "Air Europa respondió",
+    "que no había llegado a 3 horas,",
+    "con pantallazos de dos páginas web."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Air Europa respondió que no había llegado a tres horas, con pantallazos de dos páginas web.",
+   "stock": "manos-tecleando-portatil_7457582.mp4",
+   "desde": 0.0,
+   "x": 45,
+   "planos": [
+    {
+     "stock": "manos-tecleando-portatil_7457582.mp4",
+     "desde": 0.0,
+     "x": 45
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D86/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "Pues bien, la demandada ostentaba la facilidad y disponibilidad",
+    "probatoria para acreditar la hora exacta de llegada que consta en los",
+    "archivos y registros de la aerolínea y del aeropuerto en cuestión y"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la demandada ostentaba *la facilidad y disponibilidad probatoria para acreditar la hora exacta de llegada que consta en los archivos y registros de la aerolínea*…»",
+   "subtitulos": [
+    "La jueza le contesta:",
+    "la hora exacta está",
+    "en los registros de la propia aerolínea.",
+    "Si no los enseña, le perjudica a ella."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza le contesta: la hora exacta está en los registros de la propia aerolínea. Si no los enseña, le perjudica a ella.",
+   "stock": "abogada-lee-documento_9715446.mp4",
+   "desde": 0.0,
+   "x": 28,
+   "planos": [
+    {
+     "stock": "abogada-lee-documento_9715446.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 28
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D86/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Air Europa tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "800 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "800 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    }
+   ],
+   "locucion": "Esto es lo que Air Europa tendrá que pagarles: cuatrocientos euros a cada uno de los dos.",
+   "stock": "lanzarote-papagayo-aerea_798009.mp4",
+   "desde": 12.1,
+   "x": 45,
+   "planos": [
+    {
+     "stock": "lanzarote-papagayo-aerea_798009.mp4",
+     "desde": 12.1,
+     "x": 45
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D86/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Cuánto se retrasó tu vuelo?|*Cuenta hasta que se abre la puerta*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 6 y 7 · TJUE, C-452/13",
+   "tam": 74,
+   "subtitulos": [
+    "El retraso se cuenta",
+    "hasta que se abre una puerta del avión,",
+    "no hasta que toca la pista.",
+    "Apunta esa hora y haz una foto:",
+    "un minuto puede valer cientos de euros."
+   ],
+   "locucion": "El retraso se cuenta hasta que se abre una puerta del avión, no hasta que toca la pista. Apunta esa hora y haz una foto: un minuto puede valer cientos de euros.",
+   "stock": "reloj-segundero-macro_927371.mp4",
+   "desde": 9.8,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "reloj-segundero-macro_927371.mp4",
+     "desde": 9.8,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D86/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 55
+}

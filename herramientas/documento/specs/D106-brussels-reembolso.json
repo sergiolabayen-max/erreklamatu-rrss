@@ -1,0 +1,223 @@
+{
+ "id": "D106-brussels-reembolso",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D106.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 7 de Donostia · 17 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Devolvieron su dinero… *a la tarjeta de otro*",
+  "Brussels Airlines *tendrá que pagárselo a ella*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "106,58 €",
+  "casi 5 años después"
+ ],
+ "portada_stock": "mujer-llamada-panel-vuelos_4391894.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.1.a) y 8.1.a). Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Brussels Airlines decía",
+    "que ya había devuelto el dinero del billete.",
+    "Pero a la tarjeta de la agencia,",
+    "no a la pasajera."
+   ],
+   "locucion": "Brussels Airlines decía que ya había devuelto el dinero del billete. Pero a la tarjeta de la agencia, no a la pasajera.",
+   "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D106/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "despegue los vuelos contratados fueron cancelados por la compañía con motivo del",
+    "Covid-19, por lo que se reclama a la demandada la suma de 291,61 euros abonada"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*los vuelos contratados fueron cancelados por la compañía con motivo del Covid-19*…»",
+   "subtitulos": [
+    "Una clienta de Erreklamatu",
+    "tenía un vuelo de Bilbo a Praga",
+    "en marzo de 2020.",
+    "Se canceló por la pandemia",
+    "y pidió su dinero."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Una clienta de Erreklámatu tenía un vuelo de Bilbo a Praga en marzo de dos mil veinte. Se canceló por la pandemia y pidió su dinero.",
+   "stock": "praga-puente-carlos-aerea_9759890.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "praga-puente-carlos-aerea_9759890.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D106/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "compra la cantidad de 106,58 euros en fecha 2 de enero de 2021; 2º La tarjeta en la",
+    "que se realizó el abono pertenecía a la agencia de viajes Travelgenio, a través de la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*La tarjeta en la que se realizó el abono pertenecía a la agencia de viajes Travelgenio*, a través de la cual la pasajera realizó la contratacion…»",
+   "subtitulos": [
+    "La aerolínea había ingresado 106 €",
+    "en la tarjeta de Travelgenio,",
+    "la agencia web",
+    "donde ella compró el billete."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La aerolínea había ingresado ciento seis euros en la tarjeta de Travelgenio, la agencia web donde ella compró el billete.",
+   "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
+   "desde": 3.9,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
+     "desde": 3.9,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D106/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "procedimiento y en cualquier caso tampoco se ha probado que tal suma llegara a",
+    "ser cobrada por la hoy actora, pues el administrador concursal de Travelgenio S.L"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*tampoco se ha probado que tal suma llegara a ser cobrada por la hoy actora*, pues el administrador concursal de Travelgenio […] carece de informacion…»",
+   "subtitulos": [
+    "Pero la agencia está en concurso,",
+    "y nadie pudo probar",
+    "que ese dinero llegara a la pasajera.",
+    "Así que la aerolínea tiene que pagarle."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero la agencia está en concurso, y nadie pudo probar que ese dinero llegara a la pasajera. Así que la aerolínea tiene que pagarle.",
+   "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
+   "desde": 5.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D106/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Brussels Airlines tendrá que pagarle",
+   "total": [
+    "En total:",
+    "106,58 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "106,58 €",
+     "d": "por los vuelos de ida",
+     "palabra": "ciento"
+    },
+    {
+     "t": "La comisión y la vuelta, no",
+     "d": "la vuelta era con otra aerolínea",
+     "palabra": "comisión",
+     "no": true
+    }
+   ],
+   "locucion": "Esto es lo que Brussels Airlines tendrá que pagarle: ciento seis euros con cincuenta y ocho por sus vuelos. La comisión de la agencia y la vuelta, que era con otra aerolínea, no.",
+   "stock": "praga-puente-carlos-aerea_9759890.mp4",
+   "desde": 10.5,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "praga-puente-carlos-aerea_9759890.mp4",
+     "desde": 10.5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D106/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Compraste en una agencia web?|*Comprueba que el dinero te llega*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 8",
+   "tam": 74,
+   "subtitulos": [
+    "Si te cancelan el vuelo,",
+    "el reembolso te tiene que llegar a ti.",
+    "Si se queda en la agencia,",
+    "puedes reclamárselo a la aerolínea."
+   ],
+   "locucion": "Si te cancelan el vuelo, el reembolso te tiene que llegar a ti. Si se queda en la agencia, puedes reclamárselo a la aerolínea.",
+   "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
+   "desde": 13.3,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
+     "desde": 13.3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D106/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

@@ -1,0 +1,236 @@
+{
+ "id": "D82-tap-wikipedia",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D82.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Bilbo · 20 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "TAP presentó como prueba *un artículo de Wikipedia*",
+  "El juez: *600 € a cada pasajero*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.200 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "hombre-mayor-lee-portatil_2484119.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 6 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Para no pagar a dos clientes de Erreklamatu,",
+    "TAP llevó al juzgado un artículo de Wikipedia.",
+    "Esto es lo que opinó el juez."
+   ],
+   "locucion": "Para no pagar a dos clientes de Erreklámatu, TAP llevó al juzgado un artículo de Wikipedia. Esto es lo que opinó el juez.",
+   "stock": "hombre-mayor-lee-portatil_2484119.mp4",
+   "desde": 0.0,
+   "x": 32,
+   "planos": [
+    {
+     "stock": "hombre-mayor-lee-portatil_2484119.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 32
+    },
+    {
+     "stock": "cabo-verde-santa-maria_6215288.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D82/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "documentos. En primero lugar, documento consistente en una serie de pantallazos",
+    "de un programa desconocido, en el que aparecen un cúmulo de datos de origen",
+    "desconocido y de fiabilidad no acreditada. En segundo lugar, documento"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*una serie de pantallazos de un programa desconocido*, en el que aparecen un cúmulo de datos de origen desconocido *y de fiabilidad no acreditada*.»",
+   "subtitulos": [
+    "Volaban de Bilbo a Cabo Verde,",
+    "perdieron la conexión en Lisboa",
+    "y llegaron con 24 horas de retraso.",
+    "TAP culpó al tráfico aéreo, y su primera prueba",
+    "fueron pantallazos de un programa desconocido."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Volaban de Bilbo a Cabo Verde, perdieron la conexión en Lisboa y llegaron con veinticuatro horas de retraso. TAP culpó al tráfico aéreo, y su primera prueba fueron pantallazos de un programa desconocido.",
+   "stock": "lisboa-puente-25-abril_2892815.mp4",
+   "desde": 0.0,
+   "x": 30,
+   "planos": [
+    {
+     "stock": "lisboa-puente-25-abril_2892815.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 30
+    },
+    {
+     "stock": "cabo-verde-santa-maria_6215288.mp4",
+     "desde": 5.5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D82/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "consistente en un informe / diario de eurocontrol en el que no aparece en momento",
+    "alguno ninguna restricción en sus 15 páginas relacionadas con el aeropuerto de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…un informe / diario de eurocontrol en el que *no aparece en momento alguno ninguna restricción en sus 15 páginas relacionadas con el aeropuerto de Lisboa*…»",
+   "subtitulos": [
+    "La segunda, un informe de 15 páginas",
+    "que no recoge ninguna restricción en Lisboa."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La segunda, un informe de quince páginas que no recoge ninguna restricción en Lisboa.",
+   "stock": "torre-control-dia_1047153.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D82/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "pero no en la zona del Atlántico. En último lugar, un documento consistente en un",
+    "artículo de Wikipedia, que puede tener una transcendencia educativa o divulgativa,",
+    "pero escaso valor probatorio."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«En último lugar, un documento consistente en *un artículo de Wikipedia, que puede tener una transcendencia educativa o divulgativa, pero escaso valor probatorio.*»",
+   "subtitulos": [
+    "Y la tercera, el artículo de Wikipedia.",
+    "Para el juez puede ser divulgativo,",
+    "pero tiene escaso valor como prueba."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y la tercera, el artículo de Wikipedia. Para el juez puede ser divulgativo, pero tiene escaso valor como prueba.",
+   "stock": "hombre-mayor-lee-portatil_2484119.mp4",
+   "desde": 4.0,
+   "x": 32,
+   "planos": [
+    {
+     "stock": "hombre-mayor-lee-portatil_2484119.mp4",
+     "desde": 4.0,
+     "dur": 5.0,
+     "x": 32
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D82/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que TAP tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "1.200 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.200 €",
+     "d": "600 € a cada uno de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que TAP tendrá que pagarles: seiscientos euros a cada uno de los dos. Además, los intereses y las costas del juicio.",
+   "stock": "cabo-verde-santa-maria_6215288.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "cabo-verde-santa-maria_6215288.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D82/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te dicen que fue el tráfico aéreo?|*Tienen que probarlo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "tam": 74,
+   "subtitulos": [
+    "Si la aerolínea alega una circunstancia extraordinaria,",
+    "es ella quien tiene que probarla, no tú.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si la aerolínea alega una circunstancia extraordinaria, es ella quien tiene que probarla, no tú. Tienes cinco años para reclamar.",
+   "stock": "hombre-billete-movil_8620745.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "hombre-billete-movil_8620745.mp4",
+     "desde": 0.0,
+     "x": 70
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D82/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 32
+}

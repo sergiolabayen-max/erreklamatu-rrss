@@ -1,0 +1,240 @@
+{
+ "id": "D83-lufthansa-globos",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D83.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Bilbo, Sección Civil, plaza 7 · 16 de julio de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "*500 globos* en el cielo de Fráncfort dejaron a dos pasajeros en tierra",
+  "Lufthansa no paga la compensación, *pero sí los gastos*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "236,34 €",
+  "de hotel, comida y transporte"
+ ],
+ "portada_stock": "globos-colores-cielo_9346499.mp4",
+ "portada_desde": 20,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 9; art. 1124 del Código Civil. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "500 globos lanzados en Fráncfort",
+    "alteraron los vuelos de toda una tarde.",
+    "¿Tiene que pagar algo Lufthansa?",
+    "La jueza dice que sí."
+   ],
+   "locucion": "Quinientos globos lanzados en Fráncfort alteraron los vuelos de toda una tarde. ¿Tiene que pagar algo Lufthansa? La jueza dice que sí.",
+   "stock": "globos-colores-cielo_9346499.mp4",
+   "desde": 6,
+   "x": 35,
+   "planos": [
+    {
+     "stock": "globos-colores-cielo_9346499.mp4",
+     "desde": 6,
+     "x": 35
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D83/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "extraordinario, cual fue la extremada congestión del tráfico aéreo",
+    "vivida por las restricciones decretadas por parte del Servicio de Control",
+    "de Tráfico Aéreo del aeropuerto de Frankfurt por el lanzamiento de 500",
+    "globos a lo largo de la tarde"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la extremada congestión del tráfico aéreo vivida por las restricciones decretadas […] *del aeropuerto de Frankfurt por el lanzamiento de 500 globos a lo largo de la tarde*…»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu se quedaron sin su vuelo.",
+    "Lufthansa alegó que el control aéreo",
+    "había puesto restricciones",
+    "por el lanzamiento de 500 globos."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu se quedaron sin su vuelo. Lufthansa alegó que el control aéreo había puesto restricciones por el lanzamiento de quinientos globos.",
+   "stock": "francfort-parque-aerea_540970.mp4",
+   "desde": 0.0,
+   "x": 42,
+   "planos": [
+    {
+     "stock": "francfort-parque-aerea_540970.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 42
+    },
+    {
+     "stock": "globos-colores-cielo_9346499.mp4",
+     "desde": 15.7,
+     "x": 35
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D83/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "contenido de la documental aportada por dicha parte (documento nº 2 a",
+    "5), debe concluirse que sí lo ha realizado, toda vez que ha adjuntado",
+    "numerosa documentación acreditativa de la circunstancia alegada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…debe concluirse que sí lo ha realizado, toda vez que *ha adjuntado numerosa documentación acreditativa de la circunstancia alegada.*»",
+   "subtitulos": [
+    "Y esta vez lo demostró, con numerosos documentos.",
+    "Por eso no hay compensación."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y esta vez lo demostró, con numerosos documentos. Por eso no hay compensación.",
+   "stock": "torre-control-noche_3426414.mp4",
+   "desde": 0.0,
+   "x": 3,
+   "planos": [
+    {
+     "stock": "torre-control-noche_3426414.mp4",
+     "desde": 0.0,
+     "x": 3
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D83/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "En cuanto a los gastos extraordinarios, la no procedencia de la",
+    "compensación objetiva no exime a la compañía aérea demandada de la",
+    "obligación de indemnizar al pasajero de los gastos adicionales en los"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la no procedencia de la compensación objetiva *no exime a la compañía aérea demandada de la obligación de indemnizar al pasajero de los gastos adicionales*…»",
+   "subtitulos": [
+    "Pero que no haya compensación",
+    "no libra a la aerolínea de pagar los gastos:",
+    "el hotel, la comida y el transporte."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero que no haya compensación no libra a la aerolínea de pagar los gastos: el hotel, la comida y el transporte.",
+   "stock": "pareja-recepcion-hotel_2384284.mp4",
+   "desde": 0.0,
+   "x": 36,
+   "planos": [
+    {
+     "stock": "pareja-recepcion-hotel_2384284.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 36
+    },
+    {
+     "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+     "desde": 0.0,
+     "x": 58
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D83/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "236,34 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "236,34 €",
+     "d": "118,17 € a cada uno de gastos",
+     "palabra": "ciento"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "La compensación, no",
+     "d": "por los globos",
+     "palabra": "compensación",
+     "no": true
+    }
+   ],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: ciento dieciocho euros con diecisiete a cada uno por los gastos. Además, los intereses. La compensación de cuatrocientos euros, no.",
+   "stock": "francfort-parque-aerea_540970.mp4",
+   "desde": 0.0,
+   "x": 42,
+   "planos": [
+    {
+     "stock": "francfort-parque-aerea_540970.mp4",
+     "desde": 0.0,
+     "x": 42
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D83/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿No fue culpa de la aerolínea?|*Los gastos se pagan igual*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 9",
+   "tam": 74,
+   "subtitulos": [
+    "Aunque la causa sea ajena a la aerolínea,",
+    "tiene que darte comida, hotel y transporte.",
+    "Si lo pagas tú, guarda las facturas",
+    "y reclámalas."
+   ],
+   "locucion": "Aunque la causa sea ajena a la aerolínea, tiene que darte comida, hotel y transporte. Si lo pagas tú, guarda las facturas y reclámalas.",
+   "stock": "ticket-impresora_7668855.mp4",
+   "desde": 0.0,
+   "x": 85,
+   "planos": [
+    {
+     "stock": "ticket-impresora_7668855.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 85
+    },
+    {
+     "stock": "francfort-parque-aerea_540970.mp4",
+     "desde": 0.0,
+     "x": 42
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D83/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 35
+}

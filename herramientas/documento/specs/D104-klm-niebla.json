@@ -1,0 +1,239 @@
+{
+ "id": "D104-klm-niebla",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D104.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Bilbo · 25 de febrero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "KLM canceló un vuelo por *una niebla de hacía ocho horas*",
+  "El juez: *250 € a cada uno*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.000 €",
+  "para 4 pasajeros"
+ ],
+ "portada_stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+ "portada_desde": 6,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "KLM canceló un vuelo de la tarde",
+    "por la niebla.",
+    "Pero la niebla se había levantado",
+    "8 horas antes."
+   ],
+   "locucion": "KLM canceló un vuelo de la tarde por la niebla. Pero la niebla se había levantado ocho horas antes.",
+   "stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+   "desde": 0.0,
+   "x": 85,
+   "planos": [
+    {
+     "stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 85
+    },
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 0.0,
+     "x": 75
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D104/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "último momento en el que el aeropuerto estuvo afectado por niebla o con",
+    "visibilidad reducida, fue en el reporte de las 08’55 horas del mencionado día 9 de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*el último momento en el que el aeropuerto estuvo afectado por niebla* o con visibilidad reducida, *fue en el reporte de las 08’55 horas*…»",
+   "subtitulos": [
+    "Cuatro clientes de Erreklamatu",
+    "volvían de Glasgow a Bilbo,",
+    "con escala en Ámsterdam.",
+    "Su vuelo salía a las 16:55.",
+    "La última niebla en Ámsterdam",
+    "fue a las 08:55 de la mañana."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Cuatro clientes de Erreklámatu volvían de Glasgow a Bilbo, con escala en Ámsterdam. Su vuelo salía a las cinco menos cinco de la tarde. La última niebla en Ámsterdam fue a las nueve menos cinco de la mañana.",
+   "stock": "glasgow-universidad-aerea_676656.mp4",
+   "desde": 0.0,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "glasgow-universidad-aerea_676656.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 55
+    },
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 3.0,
+     "x": 75
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D104/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "septiembre, existiendo una distancia horaria de 8 horas hasta el despegue"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*existiendo una distancia horaria de 8 horas hasta el despegue programado* en el aeropuerto de origen […] El resto de la jornada la visibilidad fue “CAVOK”, es decir visibilidad “OK”»",
+   "subtitulos": [
+    "8 horas de diferencia.",
+    "Y el resto del día,",
+    "la visibilidad fue buena."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Ocho horas de diferencia. Y el resto del día, la visibilidad fue buena.",
+   "stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+   "desde": 0.0,
+   "x": 85,
+   "planos": [
+    {
+     "stock": "amsterdam-aeropuerto-niebla_10730168.mp4",
+     "desde": 0.0,
+     "x": 85
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D104/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 8,
+   "subrayar": [
+    "cronológica entre ambas, hace pensar que la alegación es una mera conjetura",
+    "carente de probatura suficiente como para sostener la circunstancia alegada."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…hace pensar que *la alegación es una mera conjetura carente de probatura suficiente* como para sostener la circunstancia alegada.»",
+   "subtitulos": [
+    "KLM decía que los retrasos",
+    "se habían ido acumulando.",
+    "Para el juez,",
+    "una mera conjetura sin pruebas."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "KLM decía que los retrasos se habían ido acumulando. Para el juez, una mera conjetura sin pruebas.",
+   "stock": "abogada-lee-documento_9715446.mp4",
+   "desde": 0.0,
+   "x": 28,
+   "planos": [
+    {
+     "stock": "abogada-lee-documento_9715446.mp4",
+     "desde": 0.0,
+     "dur": 3.0,
+     "x": 28
+    },
+    {
+     "stock": "mazo-juez-libros_3091123.mp4",
+     "desde": 4.5,
+     "x": 16
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D104/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que KLM tendrá que pagarles",
+   "total": [
+    "En total, para los 4:",
+    "1.000 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "1.000 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que KLM tendrá que pagarles: doscientos cincuenta euros a cada uno de los cuatro. Además, los intereses y las costas del juicio.",
+   "stock": "glasgow-universidad-aerea_676656.mp4",
+   "desde": 5.0,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "glasgow-universidad-aerea_676656.mp4",
+     "desde": 5.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D104/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Cancelado por niebla?|*Mira a qué hora fue*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "tam": 74,
+   "subtitulos": [
+    "Que por la mañana hubiera niebla",
+    "no justifica cancelar cualquier vuelo del día.",
+    "La aerolínea tiene que probar",
+    "que afectó al tuyo.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Que por la mañana hubiera niebla no justifica cancelar cualquier vuelo del día. La aerolínea tiene que probar que afectó al tuyo. Tienes cinco años para reclamar.",
+   "stock": "pista-niebla-avion_3519707.mp4",
+   "desde": 12.6,
+   "x": 75,
+   "planos": [
+    {
+     "stock": "pista-niebla-avion_3519707.mp4",
+     "desde": 12.6,
+     "x": 75
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D104/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 85
+}

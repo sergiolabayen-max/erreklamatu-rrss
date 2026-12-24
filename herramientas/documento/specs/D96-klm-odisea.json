@@ -1,0 +1,242 @@
+{
+ "id": "D96-klm-odisea",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D96.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 4 de Bilbo · 27 de enero de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "32 minutos de retraso y *una odisea de cinco ciudades*",
+  "KLM pagará *hasta el aparcamiento*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.693,64 €",
+  "para un pasajero"
+ ],
+ "portada_stock": "manchester-aerea_1740513.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 7, 8, 9 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Mánchester, Ámsterdam, Alicante, Gasteiz",
+    "y, por fin, Bilbo en taxi.",
+    "Así acabó un retraso",
+    "de 32 minutos con KLM."
+   ],
+   "locucion": "Mánchester, Ámsterdam, Alicante, Gasteiz y, por fin, Bilbo en taxi. Así acabó un retraso de treinta y dos minutos con KLM.",
+   "stock": "manchester-aerea_1740513.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manchester-aerea_1740513.mp4",
+     "desde": 0.0,
+     "dur": 3.5,
+     "x": 50
+    },
+    {
+     "stock": "amsterdam-canal-cenital_3773866.mp4",
+     "desde": 0.0,
+     "dur": 3.0,
+     "x": 50
+    },
+    {
+     "stock": "taxi-noche-rotulo_4010945.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D96/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "más tarde de lo previsto, y el demandante se vio obligado a rechazar dicha",
+    "alternativa por motivos laborales."
+   ],
+   "margen": [
+    2,
+    45
+   ],
+   "cita": "«…*y el demandante se vio obligado a rechazar dicha alternativa por motivos laborales.*»",
+   "subtitulos": [
+    "Este cliente de Erreklamatu",
+    "perdió la conexión en Ámsterdam.",
+    "KLM le ofrecía volar 2 días después,",
+    "y él tenía que trabajar."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Este cliente de Erreklámatu perdió la conexión en Ámsterdam. KLM le ofrecía volar dos días después, y él tenía que trabajar.",
+   "stock": "amsterdam-canal-cenital_3773866.mp4",
+   "desde": 3.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "amsterdam-canal-cenital_3773866.mp4",
+     "desde": 3.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D96/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "día siguiente 18 de septiembre, desde Ámsterdam hasta Alicante (786,43€), y una",
+    "reserva que lo llevaría al día siguiente desde Alicante hasta Vitoria-Gasteiz",
+    "(67,55€), realizando el trayecto desde Vitoria hasta Bilbao en taxi (129€). Por"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*desde Ámsterdam hasta Alicante (786,43€)* […] *desde Alicante hasta Vitoria-Gasteiz (67,55€)*, realizando el trayecto *desde Vitoria hasta Bilbao en taxi (129€).*»",
+   "subtitulos": [
+    "Así que se buscó la vida:",
+    "un vuelo a Alicante,",
+    "otro a Gasteiz,",
+    "y un taxi hasta Bilbo."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Así que se buscó la vida: un vuelo a Alicante, otro a Gasteiz, y un taxi hasta Bilbo.",
+   "stock": "alicante-postiguet-aerea_7629746.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "alicante-postiguet-aerea_7629746.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 70
+    },
+    {
+     "stock": "taxi-noche-rotulo_4010945.mp4",
+     "desde": 4.6,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D96/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "litis la cantidad de 22 euros por el importe añadido que tuvo que abonar por",
+    "trasladar su equipaje desde Alicante hasta Vitoria-Gasteiz y la cantidad de 20,50",
+    "euros por el gasto añadido que tuvo que asumir por recoger su vehículo propio en"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*22 euros* por el importe añadido que tuvo que abonar *por trasladar su equipaje* […] y la cantidad de *20,50 euros* […] *por recoger su vehículo propio en el aeropuerto de Bilbao un día más tarde*…»",
+   "subtitulos": [
+    "KLM aceptaba pagar solo una parte.",
+    "La jueza le obliga a pagarlo todo:",
+    "hasta los 22 € de la maleta",
+    "y los 20,50 €",
+    "de recoger su coche un día tarde."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "KLM aceptaba pagar solo una parte. La jueza le obliga a pagarlo todo: hasta los veintidós euros de la maleta y los veinte con cincuenta de recoger su coche un día tarde.",
+   "stock": "aparcamiento-subterraneo_9991223.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "aparcamiento-subterraneo_9991223.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D96/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que KLM tendrá que pagarle",
+   "total": [
+    "En total:",
+    "1.693,64 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "250 €",
+     "d": "de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "982,98 €",
+     "d": "de los vuelos y el taxi a casa",
+     "palabra": "novecientos"
+    },
+    {
+     "t": "460,66 €",
+     "d": "de hotel, comidas y otros gastos",
+     "palabra": "cuatrocientos"
+    }
+   ],
+   "locucion": "Esto es lo que KLM tendrá que pagarle: doscientos cincuenta euros de compensación, novecientos ochenta y dos por los vuelos y el taxi a casa, y cuatrocientos sesenta de hotel, comidas y otros gastos. Además, los intereses y las costas.",
+   "stock": "manchester-aerea_1740513.mp4",
+   "desde": 3.5,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manchester-aerea_1740513.mp4",
+     "desde": 3.5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D96/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Tuviste que volver por tu cuenta?|*Guarda hasta el último recibo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 7, 8, 9 y 12",
+   "tam": 74,
+   "subtitulos": [
+    "Si pierdes una conexión,",
+    "guarda hasta el último recibo:",
+    "vuelos, taxis, hotel, comidas,",
+    "y también el aparcamiento.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si pierdes una conexión, guarda hasta el último recibo: vuelos, taxis, hotel, comidas, y también el aparcamiento. Tienes cinco años para reclamar.",
+   "stock": "amsterdam-canal-cenital_3773866.mp4",
+   "desde": 13.4,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "amsterdam-canal-cenital_3773866.mp4",
+     "desde": 13.4,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D96/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

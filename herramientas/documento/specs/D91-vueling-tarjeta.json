@@ -1,0 +1,239 @@
+{
+ "id": "D91-vueling-tarjeta",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D91.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 11 de Bilbo · 28 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "No la dejaron embarcar por *una hora mal impresa en su tarjeta*",
+  "Vueling le pagará *600 €*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "600 €",
+  "para una pasajera"
+ ],
+ "portada_stock": "santiago-chile-aerea_5943883.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 4 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Voló desde Santiago de Chile y,",
+    "al ir a coger la conexión a Bilbo,",
+    "no la dejaron embarcar.",
+    "¿El motivo? Una hora mal puesta",
+    "en su tarjeta de embarque."
+   ],
+   "locucion": "Voló desde Santiago de Chile y, al ir a coger la conexión a Bilbo, no la dejaron embarcar. ¿El motivo? Una hora mal puesta en su tarjeta de embarque.",
+   "stock": "santiago-chile-aerea_5943883.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "santiago-chile-aerea_5943883.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "tarjeta-embarque-azul_5639777.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D91/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "vuelos trabajadores de la demandada denegaron su embarque alegando la existencia",
+    "de error en la tarjeta de embarque en el primero de los vuelos en lo que se refería a",
+    "la hora."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*trabajadores de la demandada denegaron su embarque alegando la existencia de error en la tarjeta de embarque* en el primero de los vuelos *en lo que se refería a la hora.*»",
+   "subtitulos": [
+    "Es clienta de Erreklamatu.",
+    "En Barcelona, el personal de Vueling le dijo",
+    "que había un error en la hora",
+    "de su tarjeta de embarque."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Es clienta de Erreklámatu. En Barcelona, el personal de Vueling le dijo que había un error en la hora de su tarjeta de embarque.",
+   "stock": "mujer-seria-terminal_9225053.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-seria-terminal_9225053.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D91/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Refiere que el motivo de la denegación de embarque fue una suerte de",
+    "error informático que afectó a la emisión de la tarjeta de embarque."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«Refiere que el motivo de la denegación de embarque fue *una suerte de error informático que afectó a la emisión de la tarjeta de embarque.*»",
+   "subtitulos": [
+    "Según la demanda, era un error informático.",
+    "Un error que ella no había cometido.",
+    "La recolocaron en otro vuelo",
+    "y llegó más de 12 horas tarde."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Según la demanda, era un error informático. Un error que ella no había cometido. La recolocaron en otro vuelo y llegó más de doce horas tarde.",
+   "stock": "tarjeta-embarque-azul_5639777.mp4",
+   "desde": 5.9,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-azul_5639777.mp4",
+     "desde": 5.9,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "mujer-seria-terminal_9225053.mp4",
+     "desde": 9.6,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D91/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "parte demandada no ha alegado y probado que la misma obedezca a circunstancias",
+    "extraordinarias que, conforme al artículo 5.3 del Reglamento, deban excluir la"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la parte demandada no ha alegado y probado* que la misma obedezca a circunstancias extraordinarias…»",
+   "subtitulos": [
+    "Vueling ni siquiera contestó a la demanda.",
+    "La jueza estima todo",
+    "lo que pedía la pasajera."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Vueling ni siquiera contestó a la demanda. La jueza estima todo lo que pedía la pasajera.",
+   "stock": "mujer-lee-carpeta-despacho_1430870.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mujer-lee-carpeta-despacho_1430870.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D91/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Vueling tendrá que pagarle",
+   "total": [
+    "En total:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que Vueling tendrá que pagarle: seiscientos euros de compensación. Además, los intereses y las costas del juicio.",
+   "stock": "santiago-chile-parque-aerea_7027516.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "santiago-chile-parque-aerea_7027516.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D91/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿No te dejan embarcar?|*Guarda la tarjeta y pide el motivo*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 4 y 7",
+   "tam": 74,
+   "subtitulos": [
+    "Si no te dejan embarcar y no es culpa tuya,",
+    "tienes derecho a compensación.",
+    "Guarda tu tarjeta de embarque",
+    "y pide el motivo por escrito."
+   ],
+   "locucion": "Si no te dejan embarcar y no es culpa tuya, tienes derecho a compensación. Guarda tu tarjeta de embarque y pide el motivo por escrito.",
+   "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+   "desde": 0.0,
+   "x": 53,
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-pasaporte_9692863.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 53
+    },
+    {
+     "stock": "mujer-seria-terminal_9225053.mp4",
+     "desde": 17.1,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D91/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

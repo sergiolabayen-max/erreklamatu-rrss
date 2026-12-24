@@ -1,0 +1,244 @@
+{
+ "id": "D100-vueling-tickets",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D100.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 9 de Bilbo · 15 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Vueling dijo que sus tiques estaban en *«un estado lamentable»*",
+  "La jueza los leyó: *808,21 €*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "808,21 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "tique-comida-rapida_10395801.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 9 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Vueling no quería pagar sus gastos",
+    "porque los tiques estaban, según ella,",
+    "en «un estado lamentable».",
+    "La jueza los miró."
+   ],
+   "locucion": "Vueling no quería pagar sus gastos porque los tiques estaban, según ella, en un estado lamentable. La jueza los miró.",
+   "stock": "tique-comida-rapida_10395801.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "tique-comida-rapida_10395801.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "londres-aerea_996169.mp4",
+     "desde": 0.0,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D100/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Fueron reubicados dos días mas tarde en el vuelo VY6306 de 10",
+    "septiembre salida a las 15,25h (doc 4 tarjetas de embarque del mismo)"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«*Fueron reubicados dos días mas tarde* en el vuelo VY6306 de 10 septiembre…»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu",
+    "se quedaron 2 días en Londres,",
+    "porque Vueling les canceló el vuelo a Bilbo.",
+    "El caos en el aeropuerto",
+    "libró a la aerolínea de la compensación,",
+    "pero no de los gastos."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu se quedaron dos días en Londres, porque Vueling les canceló el vuelo a Bilbo. El caos en el aeropuerto libró a la aerolínea de la compensación, pero no de los gastos.",
+   "stock": "londres-aerea_996169.mp4",
+   "desde": 4.9,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "londres-aerea_996169.mp4",
+     "desde": 4.9,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D100/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "gastos se presentan en un estado lamentable, lo que impide verificar que",
+    "efectivamente se trata de gastos de apertrechamiento”. Ha de descartarse"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…los tickets correspondientes al resto de gastos *se presentan en un estado lamentable, lo que impide verificar que efectivamente se trata de gastos de apertrechamiento*…»",
+   "subtitulos": [
+    "Vueling solo aceptaba pagar el hotel.",
+    "Del resto decía",
+    "que no se podía comprobar nada."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Vueling solo aceptaba pagar el hotel. Del resto decía que no se podía comprobar nada.",
+   "stock": "tique-comida-rapida_10395801.mp4",
+   "desde": 5.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "tique-comida-rapida_10395801.mp4",
+     "desde": 5.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "mujer-tiques-libreta_1229085.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D100/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 7,
+   "subrayar": [
+    "integran el doc 5 de la demanda y son perfectamente legibles siendo"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…la propia evidencia de los documentos que integran el doc 5 de la demanda *y son perfectamente legibles*…»",
+   "subtitulos": [
+    "La jueza responde",
+    "que son perfectamente legibles:",
+    "comida rápida, transporte,",
+    "y algo de ropa de primera necesidad."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La jueza responde que son perfectamente legibles: comida rápida, transporte, y algo de ropa de primera necesidad.",
+   "stock": "tique-largo-manos_4250018.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "tique-largo-manos_4250018.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "bocadillo-patatas-mesa_2293161.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D100/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Vueling tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "808,21 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "460,35 €",
+     "d": "del hotel",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "347,86 €",
+     "d": "de comida, transporte y ropa",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Vueling tendrá que pagarles: cuatrocientos sesenta euros del hotel, y trescientos cuarenta y siete de comida, transporte y ropa. Además, los intereses.",
+   "stock": "londres-aerea_996169.mp4",
+   "desde": 19.6,
+   "x": 60,
+   "planos": [
+    {
+     "stock": "londres-aerea_996169.mp4",
+     "desde": 19.6,
+     "x": 60
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D100/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Tirado en otra ciudad?|*Haz una foto a cada tique*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 9 y 12",
+   "tam": 74,
+   "subtitulos": [
+    "Los tiques se borran y se arrugan.",
+    "Haz una foto a cada uno el mismo día,",
+    "y guarda también el papel.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Los tiques se borran y se arrugan. Haz una foto a cada uno el mismo día, y guarda también el papel. Tienes cinco años para reclamar.",
+   "stock": "tique-largo-manos_4250018.mp4",
+   "desde": 4.5,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "tique-largo-manos_4250018.mp4",
+     "desde": 4.5,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "mujer-tiques-libreta_1229085.mp4",
+     "desde": 2.8,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D100/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

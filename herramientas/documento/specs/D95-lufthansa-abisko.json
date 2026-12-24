@@ -1,0 +1,239 @@
+{
+ "id": "D95-lufthansa-abisko",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D95.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 8 de Bilbo · 25 de mayo de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iban al Círculo Polar y *Lufthansa les canceló el vuelo*",
+  "Pagará *hasta el taxi en Laponia*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "1.122,05 €",
+  "para 2 pasajeras"
+ ],
+ "portada_stock": "laponia-carretera-aerea_3284331.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3, 7 y 12. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Iban de Bilbo a Laponia,",
+    "dentro del Círculo Polar.",
+    "Lufthansa les canceló el primer vuelo",
+    "y culpó al tiempo en Fráncfort."
+   ],
+   "locucion": "Iban de Bilbo a Laponia, dentro del Círculo Polar. Lufthansa les canceló el primer vuelo y culpó al tiempo en Fráncfort.",
+   "stock": "laponia-carretera-aerea_3284331.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "laponia-carretera-aerea_3284331.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "francfort-rascacielos_4236761.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D95/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "(21’20 horas), las condiciones atmosféricas eran de absoluta normalidad, en",
+    "términos de viento (prácticamente insignificante 6 nudos), visibilidad es absoluta,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*las condiciones atmosféricas eran de absoluta normalidad, en términos de viento (prácticamente insignificante 6 nudos)*, visibilidad es absoluta…»",
+   "subtitulos": [
+    "El juez miró el parte del aeropuerto",
+    "que aportó la propia Lufthansa.",
+    "A esa hora el tiempo",
+    "era de absoluta normalidad:",
+    "apenas 6 nudos de viento."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "El juez miró el parte del aeropuerto que aportó la propia Lufthansa. A esa hora el tiempo era de absoluta normalidad: apenas seis nudos de viento.",
+   "stock": "francfort-rascacielos_4236761.mp4",
+   "desde": 4.5,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "francfort-rascacielos_4236761.mp4",
+     "desde": 4.5,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "torre-control-dia_1047153.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D95/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "b.- La cancelación de la noche de alojamiento en Abisko que no pudieron",
+    "disfrutar el día 8 de agosto de 2024, con un coste de 54,96 euros según"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«La cancelación de *la noche de alojamiento en Abisko que no pudieron disfrutar* […] *la misma debe ser estimada.*»",
+   "subtitulos": [
+    "Así que Lufthansa paga la compensación,",
+    "y las dos noches de hotel que ellas perdieron:",
+    "una en Fráncfort",
+    "y otra en Abisko, en Suecia."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Así que Lufthansa paga la compensación, y las dos noches de hotel que ellas perdieron: una en Fráncfort y otra en Abisko, en Suecia.",
+   "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+   "desde": 0.0,
+   "x": 67,
+   "planos": [
+    {
+     "stock": "abrir-habitacion-hotel-tarjeta_6737621.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 67
+    },
+    {
+     "stock": "abisko-senderistas_5699215.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D95/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 9,
+   "subrayar": [
+    "destino hasta su localidad final. Por ello, se van a estimar las cuantías relacionadas",
+    "con el transporte en taxi desde el aeropuerto de Kiruna a Abisko, en cuantía de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*se van a estimar las cuantías relacionadas con el transporte en taxi desde el aeropuerto de Kiruna a Abisko*, en cuantía de 152,93 euros…»",
+   "subtitulos": [
+    "Y también el taxi.",
+    "Como llegaron a otro aeropuerto,",
+    "tuvieron que pagar uno",
+    "de Kiruna a Abisko: 152 €."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y también el taxi. Como llegaron a otro aeropuerto, tuvieron que pagar uno de Kiruna a Abisko: ciento cincuenta y dos euros.",
+   "stock": "laponia-lago-carretera_3049469.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "laponia-lago-carretera_3049469.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D95/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para las 2:",
+    "1.122,05 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "800 €",
+     "d": "400 € a cada una de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "322,05 €",
+     "d": "de los hoteles y el taxi",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada una de las dos, y trescientos veintidós por los hoteles y el taxi. Además, los intereses y las costas del juicio.",
+   "stock": "laponia-carretera-aerea_3284331.mp4",
+   "desde": 4.5,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "laponia-carretera-aerea_3284331.mp4",
+     "desde": 4.5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D95/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Perdiste una noche de hotel?|*También se puede reclamar*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 7 y 12",
+   "tam": 74,
+   "subtitulos": [
+    "Si por una cancelación pierdes una noche de hotel",
+    "o tienes que pagar un taxi,",
+    "también puedes reclamarlo.",
+    "Guarda la reserva y el recibo."
+   ],
+   "locucion": "Si por una cancelación pierdes una noche de hotel o tienes que pagar un taxi, también puedes reclamarlo. Guarda la reserva y el recibo.",
+   "stock": "laponia-lago-carretera_3049469.mp4",
+   "desde": 10.2,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "laponia-lago-carretera_3049469.mp4",
+     "desde": 10.2,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D95/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

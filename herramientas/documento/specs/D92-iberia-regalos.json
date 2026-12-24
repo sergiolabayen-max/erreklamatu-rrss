@@ -1,0 +1,232 @@
+{
+ "id": "D92-iberia-regalos",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D92.pdf",
+ "rotulo": "Sentencia del Juzgado de lo Mercantil n.º 1 de Bilbo · 15 de octubre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Cinco maletas que no llegaron en Navidad, *con los juguetes dentro*",
+  "Iberia tendrá que pagar *500 €*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "500 €",
+  "para la familia"
+ ],
+ "portada_stock": "aeropuerto-arbol-navidad_782622.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19, 22 y 31. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "23 de diciembre.",
+    "Un padre y sus dos hijos aterrizan en Bilbo,",
+    "pero sus 5 maletas no.",
+    "Y dentro iban los juguetes de regalo."
+   ],
+   "locucion": "Veintitrés de diciembre. Un padre y sus dos hijos aterrizan en Bilbo, pero sus cinco maletas no. Y dentro iban los juguetes de regalo.",
+   "stock": "aeropuerto-arbol-navidad_782622.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "aeropuerto-arbol-navidad_782622.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "nino-regalo-arbol_2964480.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D92/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "Incidencia y reclamación: retraso de 3 días en la entrega en 5 maletas (tres",
+    "pasajeros, padre y dos hijos) facturadas en Berlín con destinto a Bilbao (23 de"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*retraso de 3 días en la entrega en 5 maletas* (tres pasajeros, padre y dos hijos) facturadas en Berlín con destinto a Bilbao *(23 de diciembre).*»",
+   "subtitulos": [
+    "Volvían de Berlín con Iberia.",
+    "Las maletas llegaron 3 días después,",
+    "con la Navidad ya pasada."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Volvían de Berlín con Iberia. Las maletas llegaron tres días después, con la Navidad ya pasada.",
+   "stock": "berlin-navidad-aerea_2799979.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "berlin-navidad-aerea_2799979.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
+     "desde": 0.0,
+     "x": 64
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D92/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "indemmnizar los daños materiales que se reclaman (entre ellos los juguetes de",
+    "regalo que estaban en el equipaje facturado): se trata de un vuelo de vuelta a"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«No es procedente indemmnizar los daños materiales que se reclaman *(entre ellos los juguetes de regalo que estaban en el equipaje facturado)*: se trata de un vuelo de vuelta…»",
+   "subtitulos": [
+    "La familia, clienta de Erreklamatu,",
+    "reclamó también los juguetes.",
+    "El juez dice que no: volvían a su casa",
+    "y recuperaron las maletas con todo dentro."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La familia, clienta de Erreklámatu, reclamó también los juguetes. El juez dice que no: volvían a su casa y recuperaron las maletas con todo dentro.",
+   "stock": "nino-abre-regalo_2854233.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "nino-abre-regalo_2854233.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D92/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "en el importe total de 500 euros. Porque tampoco es aceptable la postura de la",
+    "aerolínea que reconoce el retraso y se niega a compensar a los pasajeros."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*tampoco es aceptable la postura de la aerolínea que reconoce el retraso y se niega a compensar a los pasajeros.*»",
+   "subtitulos": [
+    "Pero las molestias sí se pagan.",
+    "Iberia reconocía el retraso",
+    "y se negaba a compensarles.",
+    "Para el juez, eso no es aceptable."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Pero las molestias sí se pagan. Iberia reconocía el retraso y se negaba a compensarles. Para el juez, eso no es aceptable.",
+   "stock": "maletas-cinta-vertical_3626062.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "maletas-cinta-vertical_3626062.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D92/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total, para la familia:",
+    "500 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "500 €",
+     "d": "por las molestias",
+     "palabra": "quinientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Los juguetes, no",
+     "d": "ni las demás compras",
+     "palabra": "juguetes",
+     "no": true
+    }
+   ],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: quinientos euros por las molestias. Además, los intereses. Los juguetes y las demás compras, no.",
+   "stock": "berlin-navidad-aerea_2799979.mp4",
+   "desde": 5.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "berlin-navidad-aerea_2799979.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D92/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Tu maleta no aparece?|*Haz el parte antes de salir*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal de 1999, arts. 19 y 31",
+   "tam": 74,
+   "subtitulos": [
+    "Si tu maleta no aparece,",
+    "haz el parte en el aeropuerto antes de salir.",
+    "Y cuando te la devuelvan,",
+    "reclama por escrito: tienes 21 días."
+   ],
+   "locucion": "Si tu maleta no aparece, haz el parte en el aeropuerto antes de salir. Y cuando te la devuelvan, reclama por escrito: tienes veintiún días.",
+   "stock": "manos-etiqueta-maleta_7897725.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manos-etiqueta-maleta_7897725.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D92/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

@@ -1,0 +1,238 @@
+{
+ "id": "D101-ryanair-montanismo",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D101.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 11 de Bilbo · 15 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Iba a Escocia a hacer montaña y *su maleta no llegó*",
+  "La recibió *28 días después*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "883,55 €",
+  "para una pasajera"
+ ],
+ "portada_stock": "escocia-highlands-aerea_3799242.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Convenio de Montreal de 1999, arts. 19, 22 y 31. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Voló a Escocia para hacer montaña.",
+    "Su equipo iba en la maleta.",
+    "Y la maleta tardó 28 días en volver."
+   ],
+   "locucion": "Voló a Escocia para hacer montaña. Su equipo iba en la maleta. Y la maleta tardó veintiocho días en volver.",
+   "stock": "escocia-highlands-aerea_3799242.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "escocia-highlands-aerea_3799242.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 50
+    },
+    {
+     "stock": "botas-bastones-mochila_2700999.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D101/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "en concepto de daño moral por haberse visto privada de su equipaje durante la",
+    "estancia en el destino, especialmente de equipamiento para la práctica de",
+    "montañismo que era el principal objetivo de su viaje."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…privada de su equipaje durante la estancia en el destino, *especialmente de equipamiento para la práctica de montañismo que era el principal objetivo de su viaje.*»",
+   "subtitulos": [
+    "Esta clienta de Erreklamatu voló con Ryanair",
+    "de Madrid a Edimburgo.",
+    "Pasó los 9 días del viaje sin su maleta",
+    "y sin su equipo de montaña."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Esta clienta de Erreklámatu voló con Ryanair de Madrid a Edimburgo. Pasó los nueve días del viaje sin su maleta y sin su equipo de montaña.",
+   "stock": "edimburgo-castillo-aerea_1010084.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "edimburgo-castillo-aerea_1010084.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 50
+    },
+    {
+     "stock": "excursionista-old-man-storr_7964188.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D101/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "La parte demandada se allana a la reclamación de 133,55 euros que se",
+    "reclaman en concepto de daños materiales."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«La parte demandada *se allana a la reclamación de 133,55 euros* que se reclaman *en concepto de daños materiales.*»",
+   "subtitulos": [
+    "Ryanair solo aceptaba pagar",
+    "la ropa que tuvo que comprar:",
+    "133 €."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Ryanair solo aceptaba pagar la ropa que tuvo que comprar: ciento treinta y tres euros.",
+   "stock": "botas-bastones-mochila_2700999.mp4",
+   "desde": 4.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "botas-bastones-mochila_2700999.mp4",
+     "desde": 4.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D101/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "En todo caso, la entidad del daño moral sí resulta relevante por la inquietud e",
+    "incertidumbre generada en destino ante la falta de equipaje y la frustración o"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la entidad del daño moral sí resulta relevante por la inquietud e incertidumbre generada en destino ante la falta de equipaje y la frustración*…»",
+   "subtitulos": [
+    "Para la jueza hay algo más:",
+    "la inquietud y la frustración",
+    "de un viaje a medias.",
+    "Y eso también se paga."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Para la jueza hay algo más: la inquietud y la frustración de un viaje a medias. Y eso también se paga.",
+   "stock": "excursionista-roja-taza_1695037.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "excursionista-roja-taza_1695037.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D101/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Ryanair tendrá que pagarle",
+   "total": [
+    "En total:",
+    "883,55 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "133,55 €",
+     "d": "de ropa y útiles básicos",
+     "palabra": "ciento"
+    },
+    {
+     "t": "750 €",
+     "d": "por el daño moral",
+     "palabra": "setecientos"
+    },
+    {
+     "t": "Los intereses y las costas",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Ryanair tendrá que pagarle: ciento treinta y tres euros por la ropa y los útiles que compró, y setecientos cincuenta por el daño moral. Además, los intereses y las costas del juicio.",
+   "stock": "edimburgo-castillo-aerea_1010084.mp4",
+   "desde": 6.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "edimburgo-castillo-aerea_1010084.mp4",
+     "desde": 6.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D101/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Facturas material deportivo?|*Haz una lista y fotos antes de volar*",
+   "pequeno": "",
+   "norma": "Convenio de Montreal de 1999, arts. 19, 31 y 35",
+   "tam": 74,
+   "subtitulos": [
+    "Si facturas material de montaña, esquí o surf,",
+    "haz fotos y una lista antes de volar.",
+    "Si la maleta no llega,",
+    "haz el parte en el aeropuerto.",
+    "Tienes 2 años para reclamar."
+   ],
+   "locucion": "Si facturas material de montaña, esquí o surf, haz fotos y una lista antes de volar. Si la maleta no llega, haz el parte en el aeropuerto. Tienes dos años para reclamar.",
+   "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+   "desde": 0.0,
+   "x": 36,
+   "planos": [
+    {
+     "stock": "maleta-roja-etiqueta-vacia_8805988.mp4",
+     "desde": 0.0,
+     "dur": 7.0,
+     "x": 36
+    },
+    {
+     "stock": "escocia-highlands-aerea_3799242.mp4",
+     "desde": 5.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D101/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

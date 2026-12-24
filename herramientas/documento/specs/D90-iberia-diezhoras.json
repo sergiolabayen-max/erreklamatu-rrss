@@ -1,0 +1,248 @@
+{
+ "id": "D90-iberia-diezhoras",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D90.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 1 de Bilbo · 26 de octubre de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Su vuelo salió *diez horas antes*. Y nadie les avisó",
+  "Iberia pagará *el coche de alquiler y 500 €*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "882,88 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "aviones-aeropuerto-noche_3031375.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5, 7 y 8; TJUE, C-263/20. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Tenían un vuelo a las 22:00.",
+    "Pero había salido a las 12:00,",
+    "diez horas antes.",
+    "E Iberia no pudo probar que les avisara."
+   ],
+   "locucion": "Tenían un vuelo a las diez de la noche. Pero había salido a las doce del mediodía, diez horas antes. E Iberia no pudo probar que les avisara.",
+   "stock": "aviones-aeropuerto-noche_3031375.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "aviones-aeropuerto-noche_3031375.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D90/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "información. Por otra parte, consta acreditado que el vuelo contratado por",
+    "los actores despegó desde Valencia a las 12:00 horas y no a las 22:00",
+    "horas , como estaba previsto en la reserva, además la demandada no"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…el vuelo contratado por los actores *despegó desde Valencia a las 12:00 horas y no a las 22:00 horas, como estaba previsto en la reserva*…»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu volvían con Iberia",
+    "de Valencia a Bilbo.",
+    "El vuelo salió a las 12:00,",
+    "y no a las 22:00,",
+    "como ponía en su reserva."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu volvían con Iberia de Valencia a Bilbo. El vuelo salió a las doce del mediodía, y no a las diez de la noche, como ponía en su reserva.",
+   "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "valencia-ciudad-artes-aerea_9799969.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 70
+    },
+    {
+     "stock": "avion-despegando-frontal_3007629.mp4",
+     "desde": 6.7,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D90/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 5,
+   "subrayar": [
+    "puede considerarse que la demandada no ha acreditado que la",
+    "modificación del cambio horario sufrido en el vuelo se comunicara a la",
+    "actora, por cuanto que no consta en los autos una autorización expresa"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la demandada no ha acreditado que la modificación del cambio horario sufrido en el vuelo se comunicara a la actora*…»",
+   "subtitulos": [
+    "Habían comprado los billetes en eDreams.",
+    "Pero avisar a la agencia no basta:",
+    "la aerolínea tiene que probar",
+    "que avisó a los pasajeros."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Habían comprado los billetes en eDreams. Pero avisar a la agencia no basta: la aerolínea tiene que probar que avisó a los pasajeros.",
+   "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+   "desde": 0.0,
+   "x": 45,
+   "planos": [
+    {
+     "stock": "hombre-agobiado-movil-terminal_10225718.mp4",
+     "desde": 0.0,
+     "dur": 5.0,
+     "x": 45
+    },
+    {
+     "stock": "manos-volante-coche_6357337.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D90/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 6,
+   "subrayar": [
+    "consta que ofreciera a los demandantes ningún transporte alternativo, por",
+    "lo que constando acreditado el importe abonado por los mismos por el",
+    "vehículo de alquiler que hubieron de contratar para llegar a su destino final,"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*no consta que ofreciera a los demandantes ningún transporte alternativo*, por lo que constando acreditado el importe abonado […] por el vehículo de alquiler […] procede estimar la demanda…»",
+   "subtitulos": [
+    "Tampoco les ofreció otro transporte.",
+    "Así que alquilaron un coche",
+    "para volver a casa."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Tampoco les ofreció otro transporte. Así que alquilaron un coche para volver a casa.",
+   "stock": "llaves-coche-alquiler_6110604.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "llaves-coche-alquiler_6110604.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "autopista-vinedos-aerea_7105948.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D90/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Iberia tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "882,88 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "500 €",
+     "d": "250 € a cada uno de compensación",
+     "palabra": "doscientos"
+    },
+    {
+     "t": "382,88 €",
+     "d": "de coche, gasolina y peaje",
+     "palabra": "trescientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    }
+   ],
+   "locucion": "Esto es lo que Iberia tendrá que pagarles: doscientos cincuenta euros a cada uno de compensación, y trescientos ochenta y dos por el coche, la gasolina y el peaje. Además, los intereses.",
+   "stock": "manos-volante-coche_6357337.mp4",
+   "desde": 6.3,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "manos-volante-coche_6357337.mp4",
+     "desde": 6.3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D90/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Compraste en una agencia web?|*La aerolínea debe avisarte a ti*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5 y 7 · TJUE, C-263/20",
+   "tam": 74,
+   "subtitulos": [
+    "Si te adelantan mucho el vuelo o te lo cancelan",
+    "y no te avisan,",
+    "puedes reclamar a la aerolínea,",
+    "aunque compraras el billete en una agencia.",
+    "Tienes 5 años."
+   ],
+   "locucion": "Si te adelantan mucho el vuelo o te lo cancelan y no te avisan, puedes reclamar a la aerolínea, aunque compraras el billete en una agencia. Tienes cinco años.",
+   "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+   "desde": 0.0,
+   "x": 67,
+   "planos": [
+    {
+     "stock": "hombre-panel-vuelos-movil_10225897.mp4",
+     "desde": 0.0,
+     "x": 67
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D90/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}

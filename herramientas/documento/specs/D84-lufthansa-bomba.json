@@ -1,0 +1,241 @@
+{
+ "id": "D84-lufthansa-bomba",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D84.pdf",
+ "rotulo": "Sentencia del Juzgado de Primera Instancia n.º 2 de Bilbo · 25 de abril de 2025",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Lufthansa canceló un vuelo por la mañana y alegó *una amenaza de bomba… de la noche*",
+  "La jueza: *400 € a cada pasajero*"
+ ],
+ "titulo_tam": 78,
+ "portada_dato": [
+  "800 €",
+  "para 2 pasajeros"
+ ],
+ "portada_stock": "praga-moldava-aerea_3036116.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Lufthansa canceló un vuelo de Praga",
+    "y alegó una amenaza de bomba.",
+    "Pero hay un detalle:",
+    "las horas no encajan."
+   ],
+   "locucion": "Lufthansa canceló un vuelo de Praga y alegó una amenaza de bomba. Pero hay un detalle: las horas no encajan.",
+   "stock": "praga-moldava-aerea_3036116.mp4",
+   "desde": 0.0,
+   "x": 42,
+   "planos": [
+    {
+     "stock": "praga-moldava-aerea_3036116.mp4",
+     "desde": 0.0,
+     "dur": 4.5,
+     "x": 42
+    },
+    {
+     "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
+     "desde": 0.0,
+     "x": 36
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D84/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "fecha del vuelo se produjo una amenaza de bomba en el aeropuerto, si bien, dicha",
+    "amenaza se habría producido “brevemente el sábado por la noche”, según consta en",
+    "la niticia aportada; y el vuelo de la parte demandante se tendría que haber llevado a",
+    "cabo por la mañana. Por otro lado, también se alude como causa de la cancelación a"
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*dicha amenaza se habría producido “brevemente el sábado por la noche”* […] *y el vuelo de la parte demandante se tendría que haber llevado a cabo por la mañana.*»",
+   "subtitulos": [
+    "Dos clientes de Erreklamatu volvían de Praga a Bilbo,",
+    "con escala en Fráncfort,",
+    "dos días antes de Navidad.",
+    "La jueza lee la noticia que aportó Lufthansa:",
+    "la amenaza fue por la noche.",
+    "El vuelo salía por la mañana."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos clientes de Erreklámatu volvían de Praga a Bilbo, con escala en Fráncfort, dos días antes de Navidad. La jueza lee la noticia que aportó Lufthansa: la amenaza fue por la noche. El vuelo salía por la mañana.",
+   "stock": "praga-moldava-aerea_3036116.mp4",
+   "desde": 4.5,
+   "x": 42,
+   "planos": [
+    {
+     "stock": "praga-moldava-aerea_3036116.mp4",
+     "desde": 4.5,
+     "dur": 6.0,
+     "x": 42
+    },
+    {
+     "stock": "francfort-parque-aerea_540970.mp4",
+     "desde": 0.0,
+     "x": 42
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D84/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "circunstancias meteorológicas, sin embargo, no se aporta ningún registro del vuelo",
+    "en el que se deje constancia de este extremo."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…también se alude como causa de la cancelación a circunstancias meteorológicas, *sin embargo, no se aporta ningún registro del vuelo en el que se deje constancia*…»",
+   "subtitulos": [
+    "Lufthansa también culpó al mal tiempo.",
+    "Pero no aportó ningún registro del vuelo",
+    "que lo dijera."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Lufthansa también culpó al mal tiempo. Pero no aportó ningún registro del vuelo que lo dijera.",
+   "stock": "pista-lluvia-ventana.mp4",
+   "desde": 0.0,
+   "x": 58,
+   "planos": [
+    {
+     "stock": "pista-lluvia-ventana.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 58
+    },
+    {
+     "stock": "francfort-parque-aerea_540970.mp4",
+     "desde": 10.4,
+     "x": 42
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D84/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 3,
+   "subrayar": [
+    "circunstancias extraordinarias que pudieran haber influido en la cancelación del",
+    "vuelo que motiva la presente reclamación, procede conceder la compensación",
+    "solicitada de 400 € a cada uno de los demandantes."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…no habiendo acreditado la parte demandada la concurrencia de circunstancias extraordinarias […] *procede conceder la compensación solicitada de 400 € a cada uno*…»",
+   "subtitulos": [
+    "Dos excusas y ninguna probada:",
+    "400 € para cada uno."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Dos excusas y ninguna probada: cuatrocientos euros para cada uno.",
+   "stock": "juez-mazo-vertical_5712192.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "juez-mazo-vertical_5712192.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D84/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Lufthansa tendrá que pagarles",
+   "total": [
+    "En total, para los 2:",
+    "800 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "800 €",
+     "d": "400 € a cada uno de compensación",
+     "palabra": "cuatrocientos"
+    },
+    {
+     "t": "Los 361,22 € de gastos, no",
+     "d": "les faltó el justificante de pago",
+     "palabra": "trescientos",
+     "no": true
+    }
+   ],
+   "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada uno de compensación. Los trescientos sesenta y un euros de los gastos extraordinarios, no: les faltó el justificante.",
+   "stock": "praga-moldava-aerea_3036116.mp4",
+   "desde": 10.5,
+   "x": 42,
+   "planos": [
+    {
+     "stock": "praga-moldava-aerea_3036116.mp4",
+     "desde": 10.5,
+     "x": 42
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D84/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te compras otro vuelo?|*Guarda la factura y el pago*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5, 7 y 8",
+   "tam": 74,
+   "subtitulos": [
+    "Si te cancelan el vuelo y compras otro por tu cuenta,",
+    "guarda la factura y el justificante del pago.",
+    "Sin ellos es muy difícil recuperar ese dinero."
+   ],
+   "locucion": "Si te cancelan el vuelo y compras otro por tu cuenta, guarda la factura y el justificante del pago. Sin ellos es muy difícil recuperar ese dinero.",
+   "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+   "desde": 0.0,
+   "x": 70,
+   "planos": [
+    {
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 0.0,
+     "dur": 6.0,
+     "x": 70
+    },
+    {
+     "stock": "francfort-parque-aerea_540970.mp4",
+     "desde": 0.0,
+     "x": 42
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D84/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 42
+}

@@ -1,0 +1,233 @@
+{
+ "id": "D89-plusultra-ave",
+ "diseno": "escena",
+ "categoria": "UN CASO REAL",
+ "pdf": "sentencia-D89.pdf",
+ "rotulo": "Sentencia del Tribunal de Instancia de Getxo, plaza n.º 1 · 27 de abril de 2026",
+ "cita_etiqueta": "Texto literal de la sentencia",
+ "portada_pie": "Caso real de ERREKLAMATU",
+ "titulo": [
+  "Plus Ultra culpó a un pájaro… *que chocó al día siguiente*",
+  "La jueza: *600 € y las costas*"
+ ],
+ "titulo_tam": 84,
+ "portada_dato": [
+  "600 €",
+  "para una pasajera"
+ ],
+ "portada_stock": "gaviota-sobre-mar_5692016.mp4",
+ "portada_desde": 2,
+ "cierre": {
+  "titulo": "¿Te ha pasado?",
+  "texto": "Te ayudamos a reclamar a la aerolínea.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 5.3 y 7. Imágenes de archivo. Cada caso se estudia de forma individual.",
+  "dur": 2.6
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "subtitulos": [
+    "Plus Ultra canceló un vuelo el 7 de julio",
+    "y culpó a un pájaro.",
+    "Según sus papeles,",
+    "el pájaro chocó el día 8."
+   ],
+   "locucion": "Plus Ultra canceló un vuelo el siete de julio y culpó a un pájaro. Según sus papeles, el pájaro chocó el día ocho.",
+   "stock": "gaviota-sobre-mar_5692016.mp4",
+   "desde": 0.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "gaviota-sobre-mar_5692016.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "caracas-aerea_7723956.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D89/1.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 2,
+   "subrayar": [
+    "despegar el día 7 de julio de 2024 a las 10,00 desde Caracas con destino a Madrid",
+    "fue cancelado siendo reubicadas en otro vuelo y llegando a su destino con 24 horas",
+    "de retraso."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*el día 7 de julio de 2024* a las 10,00 desde Caracas con destino a Madrid *fue cancelado* […] *llegando a su destino con 24 horas de retraso.*»",
+   "subtitulos": [
+    "Una clienta de Erreklamatu volaba",
+    "de Caracas a Madrid.",
+    "Le cancelaron el vuelo",
+    "y llegó con 24 horas de retraso."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Una clienta de Erreklámatu volaba de Caracas a Madrid. Le cancelaron el vuelo y llegó con veinticuatro horas de retraso.",
+   "stock": "caracas-aerea_7723956.mp4",
+   "desde": 5.3,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "caracas-aerea_7723956.mp4",
+     "desde": 5.3,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D89/2.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "En primer lugar, el informe técnico de la compañía aérea no va acompañado de la",
+    "traducción exigida por el artículo 144 de la LEC."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*el informe técnico de la compañía aérea no va acompañado de la traducción* exigida por el artículo 144 de la LEC.»",
+   "subtitulos": [
+    "La aerolínea alegó que un ave",
+    "había golpeado el avión en Tenerife.",
+    "Pero su informe técnico no estaba traducido,",
+    "y no aclaraba qué avión era."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "La aerolínea alegó que un ave había golpeado el avión en Tenerife. Pero su informe técnico no estaba traducido, y no aclaraba qué avión era.",
+   "stock": "gaviota-sobre-mar_5692016.mp4",
+   "desde": 4.0,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "gaviota-sobre-mar_5692016.mp4",
+     "desde": 4.0,
+     "dur": 4.0,
+     "x": 50
+    },
+    {
+     "stock": "mecanico-avioneta_6265605.mp4",
+     "desde": 0.0,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D89/3.mp3"
+  },
+  {
+   "tipo": "doc",
+   "pagina_num": 4,
+   "subrayar": [
+    "respecto., no consta la identificación del vuelo afectado y además la fecha del",
+    "impacto parece tiene lugar el 8 de julio de 2024, cuando la salida del vuelo",
+    "contratado por la actora estaba programada para el día 7 de julio."
+   ],
+   "margen": [
+    60,
+    60
+   ],
+   "cita": "«…*la fecha del impacto parece tiene lugar el 8 de julio de 2024, cuando la salida del vuelo* contratado por la actora *estaba programada para el día 7 de julio.*»",
+   "subtitulos": [
+    "Y lo definitivo:",
+    "el golpe parece ser del 8 de julio,",
+    "y el vuelo era del 7."
+   ],
+   "doc_entra": 0.0,
+   "extra": 0.6,
+   "locucion": "Y lo definitivo: el golpe parece ser del ocho de julio, y el vuelo era del siete.",
+   "stock": "mecanico-avioneta_6265605.mp4",
+   "desde": 7.5,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "mecanico-avioneta_6265605.mp4",
+     "desde": 7.5,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D89/4.mp3"
+  },
+  {
+   "tipo": "lista",
+   "subtitulos": [],
+   "cabecera": "Lo que Plus Ultra tendrá que pagarle",
+   "total": [
+    "En total:",
+    "600 €"
+   ],
+   "extra": 2.0,
+   "items": [
+    {
+     "t": "600 €",
+     "d": "de compensación",
+     "palabra": "seiscientos"
+    },
+    {
+     "t": "Los intereses",
+     "d": "",
+     "palabra": "intereses"
+    },
+    {
+     "t": "Las costas",
+     "d": "del juicio",
+     "palabra": "costas"
+    }
+   ],
+   "locucion": "Esto es lo que Plus Ultra tendrá que pagarle: seiscientos euros de compensación. Además, los intereses y las costas del juicio.",
+   "stock": "caracas-aerea_7723956.mp4",
+   "desde": 15.6,
+   "x": 50,
+   "planos": [
+    {
+     "stock": "caracas-aerea_7723956.mp4",
+     "desde": 15.6,
+     "x": 50
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D89/5.mp3"
+  },
+  {
+   "tipo": "consejo",
+   "grande": "¿Te dan una excusa?|*Pide la fecha y el motivo por escrito*",
+   "pequeno": "",
+   "norma": "Reglamento (CE) 261/2004, arts. 5.3 y 7",
+   "tam": 74,
+   "subtitulos": [
+    "Si te cancelan el vuelo,",
+    "pide el motivo por escrito y guárdalo.",
+    "Las fechas y las horas no siempre encajan.",
+    "Tienes 5 años para reclamar."
+   ],
+   "locucion": "Si te cancelan el vuelo, pide el motivo por escrito y guárdalo. Las fechas y las horas no siempre encajan. Tienes cinco años para reclamar.",
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "desde": 0.0,
+   "x": 55,
+   "planos": [
+    {
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 0.0,
+     "x": 55
+    }
+   ],
+   "voz": "../../../../voz-sentencias/D89/6.mp3"
+  }
+ ],
+ "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
+ "portada_x": 50
+}
