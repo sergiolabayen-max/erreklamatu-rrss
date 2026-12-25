@@ -15,7 +15,7 @@
   "500 €",
   "para la familia"
  ],
- "portada_stock": "aeropuerto-arbol-navidad_782622.mp4",
+ "portada_stock": "berlin-navidad-aerea_2799979.mp4",
  "portada_desde": 2,
  "cierre": {
   "titulo": "¿Te ha pasado?",
@@ -39,20 +39,20 @@
     "Y dentro iban los juguetes de regalo."
    ],
    "locucion": "Veintitrés de diciembre. Un padre y sus dos hijos aterrizan en Bilbo, pero sus cinco maletas no. Y dentro iban los juguetes de regalo.",
-   "stock": "aeropuerto-arbol-navidad_782622.mp4",
+   "stock": "berlin-navidad-aerea_2799979.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 60,
    "planos": [
     {
-     "stock": "aeropuerto-arbol-navidad_782622.mp4",
+     "stock": "berlin-navidad-aerea_2799979.mp4",
      "desde": 0.0,
      "dur": 4.0,
-     "x": 50
+     "x": 60
     },
     {
-     "stock": "nino-regalo-arbol_2964480.mp4",
-     "desde": 0.0,
-     "x": 50
+     "stock": "nino-abre-regalo_2854233.mp4",
+     "desde": 4,
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D92/1.mp3"
@@ -77,20 +77,20 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "Volvían de Berlín con Iberia. Las maletas llegaron tres días después, con la Navidad ya pasada.",
-   "stock": "berlin-navidad-aerea_2799979.mp4",
+   "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 64,
    "planos": [
-    {
-     "stock": "berlin-navidad-aerea_2799979.mp4",
-     "desde": 0.0,
-     "dur": 5.0,
-     "x": 50
-    },
     {
      "stock": "recogida-equipajes-vacia-noche_7250541.mp4",
      "desde": 0.0,
+     "dur": 4.5,
      "x": 64
+    },
+    {
+     "stock": "zona-equipajes-mostradores_7387456.mp4",
+     "desde": 0.0,
+     "x": 50
     }
    ],
    "voz": "../../../../voz-sentencias/D92/2.mp3"
@@ -116,14 +116,20 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "La familia, clienta de Erreklámatu, reclamó también los juguetes. El juez dice que no: volvían a su casa y recuperaron las maletas con todo dentro.",
-   "stock": "nino-abre-regalo_2854233.mp4",
+   "stock": "mujer-cinta-equipajes_5951.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 64,
    "planos": [
     {
-     "stock": "nino-abre-regalo_2854233.mp4",
+     "stock": "mujer-cinta-equipajes_5951.mp4",
      "desde": 0.0,
-     "x": 50
+     "dur": 5.0,
+     "x": 64
+    },
+    {
+     "stock": "nino-abre-regalo_2854233.mp4",
+     "desde": 4,
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D92/3.mp3"
@@ -190,13 +196,13 @@
    ],
    "locucion": "Esto es lo que Iberia tendrá que pagarles: quinientos euros por las molestias. Además, los intereses. Los juguetes y las demás compras, no.",
    "stock": "berlin-navidad-aerea_2799979.mp4",
-   "desde": 5.0,
-   "x": 50,
+   "desde": 4.0,
+   "x": 60,
    "planos": [
     {
      "stock": "berlin-navidad-aerea_2799979.mp4",
-     "desde": 5.0,
-     "x": 50
+     "desde": 4.0,
+     "x": 60
     }
    ],
    "voz": "../../../../voz-sentencias/D92/5.mp3"
@@ -228,5 +234,5 @@
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 60
 }

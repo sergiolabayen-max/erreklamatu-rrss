@@ -16,7 +16,7 @@
   "para una familia de 4"
  ],
  "portada_stock": "rayos-noche-ciudad_7266860.mp4",
- "portada_desde": 2,
+ "portada_desde": 15.9,
  "cierre": {
   "titulo": "¿Te ha pasado?",
   "texto": "Te ayudamos a reclamar a la aerolínea.",
@@ -40,14 +40,14 @@
    ],
    "locucion": "Un rayo alcanzó el avión y Wizz Air no tenía que compensar a nadie. Hasta que el vuelo alternativo también llegó tarde.",
    "stock": "rayos-noche-ciudad_7266860.mp4",
-   "desde": 0.0,
-   "x": 50,
+   "desde": 15.3,
+   "x": 25,
    "planos": [
     {
      "stock": "rayos-noche-ciudad_7266860.mp4",
-     "desde": 0.0,
-     "dur": 5.0,
-     "x": 50
+     "desde": 15.3,
+     "dur": 2.6,
+     "x": 25
     },
     {
      "stock": "budapest-parlamento_9262704.mp4",
@@ -79,19 +79,19 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "Una familia de cuatro, clienta de Erreklámatu, volaba de Madrid a Budapest. Les cancelaron el vuelo por el impacto de un rayo. Eso es fuerza mayor, y no da derecho a compensación.",
-   "stock": "madre-hija-esperan-avion_4390403.mp4",
+   "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 58,
    "planos": [
     {
-     "stock": "madre-hija-esperan-avion_4390403.mp4",
+     "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
      "desde": 0.0,
      "dur": 6.0,
-     "x": 50
+     "x": 58
     },
     {
-     "stock": "rayos-noche-ciudad_7266860.mp4",
-     "desde": 5.0,
+     "stock": "budapest-parlamento_9262704.mp4",
+     "desde": 6.3,
      "x": 50
     }
    ],
@@ -121,12 +121,12 @@
    "extra": 0.6,
    "locucion": "Pero el vuelo alternativo cuenta aparte. Lo dice el Tribunal de Justicia de la Unión Europea: si también llega muy tarde, puedes reclamar por él.",
    "stock": "budapest-parlamento_9262704.mp4",
-   "desde": 3.9,
+   "desde": 0.0,
    "x": 50,
    "planos": [
     {
      "stock": "budapest-parlamento_9262704.mp4",
-     "desde": 3.9,
+     "desde": 0.0,
      "x": 50
     }
    ],
@@ -192,12 +192,12 @@
    ],
    "locucion": "Esto es lo que Wizz Air tendrá que pagarles, según la sentencia: cuatrocientos euros a cada uno de los cuatro, y ciento cincuenta y siete euros de gastos. Además, los intereses.",
    "stock": "budapest-parlamento_9262704.mp4",
-   "desde": 15.0,
+   "desde": 0.0,
    "x": 50,
    "planos": [
     {
      "stock": "budapest-parlamento_9262704.mp4",
-     "desde": 15.0,
+     "desde": 0.0,
      "x": 50
     }
    ],
@@ -216,19 +216,19 @@
     "Guarda las dos tarjetas de embarque."
    ],
    "locucion": "Si te cancelan un vuelo y el alternativo también llega muy tarde, puedes tener derecho a otra compensación. Guarda las dos tarjetas de embarque.",
-   "stock": "madre-hija-esperan-avion_4390403.mp4",
-   "desde": 6.0,
-   "x": 50,
+   "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
+   "desde": 0.0,
+   "x": 58,
    "planos": [
     {
-     "stock": "madre-hija-esperan-avion_4390403.mp4",
-     "desde": 6.0,
-     "x": 50
+     "stock": "familia-bebe-aeropuerto-avion_4391364.mp4",
+     "desde": 0.0,
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D102/6.mp3"
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 25
 }

@@ -41,18 +41,18 @@
    "locucion": "Iban de Bilbo a Laponia, dentro del Círculo Polar. Lufthansa les canceló el primer vuelo y culpó al tiempo en Fráncfort.",
    "stock": "laponia-carretera-aerea_3284331.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 45,
    "planos": [
     {
      "stock": "laponia-carretera-aerea_3284331.mp4",
      "desde": 0.0,
      "dur": 4.5,
-     "x": 50
+     "x": 45
     },
     {
-     "stock": "francfort-rascacielos_4236761.mp4",
+     "stock": "francfort-parque-aerea_540970.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D95/1.mp3"
@@ -79,15 +79,15 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "El juez miró el parte del aeropuerto que aportó la propia Lufthansa. A esa hora el tiempo era de absoluta normalidad: apenas seis nudos de viento.",
-   "stock": "francfort-rascacielos_4236761.mp4",
+   "stock": "francfort-parque-aerea_540970.mp4",
    "desde": 4.5,
-   "x": 50,
+   "x": 42,
    "planos": [
     {
-     "stock": "francfort-rascacielos_4236761.mp4",
+     "stock": "francfort-parque-aerea_540970.mp4",
      "desde": 4.5,
      "dur": 5.0,
-     "x": 50
+     "x": 42
     },
     {
      "stock": "torre-control-dia_1047153.mp4",
@@ -129,9 +129,9 @@
      "x": 67
     },
     {
-     "stock": "abisko-senderistas_5699215.mp4",
+     "stock": "laponia-lago-carretera_3049469.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 45
     }
    ],
    "voz": "../../../../voz-sentencias/D95/3.mp3"
@@ -159,12 +159,12 @@
    "locucion": "Y también el taxi. Como llegaron a otro aeropuerto, tuvieron que pagar uno de Kiruna a Abisko: ciento cincuenta y dos euros.",
    "stock": "laponia-lago-carretera_3049469.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 45,
    "planos": [
     {
      "stock": "laponia-lago-carretera_3049469.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 45
     }
    ],
    "voz": "../../../../voz-sentencias/D95/4.mp3"
@@ -198,12 +198,18 @@
    "locucion": "Esto es lo que Lufthansa tendrá que pagarles: cuatrocientos euros a cada una de las dos, y trescientos veintidós por los hoteles y el taxi. Además, los intereses y las costas del juicio.",
    "stock": "laponia-carretera-aerea_3284331.mp4",
    "desde": 4.5,
-   "x": 50,
+   "x": 45,
    "planos": [
     {
      "stock": "laponia-carretera-aerea_3284331.mp4",
      "desde": 4.5,
-     "x": 50
+     "dur": 7.0,
+     "x": 45
+    },
+    {
+     "stock": "laponia-lago-carretera_3049469.mp4",
+     "desde": 0.0,
+     "x": 45
     }
    ],
    "voz": "../../../../voz-sentencias/D95/5.mp3"
@@ -221,19 +227,19 @@
     "Guarda la reserva y el recibo."
    ],
    "locucion": "Si por una cancelación pierdes una noche de hotel o tienes que pagar un taxi, también puedes reclamarlo. Guarda la reserva y el recibo.",
-   "stock": "laponia-lago-carretera_3049469.mp4",
-   "desde": 10.2,
-   "x": 50,
+   "stock": "laponia-carretera-aerea_3284331.mp4",
+   "desde": 0.0,
+   "x": 45,
    "planos": [
     {
-     "stock": "laponia-lago-carretera_3049469.mp4",
-     "desde": 10.2,
-     "x": 50
+     "stock": "laponia-carretera-aerea_3284331.mp4",
+     "desde": 0.0,
+     "x": 45
     }
    ],
    "voz": "../../../../voz-sentencias/D95/6.mp3"
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 45
 }

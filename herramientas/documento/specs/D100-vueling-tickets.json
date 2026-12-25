@@ -15,7 +15,7 @@
   "808,21 €",
   "para 2 pasajeros"
  ],
- "portada_stock": "tique-comida-rapida_10395801.mp4",
+ "portada_stock": "tique-largo-manos_4250018.mp4",
  "portada_desde": 2,
  "cierre": {
   "titulo": "¿Te ha pasado?",
@@ -39,15 +39,15 @@
     "La jueza los miró."
    ],
    "locucion": "Vueling no quería pagar sus gastos porque los tiques estaban, según ella, en un estado lamentable. La jueza los miró.",
-   "stock": "tique-comida-rapida_10395801.mp4",
+   "stock": "tique-largo-manos_4250018.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 52,
    "planos": [
     {
-     "stock": "tique-comida-rapida_10395801.mp4",
+     "stock": "tique-largo-manos_4250018.mp4",
      "desde": 0.0,
-     "dur": 5.0,
-     "x": 50
+     "dur": 4.5,
+     "x": 52
     },
     {
      "stock": "londres-aerea_996169.mp4",
@@ -81,12 +81,12 @@
    "extra": 0.6,
    "locucion": "Dos clientes de Erreklámatu se quedaron dos días en Londres, porque Vueling les canceló el vuelo a Bilbo. El caos en el aeropuerto libró a la aerolínea de la compensación, pero no de los gastos.",
    "stock": "londres-aerea_996169.mp4",
-   "desde": 4.9,
+   "desde": 5.4,
    "x": 60,
    "planos": [
     {
      "stock": "londres-aerea_996169.mp4",
-     "desde": 4.9,
+     "desde": 5.4,
      "x": 60
     }
    ],
@@ -112,20 +112,20 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "Vueling solo aceptaba pagar el hotel. Del resto decía que no se podía comprobar nada.",
-   "stock": "tique-comida-rapida_10395801.mp4",
-   "desde": 5.0,
-   "x": 50,
+   "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+   "desde": 0.0,
+   "x": 58,
    "planos": [
     {
-     "stock": "tique-comida-rapida_10395801.mp4",
-     "desde": 5.0,
-     "dur": 5.0,
-     "x": 50
+     "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+     "desde": 0.0,
+     "dur": 4.0,
+     "x": 58
     },
     {
-     "stock": "mujer-tiques-libreta_1229085.mp4",
-     "desde": 0.0,
-     "x": 50
+     "stock": "tique-largo-manos_4250018.mp4",
+     "desde": 4.5,
+     "x": 52
     }
    ],
    "voz": "../../../../voz-sentencias/D100/3.mp3"
@@ -152,18 +152,18 @@
    "locucion": "La jueza responde que son perfectamente legibles: comida rápida, transporte, y algo de ropa de primera necesidad.",
    "stock": "tique-largo-manos_4250018.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 52,
    "planos": [
     {
      "stock": "tique-largo-manos_4250018.mp4",
      "desde": 0.0,
-     "dur": 4.5,
-     "x": 50
+     "dur": 5.0,
+     "x": 52
     },
     {
-     "stock": "bocadillo-patatas-mesa_2293161.mp4",
-     "desde": 0.0,
-     "x": 50
+     "stock": "londres-aerea_996169.mp4",
+     "desde": 20.1,
+     "x": 60
     }
    ],
    "voz": "../../../../voz-sentencias/D100/4.mp3"
@@ -196,12 +196,12 @@
    ],
    "locucion": "Esto es lo que Vueling tendrá que pagarles: cuatrocientos sesenta euros del hotel, y trescientos cuarenta y siete de comida, transporte y ropa. Además, los intereses.",
    "stock": "londres-aerea_996169.mp4",
-   "desde": 19.6,
+   "desde": 25.0,
    "x": 60,
    "planos": [
     {
      "stock": "londres-aerea_996169.mp4",
-     "desde": 19.6,
+     "desde": 25.0,
      "x": 60
     }
    ],
@@ -220,25 +220,25 @@
     "Tienes 5 años para reclamar."
    ],
    "locucion": "Los tiques se borran y se arrugan. Haz una foto a cada uno el mismo día, y guarda también el papel. Tienes cinco años para reclamar.",
-   "stock": "tique-largo-manos_4250018.mp4",
-   "desde": 4.5,
-   "x": 50,
+   "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+   "desde": 0.0,
+   "x": 58,
    "planos": [
     {
-     "stock": "tique-largo-manos_4250018.mp4",
-     "desde": 4.5,
-     "dur": 5.0,
-     "x": 50
+     "stock": "pago-tarjeta-cafeteria_2484065.mp4",
+     "desde": 0.0,
+     "dur": 5.5,
+     "x": 58
     },
     {
-     "stock": "mujer-tiques-libreta_1229085.mp4",
-     "desde": 2.8,
-     "x": 50
+     "stock": "tique-largo-manos_4250018.mp4",
+     "desde": 5.0,
+     "x": 52
     }
    ],
    "voz": "../../../../voz-sentencias/D100/6.mp3"
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 52
 }

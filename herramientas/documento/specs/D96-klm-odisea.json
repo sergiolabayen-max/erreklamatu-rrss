@@ -41,24 +41,24 @@
    "locucion": "Mánchester, Ámsterdam, Alicante, Gasteiz y, por fin, Bilbo en taxi. Así acabó un retraso de treinta y dos minutos con KLM.",
    "stock": "manchester-aerea_1740513.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 65,
    "planos": [
     {
      "stock": "manchester-aerea_1740513.mp4",
      "desde": 0.0,
      "dur": 3.5,
-     "x": 50
+     "x": 65
     },
     {
      "stock": "amsterdam-canal-cenital_3773866.mp4",
      "desde": 0.0,
      "dur": 3.0,
-     "x": 50
+     "x": 80
     },
     {
-     "stock": "taxi-noche-rotulo_4010945.mp4",
+     "stock": "alicante-postiguet-aerea_7629746.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 70
     }
    ],
    "voz": "../../../../voz-sentencias/D96/1.mp3"
@@ -86,12 +86,12 @@
    "locucion": "Este cliente de Erreklámatu perdió la conexión en Ámsterdam. KLM le ofrecía volar dos días después, y él tenía que trabajar.",
    "stock": "amsterdam-canal-cenital_3773866.mp4",
    "desde": 3.0,
-   "x": 50,
+   "x": 80,
    "planos": [
     {
      "stock": "amsterdam-canal-cenital_3773866.mp4",
      "desde": 3.0,
-     "x": 50
+     "x": 80
     }
    ],
    "voz": "../../../../voz-sentencias/D96/2.mp3"
@@ -118,20 +118,20 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "Así que se buscó la vida: un vuelo a Alicante, otro a Gasteiz, y un taxi hasta Bilbo.",
-   "stock": "alicante-postiguet-aerea_7629746.mp4",
+   "stock": "coche-asiento-trasero-autopista_9222585.mp4",
    "desde": 0.0,
-   "x": 70,
+   "x": 36,
    "planos": [
     {
-     "stock": "alicante-postiguet-aerea_7629746.mp4",
+     "stock": "coche-asiento-trasero-autopista_9222585.mp4",
      "desde": 0.0,
      "dur": 4.0,
-     "x": 70
+     "x": 36
     },
     {
-     "stock": "taxi-noche-rotulo_4010945.mp4",
+     "stock": "alicante-postiguet-aerea_7629746.mp4",
      "desde": 4.6,
-     "x": 50
+     "x": 70
     }
    ],
    "voz": "../../../../voz-sentencias/D96/3.mp3"
@@ -159,14 +159,20 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "KLM aceptaba pagar solo una parte. La jueza le obliga a pagarlo todo: hasta los veintidós euros de la maleta y los veinte con cincuenta de recoger su coche un día tarde.",
-   "stock": "aparcamiento-subterraneo_9991223.mp4",
+   "stock": "abogada-lee-documento_9715446.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 28,
    "planos": [
     {
-     "stock": "aparcamiento-subterraneo_9991223.mp4",
+     "stock": "abogada-lee-documento_9715446.mp4",
      "desde": 0.0,
-     "x": 50
+     "dur": 4.0,
+     "x": 28
+    },
+    {
+     "stock": "manchester-aerea_1740513.mp4",
+     "desde": 3.5,
+     "x": 65
     }
    ],
    "voz": "../../../../voz-sentencias/D96/4.mp3"
@@ -199,13 +205,19 @@
    ],
    "locucion": "Esto es lo que KLM tendrá que pagarle: doscientos cincuenta euros de compensación, novecientos ochenta y dos por los vuelos y el taxi a casa, y cuatrocientos sesenta de hotel, comidas y otros gastos. Además, los intereses y las costas.",
    "stock": "manchester-aerea_1740513.mp4",
-   "desde": 3.5,
-   "x": 50,
+   "desde": 0.0,
+   "x": 65,
    "planos": [
     {
      "stock": "manchester-aerea_1740513.mp4",
-     "desde": 3.5,
-     "x": 50
+     "desde": 0.0,
+     "dur": 9.0,
+     "x": 65
+    },
+    {
+     "stock": "amsterdam-canal-cenital_3773866.mp4",
+     "desde": 13.4,
+     "x": 80
     }
    ],
    "voz": "../../../../voz-sentencias/D96/5.mp3"
@@ -225,18 +237,18 @@
    ],
    "locucion": "Si pierdes una conexión, guarda hasta el último recibo: vuelos, taxis, hotel, comidas, y también el aparcamiento. Tienes cinco años para reclamar.",
    "stock": "amsterdam-canal-cenital_3773866.mp4",
-   "desde": 13.4,
-   "x": 50,
+   "desde": 0.0,
+   "x": 80,
    "planos": [
     {
      "stock": "amsterdam-canal-cenital_3773866.mp4",
-     "desde": 13.4,
-     "x": 50
+     "desde": 0.0,
+     "x": 80
     }
    ],
    "voz": "../../../../voz-sentencias/D96/6.mp3"
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 65
 }
