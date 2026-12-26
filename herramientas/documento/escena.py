@@ -38,7 +38,7 @@ def juntos(t):
     """La cifra y su unidad («4.443 €», «15 horas») no se separan nunca al final de un renglón."""
     import re
     t = re.sub(r"(?<=\w)-(?=(in|out|go)\b)", "\u2060-\u2060", t)      # «check-in» tampoco se parte
-    return re.sub(r"(\d) (?=(€|h\b|horas?\b|días?\b|años?\b|minutos?\b|semanas?\b|noches?\b|pasajer))", "\\1\u00a0", t)
+    return re.sub(r"(\d) (?=(€|h\b|horas?\b|días?\b|años?\b|minutos?\b|semanas?\b|noches?\b|nudos?|pasajer))", "\\1\u00a0", t)
 
 def cab(pill, tit, tam=88, peq="", lim=660):
     return f"""<div class="e cab" style="top:{TOP}px" data-max="{lim}">{f'<span class="ep">{pill}</span>' if pill else ''}

@@ -41,13 +41,13 @@
    "locucion": "Su vuelo desde Cuba llegó cuatro días tarde. Uno de ellos se perdió el cumpleaños de su hija. ¿Cuánto vale eso en un juzgado?",
    "stock": "cuba-calle-coche-clasico_120074.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 88,
    "planos": [
     {
      "stock": "cuba-calle-coche-clasico_120074.mp4",
      "desde": 0.0,
      "dur": 5.0,
-     "x": 50
+     "x": 88
     },
     {
      "stock": "tarta-vela-ocho_958872.mp4",
@@ -80,13 +80,13 @@
    "locucion": "Dos clientes de Erreklámatu volaban con Cubana de Aviación de Santiago de Cuba a Madrid. Aterrizaron cuatro días después de lo previsto.",
    "stock": "cuba-calle-lluvia_106430.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 88,
    "planos": [
     {
      "stock": "cuba-calle-lluvia_106430.mp4",
      "desde": 0.0,
      "dur": 6.0,
-     "x": 50
+     "x": 88
     },
     {
      "stock": "terminal-atardecer-siluetas_4391115.mp4",
@@ -119,12 +119,12 @@
    "locucion": "La propia aerolínea reconoció que el avión tenía deficiencias técnicas. Y eso no es fuerza mayor.",
    "stock": "mecanico-avioneta_6265605.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 74,
    "planos": [
     {
      "stock": "mecanico-avioneta_6265605.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 74
     }
    ],
    "voz": "../../../../voz-sentencias/D107/3.mp3"
@@ -184,13 +184,13 @@
    ],
    "locucion": "Esto es lo que Cubana tendrá que pagarles: seiscientos euros a cada uno de los dos. Pedían dos mil doscientos.",
    "stock": "cuba-calle-lluvia_106430.mp4",
-   "desde": 6.0,
-   "x": 50,
+   "desde": 0.0,
+   "x": 88,
    "planos": [
     {
      "stock": "cuba-calle-lluvia_106430.mp4",
-     "desde": 6.0,
-     "x": 50
+     "desde": 0.0,
+     "x": 88
     }
    ],
    "voz": "../../../../voz-sentencias/D107/5.mp3"
@@ -223,5 +223,5 @@
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 88
 }

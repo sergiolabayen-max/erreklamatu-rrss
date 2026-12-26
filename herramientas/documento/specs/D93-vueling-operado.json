@@ -41,13 +41,13 @@
    "locucion": "Lo acababan de operar y quería volver a casa cuanto antes. Vueling le canceló el vuelo y le ofreció otro al día siguiente.",
    "stock": "hombre-brazo-cabestrillo_3539032.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 48,
    "planos": [
     {
      "stock": "hombre-brazo-cabestrillo_3539032.mp4",
      "desde": 0.0,
      "dur": 5.0,
-     "x": 50
+     "x": 48
     },
     {
      "stock": "panel-salidas-cancelados-rojo_7578445.mp4",
@@ -93,7 +93,7 @@
     {
      "stock": "mano-volante-carretera_10723772.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D93/2.mp3"
@@ -120,12 +120,12 @@
    "locucion": "Vueling ni siquiera contestó a la demanda. Así que no explicó por qué había cancelado el vuelo.",
    "stock": "mano-volante-carretera_10723772.mp4",
    "desde": 6.7,
-   "x": 50,
+   "x": 58,
    "planos": [
     {
      "stock": "mano-volante-carretera_10723772.mp4",
      "desde": 6.7,
-     "x": 50
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D93/3.mp3"
@@ -192,12 +192,12 @@
    "locucion": "Esto es lo que Vueling tendrá que pagarle: doscientos cincuenta euros de compensación, y cuatrocientos noventa y siete del coche, la gasolina y los peajes. Además, los intereses y las costas del juicio.",
    "stock": "mano-volante-carretera_10723772.mp4",
    "desde": 15.0,
-   "x": 50,
+   "x": 58,
    "planos": [
     {
      "stock": "mano-volante-carretera_10723772.mp4",
      "desde": 15.0,
-     "x": 50
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D93/5.mp3"
@@ -229,5 +229,5 @@
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 48
 }

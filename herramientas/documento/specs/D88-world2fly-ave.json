@@ -41,18 +41,18 @@
    "locucion": "World Tu Flai dijo que un pájaro había chocado con el avión. Pero su propio informe de reparación contaba otra cosa.",
    "stock": "gaviotas-volando_11299798.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 66,
    "planos": [
     {
      "stock": "gaviotas-volando_11299798.mp4",
      "desde": 0.0,
      "dur": 4.0,
-     "x": 50
+     "x": 66
     },
     {
      "stock": "motor-avion-abierto_4374646.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 62
     }
    ],
    "voz": "../../../../voz-sentencias/D88/1.mp3"
@@ -81,13 +81,13 @@
    "locucion": "Dos clientas de Erreklámatu sufrieron un retraso de más de tres horas en un vuelo largo. La aerolínea alegó que un ave había golpeado una puerta del avión antes de despegar.",
    "stock": "gaviotas-volando_11299798.mp4",
    "desde": 4.0,
-   "x": 50,
+   "x": 66,
    "planos": [
     {
      "stock": "gaviotas-volando_11299798.mp4",
      "desde": 4.0,
      "dur": 4.0,
-     "x": 50
+     "x": 66
     },
     {
      "stock": "rueda-avion-mecanicos_3812547.mp4",
@@ -131,7 +131,7 @@
     {
      "stock": "motor-avion-abierto_4374646.mp4",
      "desde": 4.5,
-     "x": 50
+     "x": 62
     }
    ],
    "voz": "../../../../voz-sentencias/D88/3.mp3"
@@ -196,14 +196,14 @@
    ],
    "locucion": "Esto es lo que la aerolínea tendrá que pagarles: seiscientos euros a cada una de las dos. Además, los intereses y las costas del juicio.",
    "stock": "motor-avion-abierto_4374646.mp4",
-   "desde": 10.4,
-   "x": 50,
+   "desde": 0.0,
+   "x": 62,
    "planos": [
     {
      "stock": "motor-avion-abierto_4374646.mp4",
-     "desde": 10.4,
+     "desde": 0.0,
      "dur": 6.0,
-     "x": 50
+     "x": 62
     },
     {
      "stock": "rueda-avion-mecanicos_3812547.mp4",
@@ -228,12 +228,12 @@
    ],
    "locucion": "Los problemas técnicos son parte del trabajo normal de una aerolínea. Normalmente, no la libran de pagar la compensación. Tienes cinco años para reclamar.",
    "stock": "rueda-avion-mecanicos_3812547.mp4",
-   "desde": 25.1,
+   "desde": 0.0,
    "x": 50,
    "planos": [
     {
      "stock": "rueda-avion-mecanicos_3812547.mp4",
-     "desde": 25.1,
+     "desde": 0.0,
      "x": 50
     }
    ],
@@ -241,5 +241,5 @@
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 66
 }

@@ -40,18 +40,18 @@
    "locucion": "Voló a Escocia para hacer montaña. Su equipo iba en la maleta. Y la maleta tardó veintiocho días en volver.",
    "stock": "escocia-highlands-aerea_3799242.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 45,
    "planos": [
     {
      "stock": "escocia-highlands-aerea_3799242.mp4",
      "desde": 0.0,
      "dur": 5.0,
-     "x": 50
+     "x": 45
     },
     {
      "stock": "botas-bastones-mochila_2700999.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 40
     }
    ],
    "voz": "../../../../voz-sentencias/D101/1.mp3"
@@ -117,13 +117,13 @@
    "extra": 0.6,
    "locucion": "Ryanair solo aceptaba pagar la ropa que tuvo que comprar: ciento treinta y tres euros.",
    "stock": "botas-bastones-mochila_2700999.mp4",
-   "desde": 4.0,
-   "x": 50,
+   "desde": 0.0,
+   "x": 40,
    "planos": [
     {
      "stock": "botas-bastones-mochila_2700999.mp4",
-     "desde": 4.0,
-     "x": 50
+     "desde": 0.0,
+     "x": 40
     }
    ],
    "voz": "../../../../voz-sentencias/D101/3.mp3"
@@ -227,12 +227,12 @@
     {
      "stock": "escocia-highlands-aerea_3799242.mp4",
      "desde": 5.0,
-     "x": 50
+     "x": 45
     }
    ],
    "voz": "../../../../voz-sentencias/D101/6.mp3"
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 45
 }

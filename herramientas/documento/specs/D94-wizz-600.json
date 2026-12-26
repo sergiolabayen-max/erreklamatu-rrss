@@ -15,7 +15,7 @@
   "1.048,35 €",
   "para madre e hija"
  ],
- "portada_stock": "madre-hija-tren_3036993.mp4",
+ "portada_stock": "cracovia-plaza-aerea_9990525.mp4",
  "portada_desde": 2,
  "cierre": {
   "titulo": "¿Te ha pasado?",
@@ -41,18 +41,18 @@
    "locucion": "Wizz Air les canceló el vuelo. Y para llevarlas en otro, les pedía seiscientos euros más. Esto es lo que le ha costado a la aerolínea.",
    "stock": "madre-hija-tren_3036993.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 22,
    "planos": [
     {
      "stock": "madre-hija-tren_3036993.mp4",
      "desde": 0.0,
      "dur": 4.5,
-     "x": 50
+     "x": 22
     },
     {
      "stock": "milan-duomo-aerea_849062.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 48
     }
    ],
    "voz": "../../../../voz-sentencias/D94/1.mp3"
@@ -83,18 +83,18 @@
    "locucion": "Una madre y su hija, clientas de Erreklámatu, volaban de Madrid a Cracovia, con escala en Milán. El segundo vuelo se canceló. En vez de pagar los seiscientos euros, siguieron en tren y en autobús.",
    "stock": "milan-duomo-aerea_849062.mp4",
    "desde": 5.4,
-   "x": 50,
+   "x": 48,
    "planos": [
     {
      "stock": "milan-duomo-aerea_849062.mp4",
      "desde": 5.4,
      "dur": 7.0,
-     "x": 50
+     "x": 48
     },
     {
      "stock": "madre-hija-tren_3036993.mp4",
      "desde": 4.5,
-     "x": 50
+     "x": 22
     }
    ],
    "voz": "../../../../voz-sentencias/D94/2.mp3"
@@ -132,7 +132,7 @@
     {
      "stock": "madre-hija-tren_3036993.mp4",
      "desde": 12.9,
-     "x": 50
+     "x": 22
     }
    ],
    "voz": "../../../../voz-sentencias/D94/3.mp3"
@@ -224,13 +224,13 @@
    ],
    "locucion": "Si te cancelan el vuelo, la aerolínea tiene que llevarte a tu destino sin cobrarte más. Aunque sea de bajo coste. Tienes cinco años para reclamar.",
    "stock": "madre-hija-tren_3036993.mp4",
-   "desde": 16.2,
-   "x": 50,
+   "desde": 0.0,
+   "x": 22,
    "planos": [
     {
      "stock": "madre-hija-tren_3036993.mp4",
-     "desde": 16.2,
-     "x": 50
+     "desde": 0.0,
+     "x": 22
     }
    ],
    "voz": "../../../../voz-sentencias/D94/6.mp3"

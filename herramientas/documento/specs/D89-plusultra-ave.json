@@ -41,13 +41,13 @@
    "locucion": "Plus Ultra canceló un vuelo el siete de julio y culpó a un pájaro. Según sus papeles, el pájaro chocó el día ocho.",
    "stock": "gaviota-sobre-mar_5692016.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 52,
    "planos": [
     {
      "stock": "gaviota-sobre-mar_5692016.mp4",
      "desde": 0.0,
      "dur": 4.0,
-     "x": 50
+     "x": 52
     },
     {
      "stock": "caracas-aerea_7723956.mp4",
@@ -114,18 +114,18 @@
    "locucion": "La aerolínea alegó que un ave había golpeado el avión en Tenerife. Pero su informe técnico no estaba traducido, y no aclaraba qué avión era.",
    "stock": "gaviota-sobre-mar_5692016.mp4",
    "desde": 4.0,
-   "x": 50,
+   "x": 52,
    "planos": [
     {
      "stock": "gaviota-sobre-mar_5692016.mp4",
      "desde": 4.0,
      "dur": 4.0,
-     "x": 50
+     "x": 52
     },
     {
      "stock": "mecanico-avioneta_6265605.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 74
     }
    ],
    "voz": "../../../../voz-sentencias/D89/3.mp3"
@@ -153,12 +153,12 @@
    "locucion": "Y lo definitivo: el golpe parece ser del ocho de julio, y el vuelo era del siete.",
    "stock": "mecanico-avioneta_6265605.mp4",
    "desde": 7.5,
-   "x": 50,
+   "x": 74,
    "planos": [
     {
      "stock": "mecanico-avioneta_6265605.mp4",
      "desde": 7.5,
-     "x": 50
+     "x": 74
     }
    ],
    "voz": "../../../../voz-sentencias/D89/4.mp3"
@@ -229,5 +229,5 @@
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 52
 }

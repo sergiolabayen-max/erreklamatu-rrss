@@ -82,12 +82,12 @@
    "locucion": "Es clienta de Erreklámatu. En Barcelona, el personal de Vueling le dijo que había un error en la hora de su tarjeta de embarque.",
    "stock": "mujer-seria-terminal_9225053.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 58,
    "planos": [
     {
      "stock": "mujer-seria-terminal_9225053.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D91/2.mp3"
@@ -125,8 +125,8 @@
     },
     {
      "stock": "mujer-seria-terminal_9225053.mp4",
-     "desde": 9.6,
-     "x": 50
+     "desde": 0.0,
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D91/3.mp3"
@@ -151,14 +151,14 @@
    "doc_entra": 0.0,
    "extra": 0.6,
    "locucion": "Vueling ni siquiera contestó a la demanda. La jueza estima todo lo que pedía la pasajera.",
-   "stock": "mujer-lee-carpeta-despacho_1430870.mp4",
+   "stock": "toga-documento-justicia_5712060.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 56,
    "planos": [
     {
-     "stock": "mujer-lee-carpeta-despacho_1430870.mp4",
+     "stock": "toga-documento-justicia_5712060.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 56
     }
    ],
    "voz": "../../../../voz-sentencias/D91/4.mp3"
@@ -227,8 +227,8 @@
     },
     {
      "stock": "mujer-seria-terminal_9225053.mp4",
-     "desde": 17.1,
-     "x": 50
+     "desde": 7.5,
+     "x": 58
     }
    ],
    "voz": "../../../../voz-sentencias/D91/6.mp3"

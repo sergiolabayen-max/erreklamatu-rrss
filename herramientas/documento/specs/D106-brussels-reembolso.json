@@ -41,18 +41,18 @@
    "locucion": "Brussels Airlines decía que ya había devuelto el dinero del billete. Pero a la tarjeta de la agencia, no a la pasajera.",
    "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 74,
    "planos": [
     {
      "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
      "desde": 0.0,
      "dur": 5.0,
-     "x": 50
+     "x": 74
     },
     {
      "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D106/1.mp3"
@@ -81,12 +81,12 @@
    "locucion": "Una clienta de Erreklámatu tenía un vuelo de Bilbo a Praga en marzo de dos mil veinte. Se canceló por la pandemia y pidió su dinero.",
    "stock": "praga-puente-carlos-aerea_9759890.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 42,
    "planos": [
     {
      "stock": "praga-puente-carlos-aerea_9759890.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D106/2.mp3"
@@ -114,12 +114,12 @@
    "locucion": "La aerolínea había ingresado ciento seis euros en la tarjeta de Travelgenio, la agencia web donde ella compró el billete.",
    "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
    "desde": 3.9,
-   "x": 50,
+   "x": 42,
    "planos": [
     {
      "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
      "desde": 3.9,
-     "x": 50
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D106/3.mp3"
@@ -147,12 +147,12 @@
    "locucion": "Pero la agencia está en concurso, y nadie pudo probar que ese dinero llegara a la pasajera. Así que la aerolínea tiene que pagarle.",
    "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
    "desde": 5.0,
-   "x": 50,
+   "x": 74,
    "planos": [
     {
      "stock": "mujer-llamada-panel-vuelos_4391894.mp4",
      "desde": 5.0,
-     "x": 50
+     "x": 74
     }
    ],
    "voz": "../../../../voz-sentencias/D106/4.mp3"
@@ -181,13 +181,13 @@
    ],
    "locucion": "Esto es lo que Brussels Airlines tendrá que pagarle: ciento seis euros con cincuenta y ocho por sus vuelos. La comisión de la agencia y la vuelta, que era con otra aerolínea, no.",
    "stock": "praga-puente-carlos-aerea_9759890.mp4",
-   "desde": 10.5,
-   "x": 50,
+   "desde": 0.0,
+   "x": 42,
    "planos": [
     {
      "stock": "praga-puente-carlos-aerea_9759890.mp4",
-     "desde": 10.5,
-     "x": 50
+     "desde": 0.0,
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D106/5.mp3"
@@ -206,18 +206,18 @@
    ],
    "locucion": "Si te cancelan el vuelo, el reembolso te tiene que llegar a ti. Si se queda en la agencia, puedes reclamárselo a la aerolínea.",
    "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
-   "desde": 13.3,
-   "x": 50,
+   "desde": 0.0,
+   "x": 42,
    "planos": [
     {
      "stock": "mujer-tarjeta-portatil-sofa_2102400.mp4",
-     "desde": 13.3,
-     "x": 50
+     "desde": 0.0,
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D106/6.mp3"
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 74
 }

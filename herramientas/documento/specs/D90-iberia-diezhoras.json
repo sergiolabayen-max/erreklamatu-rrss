@@ -133,7 +133,7 @@
     {
      "stock": "manos-volante-coche_6357337.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 55
     }
    ],
    "voz": "../../../../voz-sentencias/D90/3.mp3"
@@ -172,7 +172,7 @@
     {
      "stock": "autopista-vinedos-aerea_7105948.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 46
     }
    ],
    "voz": "../../../../voz-sentencias/D90/4.mp3"
@@ -206,12 +206,12 @@
    "locucion": "Esto es lo que Iberia tendrá que pagarles: doscientos cincuenta euros a cada uno de compensación, y trescientos ochenta y dos por el coche, la gasolina y el peaje. Además, los intereses.",
    "stock": "manos-volante-coche_6357337.mp4",
    "desde": 6.3,
-   "x": 50,
+   "x": 55,
    "planos": [
     {
      "stock": "manos-volante-coche_6357337.mp4",
      "desde": 6.3,
-     "x": 50
+     "x": 55
     }
    ],
    "voz": "../../../../voz-sentencias/D90/5.mp3"

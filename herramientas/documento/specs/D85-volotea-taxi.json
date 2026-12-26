@@ -41,24 +41,24 @@
    "locucion": "Una madre y su hijo volvieron de Ibiza a Bilbo en ferry y en taxi. Solo el taxi costó mil cuatrocientos cuatro euros. Y los tendrá que pagar Volotea.",
    "stock": "ferry-estela-mar_10374009.mp4",
    "desde": 0.0,
-   "x": 50,
+   "x": 42,
    "planos": [
     {
      "stock": "ferry-estela-mar_10374009.mp4",
      "desde": 0.0,
      "dur": 4.0,
-     "x": 50
+     "x": 42
     },
     {
      "stock": "taxi-dia-ciudad_10834020.mp4",
      "desde": 0.0,
      "dur": 3.0,
-     "x": 50
+     "x": 62
     },
     {
      "stock": "autopista-noche-trafico_834362.mp4",
      "desde": 0.0,
-     "x": 50
+     "x": 46
     }
    ],
    "voz": "../../../../voz-sentencias/D85/1.mp3"
@@ -146,7 +146,7 @@
     60,
     60
    ],
-   "cita": "«…hotel para la noche del 16/09/2023 (175 euros); *ferry para llegar a Barcelona (219,19 euros) y taxi Barcelona a Bilbao (1.404,89 euros)*…»",
+   "cita": "«…hotel para la noche del […] (175 euros); *ferry para llegar a Barcelona (219,19 euros) y taxi Barcelona a Bilbao (1.404,89 euros)*…»",
    "subtitulos": [
     "Pero volver a casa sí se paga.",
     "La propia Volotea acabó aceptando los gastos:",
@@ -157,18 +157,18 @@
    "locucion": "Pero volver a casa sí se paga. La propia Volotea acabó aceptando los gastos: el hotel, el ferry y el taxi.",
    "stock": "ferry-estela-mar_10374009.mp4",
    "desde": 4.0,
-   "x": 50,
+   "x": 42,
    "planos": [
     {
      "stock": "ferry-estela-mar_10374009.mp4",
      "desde": 4.0,
      "dur": 4.0,
-     "x": 50
+     "x": 42
     },
     {
      "stock": "taxi-dia-ciudad_10834020.mp4",
-     "desde": 3.0,
-     "x": 50
+     "desde": 0.0,
+     "x": 62
     }
    ],
    "voz": "../../../../voz-sentencias/D85/4.mp3"
@@ -202,12 +202,18 @@
    "locucion": "Esto es lo que Volotea tendrá que pagarles: mil cuatrocientos cuatro euros del taxi de Barcelona a Bilbo, doscientos diecinueve del ferry, y el hotel con sus traslados. Además, los intereses.",
    "stock": "autopista-noche-trafico_834362.mp4",
    "desde": 4.7,
-   "x": 50,
+   "x": 46,
    "planos": [
     {
      "stock": "autopista-noche-trafico_834362.mp4",
      "desde": 4.7,
-     "x": 50
+     "dur": 8.0,
+     "x": 46
+    },
+    {
+     "stock": "ferry-estela-mar_10374009.mp4",
+     "desde": 8.0,
+     "x": 42
     }
    ],
    "voz": "../../../../voz-sentencias/D85/5.mp3"
@@ -239,5 +245,5 @@
   }
  ],
  "nota": "Lote de 26 vídeos de sentencias de vuelos (24/12/2026). Voz ElevenLabs v4 (Ana Beltrán), sin acelerar. Sin nombres de clientes en este archivo (repositorio público).",
- "portada_x": 50
+ "portada_x": 42
 }
