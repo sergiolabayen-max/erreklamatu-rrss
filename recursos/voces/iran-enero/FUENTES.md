@@ -17,3 +17,9 @@ Pendientes de generar: Magnific, Voiceover Generator, ElevenLabs, voz «Ana Belt
 - Air France, Riad hasta el 28 de febrero inclusive (RT; Infobae).
 - Foreign Office británico: «a significant risk of further escalation and retaliatory attacks across the region at short notice» y posibles cancelaciones y cierres de espacio aéreo (The National, 2/1 03:16).
 - No es una predicción propia: solo lo anunciado por aerolíneas y Gobiernos. Ahora hay 6 locuciones (IR1-1 … IR1-6).
+
+## Comprobación del 2/1/2027, 13:25 (Europe/Madrid), tarea programada
+- Sin cambios en las suspensiones del guion: Lufthansa (seis destinos, hasta el 4/1) e Air France (Dubái, Tel Aviv y Beirut hasta el 4/1 inclusive; Riad hasta el 28/2 inclusive) (Infobae, modificado 2/1 11:40 UTC; Hype.aero, resumen automático). Etihad: EY103 y EY104 Madrid–Abu Dabi anulados (Infobae).
+- Emirates: 88 vuelos cancelados el sábado 2 y 10 el domingo 3, según su aviso de las 12:25 de Dubái (Marketspeaker, 2/1 11:47 UTC). La locución («el sábado, ochenta y ocho») sigue siendo exacta. Otras cifras que circulan (58, 98) cuentan otra cosa o suman dos días: no usar.
+- No se encontró ninguna ampliación anunciada de Lufthansa ni de Air France.
+- Locuciones y montaje NO hechos en esta ejecución: la sesión corrió en la nube sin Chrome ni acceso al Mac, y la red bloquea magnific.com y elevenlabs.io.
