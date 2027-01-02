@@ -1,0 +1,156 @@
+{
+ "id": "IR1-iran-vuelos",
+ "diseno": "escena",
+ "categoria": "ACTUALIDAD",
+ "portada_pie": "Vuelos a Oriente Medio · ERREKLAMATU",
+ "titulo": [
+  "¿Vuelas a Oriente Medio o con escala en el Golfo?",
+  "*Vuelos cancelados* tras el ataque a Irán"
+ ],
+ "titulo_tam": 70,
+ "portada_dato": [
+  "Sábado 2 de enero",
+  "vuelos cancelados"
+ ],
+ "portada_stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+ "portada_desde": 2,
+ "portada_foto_x": 40,
+ "tramos": [
+  {
+   "tipo": "gancho",
+   "voz": "../../../recursos/voces/iran-enero/IR1-1.mp3",
+   "locucion": "¿Vuelas estas vacaciones a Oriente Medio, o haces escala en Dubái o en Doha? Tras el ataque de Estados Unidos e Israel contra Irán, y la respuesta iraní, hay vuelos cancelados. Esto es lo que sabemos.",
+   "subtitulos": [
+    "~¿Vuelas estas vacaciones a Oriente Medio,",
+    "o haces escala en Dubái o en Doha?",
+    "Tras el ataque de Estados Unidos e Israel contra Irán,",
+    "y la respuesta iraní,",
+    "hay vuelos cancelados.",
+    "Esto es lo que sabemos."
+   ],
+   "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+   "desde": 1,
+   "x": 40
+  },
+  {
+   "tipo": "lista",
+   "voz": "../../../recursos/voces/iran-enero/IR1-2.mp3",
+   "locucion": "El sábado, Irán, Israel e Irak cerraron su espacio aéreo, y Emiratos lo cerró en parte. Lufthansa suspende Dubái, Tel Aviv, Beirut, Amán, Erbil y Bagdad hasta el lunes cuatro. Air France, Dubái, Tel Aviv y Beirut, también hasta el lunes. Emirates canceló el sábado ochenta y ocho vuelos, y Etihad, el de Madrid a Abu Dabi.",
+   "cabecera": "Vuelos afectados",
+   "icono": "!",
+   "items": [
+    {
+     "t": "Espacio aéreo cerrado",
+     "d": "Irán, Israel e Irak; Emiratos, en parte",
+     "palabra": "El sábado"
+    },
+    {
+     "t": "Lufthansa · hasta el 4 ene.",
+     "d": "Dubái, Tel Aviv, Beirut, Amán, Erbil, Bagdad",
+     "palabra": "Lufthansa"
+    },
+    {
+     "t": "Air France · hasta el 4 ene.",
+     "d": "Dubái, Tel Aviv y Beirut",
+     "palabra": "Air France"
+    },
+    {
+     "t": "Emirates y Etihad",
+     "d": "88 vuelos el sábado · Madrid–Abu Dabi",
+     "palabra": "Emirates"
+    }
+   ],
+   "total": [
+    "Datos del",
+    "2 de enero"
+   ],
+   "subtitulos": [],
+   "stock": "panel-salidas_0.mp4",
+   "planos": [
+    {
+     "stock": "panel-salidas_0.mp4",
+     "desde": 2,
+     "dur": 4.5,
+     "x": 40
+    },
+    {
+     "stock": "aeropuerto-espera-retraso_7781157.mp4",
+     "desde": 0,
+     "dur": 4.5,
+     "x": 50
+    },
+    {
+     "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
+     "desde": 1,
+     "dur": 4.5,
+     "x": 60
+    },
+    {
+     "stock": "pasajeros-durmiendo-terminal_0.mp4",
+     "desde": 0,
+     "x": 75
+    }
+   ],
+   "extra": 0.8
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/iran-enero/IR1-3.mp3",
+   "locucion": "Si te cancelan el vuelo y sales de un aeropuerto europeo, o vuelas con una aerolínea europea, tú eliges: el dinero del billete u otro vuelo. Y mientras esperas, comida y, si hace falta, hotel.",
+   "num": "SI TE CANCELAN",
+   "grande": "El dinero del billete *u otro vuelo*",
+   "pequeno": "Si sales de Europa o vuelas con aerolínea europea",
+   "subtitulos": [
+    "Si te cancelan el vuelo y sales de un aeropuerto europeo,",
+    "o vuelas con una aerolínea europea,",
+    "tú eliges: el dinero del billete u otro vuelo.",
+    "Y mientras esperas, comida y,",
+    "si hace falta, hotel."
+   ],
+   "stock": "vuelo-cancelado-viajera_0.mp4"
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/iran-enero/IR1-4.mp3",
+   "locucion": "Pero si vuelves desde el Golfo con una aerolínea de fuera de la Unión Europea, el reglamento europeo no te protege. Y por una guerra no hay compensación.",
+   "num": "OJO",
+   "grande": "Vuelta con aerolínea *no europea*",
+   "pequeno": "El reglamento europeo no la cubre",
+   "subtitulos": [
+    "Pero si vuelves desde el Golfo",
+    "con una aerolínea de fuera de la Unión Europea,",
+    "el reglamento europeo no te protege.",
+    "Y por una guerra no hay compensación."
+   ],
+   "stock": "avion-pista-atardecer_3119300.mp4"
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/iran-enero/IR1-5.mp3",
+   "locucion": "Si has contratado un viaje combinado, vuelo y hotel juntos, puedes cancelarlo sin penalización y recuperar todo lo pagado, si la situación en el destino afecta de forma seria al viaje.",
+   "num": "VIAJE COMBINADO",
+   "grande": "Cancelas *sin penalización*",
+   "pequeno": "Si la situación en destino afecta al viaje",
+   "subtitulos": [
+    "Si has contratado un viaje combinado,",
+    "vuelo y hotel juntos,",
+    "puedes cancelarlo sin penalización",
+    "y recuperar todo lo pagado,",
+    "si la situación en el destino afecta de forma seria al viaje."
+   ],
+   "stock": "tarjeta-embarque-pasaporte_0.mp4"
+  }
+ ],
+ "cierre": {
+  "titulo": "¿Te han cancelado el vuelo?",
+  "texto": "Te decimos qué puedes reclamar.",
+  "subtitulos": [
+   "Llama al 944 027 596"
+  ],
+  "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
+  "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
+  "legal": "Reglamento (CE) 261/2004, arts. 3, 5, 8 y 9; Directiva (UE) 2015/2302, art. 12.2. Datos del 2/1/2027 (Demócrata, Infobae, Al Jazeera, RT). Imágenes de archivo."
+ },
+ "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
+ "sub_tope": 41
+}

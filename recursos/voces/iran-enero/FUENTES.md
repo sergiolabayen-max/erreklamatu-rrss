@@ -1,0 +1,13 @@
+# Locuciones IR1 (vuelos y ataque a Irán, 2/1/2027)
+Pendientes de generar: Magnific, Voiceover Generator, ElevenLabs, voz «Ana Beltrán» (Spanish · Peninsular), estabilidad/similitud 75 %, como HN1. Textos en `herramientas/documento/specs/IR1-iran-vuelos.json` (campo `locucion`). Nombres: IR1-1.mp3 … IR1-5.mp3. El cierre reutiliza `comics-v2/voz-cierre.mp3`.
+
+## Hechos y fuentes (leídas el 2/1/2027)
+- Noche del 1 al 2 de enero: EE. UU. e Israel reanudan los bombardeos sobre Irán; Irán responde con misiles y drones contra Israel y países del Golfo (Moncloa.com, 2/1 07:12; Al Jazeera, 2/1).
+- Sábado 2: cierran su espacio aéreo Irán, Israel e Irak (24 h); cierre parcial en Emiratos; sur de Siria (Al Jazeera; Business Today; Infobae).
+- Lufthansa: Tel Aviv, Beirut, Dubái, Amán, Erbil y Bagdad, 72 h, hasta el lunes 4 de enero incluido (Demócrata 2/1 10:38; Infobae 2/1; RT 2/1).
+- Air France: Dubái, Tel Aviv y Beirut hasta el 4 de enero inclusive; Riad hasta el 28 de febrero (RT 2/1 10:42; Infobae).
+- Emirates: 88 vuelos cancelados el sábado 2 (Demócrata; Infobae).
+- Etihad: EY103 y EY104 Abu Dabi–Madrid cancelados el sábado 2 (Demócrata; Infobae).
+- British Airways: vuelos del sábado a Tel Aviv, Amán, Dubái y Doha cancelados (Al Jazeera; Infobae). No entra en la locución.
+- Sin comprobar: recomendación de EASA «hasta el 31 de enero» (solo Infobae; la página de EASA no se pudo leer entera). No entra.
+- Derecho: Reglamento 261/2004 art. 3.1 (ámbito: salida de la UE, o llegada a la UE con transportista comunitario), considerando 14 (inestabilidad política y riesgos de seguridad = circunstancias extraordinarias), arts. 5, 8 y 9; Directiva 2015/2302 art. 12.2 y considerando 31 (guerra: resolución sin penalización y reembolso total). Leídos en EUR-Lex.
