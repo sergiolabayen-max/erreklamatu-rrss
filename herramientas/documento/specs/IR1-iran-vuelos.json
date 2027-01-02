@@ -96,6 +96,26 @@
   {
    "tipo": "consejo",
    "voz": "../../../recursos/voces/iran-enero/IR1-3.mp3",
+   "locucion": "¿Y los próximos días? Lufthansa y Air France mantienen sus suspensiones hasta el lunes cuatro, y no descartan ampliarlas. Air France no volará a Riad hasta el veintiocho de febrero. Y el Gobierno británico advierte de que puede haber nuevos ataques y cierres del espacio aéreo con poco aviso. Revisa tu vuelo antes de salir hacia el aeropuerto.",
+   "num": "PRÓXIMOS DÍAS",
+   "grande": "Suspensiones *hasta el lunes 4*",
+   "pequeno": "Pueden ampliarse · Riad, hasta el 28 de febrero",
+   "subtitulos": [
+    "¿Y los próximos días?",
+    "Lufthansa y Air France mantienen sus suspensiones",
+    "hasta el lunes cuatro, y no descartan ampliarlas.",
+    "Air France no volará a Riad",
+    "hasta el veintiocho de febrero.",
+    "Y el Gobierno británico advierte",
+    "de que puede haber nuevos ataques",
+    "y cierres del espacio aéreo con poco aviso.",
+    "Revisa tu vuelo antes de salir hacia el aeropuerto."
+   ],
+   "stock": "aeropuerto-espera-retraso_7781157.mp4"
+  },
+  {
+   "tipo": "consejo",
+   "voz": "../../../recursos/voces/iran-enero/IR1-4.mp3",
    "locucion": "Si te cancelan el vuelo y sales de un aeropuerto europeo, o vuelas con una aerolínea europea, tú eliges: el dinero del billete u otro vuelo. Y mientras esperas, comida y, si hace falta, hotel.",
    "num": "SI TE CANCELAN",
    "grande": "El dinero del billete *u otro vuelo*",
@@ -111,7 +131,7 @@
   },
   {
    "tipo": "consejo",
-   "voz": "../../../recursos/voces/iran-enero/IR1-4.mp3",
+   "voz": "../../../recursos/voces/iran-enero/IR1-5.mp3",
    "locucion": "Pero si vuelves desde el Golfo con una aerolínea de fuera de la Unión Europea, el reglamento europeo no te protege. Y por una guerra no hay compensación.",
    "num": "OJO",
    "grande": "Vuelta con aerolínea *no europea*",
@@ -126,7 +146,7 @@
   },
   {
    "tipo": "consejo",
-   "voz": "../../../recursos/voces/iran-enero/IR1-5.mp3",
+   "voz": "../../../recursos/voces/iran-enero/IR1-6.mp3",
    "locucion": "Si has contratado un viaje combinado, vuelo y hotel juntos, puedes cancelarlo sin penalización y recuperar todo lo pagado, si la situación en el destino afecta de forma seria al viaje.",
    "num": "VIAJE COMBINADO",
    "grande": "Cancelas *sin penalización*",
@@ -149,7 +169,7 @@
   ],
   "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
   "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
-  "legal": "Reglamento (CE) 261/2004, arts. 3, 5, 8 y 9; Directiva (UE) 2015/2302, art. 12.2. Datos del 2/1/2027 (Demócrata, Infobae, Al Jazeera, RT). Imágenes de archivo."
+  "legal": "Reglamento (CE) 261/2004, arts. 3, 5, 8 y 9; Directiva (UE) 2015/2302, art. 12.2. Datos del 2/1/2027 (Demócrata, Infobae, Al Jazeera, RT, The National). Imágenes de archivo."
  },
  "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
  "sub_tope": 41

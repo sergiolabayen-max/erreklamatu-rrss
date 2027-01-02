@@ -11,3 +11,9 @@ Pendientes de generar: Magnific, Voiceover Generator, ElevenLabs, voz «Ana Belt
 - British Airways: vuelos del sábado a Tel Aviv, Amán, Dubái y Doha cancelados (Al Jazeera; Infobae). No entra en la locución.
 - Sin comprobar: recomendación de EASA «hasta el 31 de enero» (solo Infobae; la página de EASA no se pudo leer entera). No entra.
 - Derecho: Reglamento 261/2004 art. 3.1 (ámbito: salida de la UE, o llegada a la UE con transportista comunitario), considerando 14 (inestabilidad política y riesgos de seguridad = circunstancias extraordinarias), arts. 5, 8 y 9; Directiva 2015/2302 art. 12.2 y considerando 31 (guerra: resolución sin penalización y reembolso total). Leídos en EUR-Lex.
+
+## Tramo «Próximos días» (añadido a petición de Sergio, 2/1/2027)
+- Lufthansa y Air France, hasta el lunes 4 de enero inclusive; «ambas aerolíneas podrían prolongar las restricciones según evolucione el conflicto» (RT, 2/1 10:42). Demócrata: la recuperación «dependerá de una nueva evaluación de seguridad».
+- Air France, Riad hasta el 28 de febrero inclusive (RT; Infobae).
+- Foreign Office británico: «a significant risk of further escalation and retaliatory attacks across the region at short notice» y posibles cancelaciones y cierres de espacio aéreo (The National, 2/1 03:16).
+- No es una predicción propia: solo lo anunciado por aerolíneas y Gobiernos. Ahora hay 6 locuciones (IR1-1 … IR1-6).
