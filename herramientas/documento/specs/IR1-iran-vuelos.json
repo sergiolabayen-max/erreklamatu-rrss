@@ -9,8 +9,8 @@
  ],
  "titulo_tam": 70,
  "portada_dato": [
-  "Sábado 2 de enero",
-  "vuelos cancelados"
+  "Vuelos cancelados",
+  "tras el ataque a Irán"
  ],
  "portada_stock": "mujer-mirando-panel-vuelos_5916077.mp4",
  "portada_desde": 2,
@@ -23,14 +23,35 @@
    "subtitulos": [
     "~¿Vuelas estas vacaciones a Oriente Medio,",
     "o haces escala en Dubái o en Doha?",
-    "Tras el ataque de Estados Unidos e Israel contra Irán,",
+    "Tras el ataque de Estados Unidos",
+    "e Israel contra Irán,",
     "y la respuesta iraní,",
     "hay vuelos cancelados.",
     "Esto es lo que sabemos."
    ],
    "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
    "desde": 1,
-   "x": 40
+   "x": 62,
+   "planos": [
+    {
+     "stock": "mujer-mirando-panel-vuelos_5916077.mp4",
+     "desde": 1,
+     "x": 62,
+     "dur": 3.4
+    },
+    {
+     "stock": "doha-bahia_0.mp4",
+     "desde": 1,
+     "x": 45,
+     "dur": 4.9
+    },
+    {
+     "stock": "panel-salidas_0.mp4",
+     "desde": 9,
+     "x": 62,
+     "eq": "brightness=-0.16:contrast=0.85"
+    }
+   ]
   },
   {
    "tipo": "lista",
@@ -41,22 +62,22 @@
    "items": [
     {
      "t": "Espacio aéreo cerrado",
-     "d": "Irán, Israel e Irak; Emiratos, en parte",
+     "d": "Irán, Israel e Irak; Emiratos, en parte",
      "palabra": "El sábado"
     },
     {
-     "t": "Lufthansa · hasta el 4 ene.",
-     "d": "Dubái, Tel Aviv, Beirut, Amán, Erbil, Bagdad",
+     "t": "Lufthansa · hasta el 4",
+     "d": "Dubái, Tel Aviv, Beirut, Amán, Erbil y Bagdad",
      "palabra": "Lufthansa"
     },
     {
-     "t": "Air France · hasta el 4 ene.",
+     "t": "Air France · hasta el 4",
      "d": "Dubái, Tel Aviv y Beirut",
      "palabra": "Air France"
     },
     {
      "t": "Emirates y Etihad",
-     "d": "88 vuelos el sábado · Madrid–Abu Dabi",
+     "d": "Emirates, 88 vuelos; Etihad, Madrid⁠–⁠Abu Dabi",
      "palabra": "Emirates"
     }
    ],
@@ -65,33 +86,35 @@
     "2 de enero"
    ],
    "subtitulos": [],
-   "stock": "panel-salidas_0.mp4",
+   "stock": "pista-torre-amanecer_0.mp4",
    "planos": [
     {
-     "stock": "panel-salidas_0.mp4",
-     "desde": 2,
-     "dur": 4.5,
-     "x": 40
-    },
-    {
-     "stock": "aeropuerto-espera-retraso_7781157.mp4",
-     "desde": 0,
-     "dur": 4.5,
-     "x": 50
+     "stock": "pista-torre-amanecer_0.mp4",
+     "desde": 2.5,
+     "x": 100,
+     "dur": 5
     },
     {
      "stock": "pasajeros-varados-malas-noticias_7578287.mp4",
-     "desde": 1,
-     "dur": 4.5,
-     "x": 60
+     "desde": 9,
+     "x": 60,
+     "dur": 6
     },
     {
-     "stock": "pasajeros-durmiendo-terminal_0.mp4",
-     "desde": 0,
-     "x": 75
+     "stock": "panel-todo-cancelado-torre_7578452.mp4",
+     "desde": 0.5,
+     "dur": 5.5,
+     "x": 55
+    },
+    {
+     "stock": "aviones-rodando-pista_831579.mp4",
+     "desde": 4,
+     "x": 45
     }
    ],
-   "extra": 0.8
+   "extra": 0.8,
+   "desde": 2.5,
+   "x": 100
   },
   {
    "tipo": "consejo",
@@ -99,19 +122,50 @@
    "locucion": "¿Y los próximos días? Lufthansa y Air France mantienen sus suspensiones hasta el lunes cuatro, y no descartan ampliarlas. Air France no volará a Riad hasta el veintiocho de febrero. Y el Gobierno británico advierte de que puede haber nuevos ataques y cierres del espacio aéreo con poco aviso. Revisa tu vuelo antes de salir hacia el aeropuerto.",
    "num": "PRÓXIMOS DÍAS",
    "grande": "Suspensiones *hasta el lunes 4*",
-   "pequeno": "Pueden ampliarse · Riad, hasta el 28 de febrero",
+   "pequeno": "Pueden ampliarse · Air France a Riad, hasta el 28 de febrero",
    "subtitulos": [
     "¿Y los próximos días?",
-    "Lufthansa y Air France mantienen sus suspensiones",
-    "hasta el lunes cuatro, y no descartan ampliarlas.",
+    "Lufthansa y Air France",
+    "mantienen sus suspensiones",
+    "hasta el lunes 4,",
+    "y no descartan ampliarlas.",
     "Air France no volará a Riad",
-    "hasta el veintiocho de febrero.",
+    "hasta el 28 de febrero.",
     "Y el Gobierno británico advierte",
     "de que puede haber nuevos ataques",
-    "y cierres del espacio aéreo con poco aviso.",
-    "Revisa tu vuelo antes de salir hacia el aeropuerto."
+    "y cierres del espacio aéreo",
+    "con poco aviso.",
+    "Revisa tu vuelo antes de salir",
+    "hacia el aeropuerto."
    ],
-   "stock": "aeropuerto-espera-retraso_7781157.mp4"
+   "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+   "planos": [
+    {
+     "stock": "mujer-aeropuerto-movil-panel_4390693.mp4",
+     "desde": 0.5,
+     "x": 50,
+     "dur": 5.5
+    },
+    {
+     "stock": "hombre-espaldas-panel_0.mp4",
+     "desde": 0,
+     "x": 25,
+     "dur": 5.5
+    },
+    {
+     "stock": "hombre-traje-movil-avion_0.mp4",
+     "desde": 0.2,
+     "x": 62,
+     "dur": 5.7
+    },
+    {
+     "stock": "manos-ropa-maleta_0.mp4",
+     "desde": 0.5,
+     "x": 45
+    }
+   ],
+   "desde": 0.5,
+   "x": 50
   },
   {
    "tipo": "consejo",
@@ -121,13 +175,32 @@
    "grande": "El dinero del billete *u otro vuelo*",
    "pequeno": "Si sales de Europa o vuelas con aerolínea europea",
    "subtitulos": [
-    "Si te cancelan el vuelo y sales de un aeropuerto europeo,",
+    "Si te cancelan el vuelo",
+    "y sales de un aeropuerto europeo,",
     "o vuelas con una aerolínea europea,",
-    "tú eliges: el dinero del billete u otro vuelo.",
-    "Y mientras esperas, comida y,",
-    "si hace falta, hotel."
+    "tú eliges: el dinero del billete",
+    "u otro vuelo.",
+    "Y mientras esperas, comida",
+    "y, si hace falta, hotel."
    ],
-   "stock": "vuelo-cancelado-viajera_0.mp4"
+   "stock": "vuelo-cancelado-viajera_0.mp4",
+   "planos": [
+    {
+     "stock": "vuelo-cancelado-viajera_0.mp4",
+     "desde": 1,
+     "x": 89,
+     "dur": 7.6,
+     "y": 85,
+     "escala": 1.25
+    },
+    {
+     "stock": "pareja-recepcion-hotel_2384284.mp4",
+     "desde": 5,
+     "x": 40
+    }
+   ],
+   "desde": 1,
+   "x": 95
   },
   {
    "tipo": "consejo",
@@ -138,11 +211,27 @@
    "pequeno": "El reglamento europeo no la cubre",
    "subtitulos": [
     "Pero si vuelves desde el Golfo",
-    "con una aerolínea de fuera de la Unión Europea,",
+    "con una aerolínea",
+    "de fuera de la Unión Europea,",
     "el reglamento europeo no te protege.",
     "Y por una guerra no hay compensación."
    ],
-   "stock": "avion-pista-atardecer_3119300.mp4"
+   "stock": "avion-pista-atardecer_3119300.mp4",
+   "planos": [
+    {
+     "stock": "avion-pista-atardecer_3119300.mp4",
+     "desde": 1,
+     "x": 72,
+     "dur": 5
+    },
+    {
+     "stock": "avion-despega-frontal_6063170.mp4",
+     "desde": 1,
+     "x": 50
+    }
+   ],
+   "desde": 1,
+   "x": 72
   },
   {
    "tipo": "consejo",
@@ -150,15 +239,31 @@
    "locucion": "Si has contratado un viaje combinado, vuelo y hotel juntos, puedes cancelarlo sin penalización y recuperar todo lo pagado, si la situación en el destino afecta de forma seria al viaje.",
    "num": "VIAJE COMBINADO",
    "grande": "Cancelas *sin penalización*",
-   "pequeno": "Si la situación en destino afecta al viaje",
+   "pequeno": "Si la situación afecta de forma seria al viaje",
    "subtitulos": [
     "Si has contratado un viaje combinado,",
     "vuelo y hotel juntos,",
     "puedes cancelarlo sin penalización",
     "y recuperar todo lo pagado,",
-    "si la situación en el destino afecta de forma seria al viaje."
+    "si la situación en el destino",
+    "afecta de forma seria al viaje."
    ],
-   "stock": "tarjeta-embarque-pasaporte_0.mp4"
+   "stock": "tarjeta-embarque-pasaporte_0.mp4",
+   "planos": [
+    {
+     "stock": "tarjeta-embarque-pasaporte_0.mp4",
+     "desde": 1,
+     "x": 50,
+     "dur": 4.9
+    },
+    {
+     "stock": "avion-despega-cielo-dorado_5974216.mp4",
+     "desde": 0.1,
+     "x": 30
+    }
+   ],
+   "desde": 1,
+   "x": 50
   }
  ],
  "cierre": {
@@ -169,8 +274,9 @@
   ],
   "locucion": "Llama al nueve cuatro cuatro, cero dos siete, cinco nueve seis.",
   "voz": "../../../recursos/voces/comics-v2/voz-cierre.mp3",
-  "legal": "Reglamento (CE) 261/2004, arts. 3, 5, 8 y 9; Directiva (UE) 2015/2302, art. 12.2. Datos del 2/1/2027 (Demócrata, Infobae, Al Jazeera, RT, The National). Imágenes de archivo."
+  "legal": "Reglamento (CE) 261/2004, arts. 3, 5, 8 y 9; Directiva (UE) 2015/2302, art. 12.2. Datos del 2/1/2027 (Demócrata, Infobae, Al Jazeera, RT, The National, Euronews). Imágenes de archivo."
  },
  "musica": "../../../recursos/musica/musica-lofi-100bpm.mp3",
- "sub_tope": 41
+ "sub_tope": 41,
+ "portada_x": 62
 }

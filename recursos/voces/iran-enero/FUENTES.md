@@ -1,5 +1,5 @@
 # Locuciones IR1 (vuelos y ataque a Irán, 2/1/2027)
-Pendientes de generar: Magnific, Voiceover Generator, ElevenLabs, voz «Ana Beltrán» (Spanish · Peninsular), estabilidad/similitud 75 %, como HN1. Textos en `herramientas/documento/specs/IR1-iran-vuelos.json` (campo `locucion`). Nombres: IR1-1.mp3 … IR1-5.mp3. El cierre reutiliza `comics-v2/voz-cierre.mp3`.
+Generadas el 2/1/2027 en Magnific (ElevenLabs v4, voz «Ana Beltrán», 75 %): una sola toma de 95,5 s con [pause 1.5s] entre bloques, partida por las pausas en IR1-1 … IR1-6. Toma original en el Mac: `Magnific/voces/iran-enero/IR1-toma-unica_3zJhEr6REY.mp3`. Transcrita con Parakeet y cotejada con el guion. El cierre reutiliza `comics-v2/voz-cierre.mp3`.
 
 ## Hechos y fuentes (leídas el 2/1/2027)
 - Noche del 1 al 2 de enero: EE. UU. e Israel reanudan los bombardeos sobre Irán; Irán responde con misiles y drones contra Israel y países del Golfo (Moncloa.com, 2/1 07:12; Al Jazeera, 2/1).
@@ -22,4 +22,8 @@ Pendientes de generar: Magnific, Voiceover Generator, ElevenLabs, voz «Ana Belt
 - Sin cambios en las suspensiones del guion: Lufthansa (seis destinos, hasta el 4/1) e Air France (Dubái, Tel Aviv y Beirut hasta el 4/1 inclusive; Riad hasta el 28/2 inclusive) (Infobae, modificado 2/1 11:40 UTC; Hype.aero, resumen automático). Etihad: EY103 y EY104 Madrid–Abu Dabi anulados (Infobae).
 - Emirates: 88 vuelos cancelados el sábado 2 y 10 el domingo 3, según su aviso de las 12:25 de Dubái (Marketspeaker, 2/1 11:47 UTC). La locución («el sábado, ochenta y ocho») sigue siendo exacta. Otras cifras que circulan (58, 98) cuentan otra cosa o suman dos días: no usar.
 - No se encontró ninguna ampliación anunciada de Lufthansa ni de Air France.
-- Locuciones y montaje NO hechos en esta ejecución: la sesión corrió en la nube sin Chrome ni acceso al Mac, y la red bloquea magnific.com y elevenlabs.io.
+- Locuciones y montaje no hechos en esa ejecución: la sesión corrió en la nube sin Chrome ni acceso al Mac, y la red bloquea magnific.com y elevenlabs.io. Hechos después desde el chat (PUB-0790).
+
+## Comprobación antes de montar (2/1/2027, 13:10)
+- Euronews (12:58) e Infobae (11:40 UTC y 10:31 UTC): siguen en pie Lufthansa y Air France hasta el 4/1, Riad hasta el 28/2, 88 vuelos de Emirates el sábado (y 10 el domingo) y EY103/EY104 de Etihad.
+- No entra en el vídeo: Qatar Airways cancela vuelos del 2 al 4/1, e Iberia Express suspende Madrid–Tel Aviv (Infobae).
